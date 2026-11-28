@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T07:49:56.922905+00:00",
+  "updated_at": "2026-11-28T20:03:18.232686+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.583,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
@@ -41,16 +41,67 @@
       ],
       "director": "Alex Huston Fischer",
       "images": [
+        "https://image.tmdb.org/t/p/w780/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
         "https://image.tmdb.org/t/p/w780/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
         "https://image.tmdb.org/t/p/w780/dP4W6k5GhqUCjGdH6Chm2bv9yi5.jpg",
         "https://image.tmdb.org/t/p/w780/n2EuvgaPM8nppc26wlSeKgkTp3H.jpg",
         "https://image.tmdb.org/t/p/w780/pj3jTlPqdznSkeXQkhfLGgvlTPL.jpg",
         "https://image.tmdb.org/t/p/w780/rgNUI94UOCOQ2rGee9851trSvII.jpg",
         "https://image.tmdb.org/t/p/w780/4k3KBbN3mRNBcraV8KxsNzUUWSu.jpg",
-        "https://image.tmdb.org/t/p/w780/vObmTqZYx9x8sjvcHnU7qojWNNo.jpg",
-        "https://image.tmdb.org/t/p/w780/rsUUKCCgGAXUbwpJ743T8xZLoSI.jpg"
+        "https://image.tmdb.org/t/p/w780/vObmTqZYx9x8sjvcHnU7qojWNNo.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1195803"
+    },
+    {
+      "id": 1406492,
+      "type": "movie",
+      "title": "La venganza del Charro Negro",
+      "release_date": "2026-10-22",
+      "poster": "https://image.tmdb.org/t/p/w500/in3F0moyJ5EDpwRmXRFV9UVac1B.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hWiWUU8GydzJkapzmBL6JMV7J6n.jpg",
+      "overview": "Sinopse não disponível.",
+      "tagline": "",
+      "runtime": 94,
+      "genres": [
+        "Animação",
+        "Fantasia",
+        "Família",
+        "Terror"
+      ],
+      "vote_average": 7.0,
+      "providers": [],
+      "videos": [
+        {
+          "key": "rv4XN7az0Yc",
+          "name": "La Venganza del Charro Negro - Teaser Tráiler Oficial HD ",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
+      "cast": [
+        "Benny Emmanuel",
+        "Emilio Treviño",
+        "Mayté Cordero",
+        "Erick Elías",
+        "Annie Rojas",
+        "Eduardo España",
+        "José Luis Orozco",
+        "Andrés Couturier"
+      ],
+      "director": "Marvick Eduardo Núñez Aguilera",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/hWiWUU8GydzJkapzmBL6JMV7J6n.jpg",
+        "https://image.tmdb.org/t/p/w780/gEQtqCN5e3joMJiYmiFH69i78d6.jpg",
+        "https://image.tmdb.org/t/p/w780/u0kUsg2J1naZ2bU2NRMGRIxC7lT.jpg",
+        "https://image.tmdb.org/t/p/w780/gNIBTWoSBcZCLnax1gWnH2BmRgT.jpg",
+        "https://image.tmdb.org/t/p/w780/ruPzl8NMXOJ2TTQiDuaQFCSSntL.jpg",
+        "https://image.tmdb.org/t/p/w780/gvyj0eEPqFEXzJotgNHDKo4thlN.jpg",
+        "https://image.tmdb.org/t/p/w780/hz79tlrBsz48PZ4pRyvpUC6cHh4.jpg",
+        "https://image.tmdb.org/t/p/w780/2hlk93hf96b31YZCX8UzLtUKzNC.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1406492"
     },
     {
       "id": 1496696,
@@ -66,7 +117,7 @@
         "Terror",
         "Thriller"
       ],
-      "vote_average": 7.3,
+      "vote_average": 7.202,
       "providers": [],
       "videos": [
         {
@@ -164,7 +215,7 @@
         "Guerra",
         "Drama"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.5,
       "providers": [
         {
           "id": 8,
@@ -316,7 +367,7 @@
         "Terror",
         "Ação"
       ],
-      "vote_average": 7.642,
+      "vote_average": 7.619,
       "providers": [],
       "videos": [
         {
@@ -366,7 +417,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.868,
+      "vote_average": 6.9,
       "providers": [
         {
           "id": 8,
@@ -455,63 +506,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1615596"
     },
     {
-      "id": 1567605,
-      "type": "movie",
-      "title": "Ebenezer e os Fantasmas do Natal",
-      "release_date": "2026-11-12",
-      "poster": "https://image.tmdb.org/t/p/w500/7MBeM27NNcCYUszjTNYJUycPDhV.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "overview": "Ebenezer Scrooge é um velho avarento que recebe a visita do fantasma de seu antigo sócio, Jacob Marley, e dos Espíritos do Natal Passado, Presente e Futuro. Os encontros o força a confrontar o próprio passado e a lutar por uma segunda chance de ser feliz.",
-      "tagline": "Antes de ser Scrooge, ele era Ebenézer.",
-      "runtime": 115,
-      "genres": [
-        "Fantasia",
-        "Comédia"
-      ],
-      "vote_average": 7.6,
-      "providers": [],
-      "videos": [
-        {
-          "key": "jouBFFKteGY",
-          "name": "Trailer Oficial 2 | DUB",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "x4VyyZONfPE",
-          "name": "Trailer Oficial | DUB",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Johnny Depp",
-        "Rupert Grint",
-        "Daisy Ridley",
-        "Ian McKellen",
-        "Andrea Riseborough",
-        "Sam Claflin",
-        "Tramell Tillman",
-        "Arthur Conti"
-      ],
-      "director": "Ti West",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-        "https://image.tmdb.org/t/p/w780/fdOVxyNNL95SuI8BGaN6vudEuYX.jpg",
-        "https://image.tmdb.org/t/p/w780/bF6nvHAt2jU7PnkOI4cnaUF2DZn.jpg",
-        "https://image.tmdb.org/t/p/w780/oveb9ughaDh4GkjmVHvSgFnEzlM.jpg",
-        "https://image.tmdb.org/t/p/w780/bG8uwYAq5Y9bPDaoxq2eHjopA9T.jpg",
-        "https://image.tmdb.org/t/p/w780/1xlpGn67p0rYP9tJq5W0H8NGXsL.jpg",
-        "https://image.tmdb.org/t/p/w780/vrzZM9fdevl2syF6igHAMfRAwP8.jpg",
-        "https://image.tmdb.org/t/p/w780/6VlTpWnm6DjNlK1NKFv1o4eMU33.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1567605"
-    },
-    {
       "id": 1300968,
       "type": "movie",
       "title": "Jogos Vorazes: Amanhecer na Colheita",
@@ -526,7 +520,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.731,
+      "vote_average": 7.735,
       "providers": [],
       "videos": [
         {
@@ -571,9 +565,9 @@
         "https://image.tmdb.org/t/p/w780/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
         "https://image.tmdb.org/t/p/w780/qW47xOGl0dOMRUtAS2XugBlOO1t.jpg",
         "https://image.tmdb.org/t/p/w780/l1QkmF1vuYk65Y3pCNe8K5gJ0Wk.jpg",
-        "https://image.tmdb.org/t/p/w780/kWAOufFlXbZjvUgNCc5qKso2uPk.jpg",
         "https://image.tmdb.org/t/p/w780/497KYpXqaxh99RPMVmsxAg76Nal.jpg",
-        "https://image.tmdb.org/t/p/w780/9B3AMSs7A3bqqFLKlOv6W4LyAHG.jpg"
+        "https://image.tmdb.org/t/p/w780/9B3AMSs7A3bqqFLKlOv6W4LyAHG.jpg",
+        "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1300968"
     },
@@ -591,7 +585,7 @@
         "Romance",
         "Comédia"
       ],
-      "vote_average": 6.76,
+      "vote_average": 6.77,
       "providers": [
         {
           "id": 8,
@@ -647,7 +641,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.437,
       "providers": [],
       "videos": [
         {
@@ -749,7 +743,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.025,
+      "vote_average": 7.1,
       "providers": [
         {
           "id": 8,
@@ -789,12 +783,12 @@
       "images": [
         "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
         "https://image.tmdb.org/t/p/w780/7tSbvjo8HGZjm3qi70Fp2gB8SLf.jpg",
+        "https://image.tmdb.org/t/p/w780/5zkLvvPk1Mb4Yf0JzHW6KDZZ41u.jpg",
         "https://image.tmdb.org/t/p/w780/5DPnxhB0rsshMFAvmBwAoJSqbmz.jpg",
         "https://image.tmdb.org/t/p/w780/27IITQqpqXAGRWeeNtRWoPW0Xxn.jpg",
         "https://image.tmdb.org/t/p/w780/kxHYBjGfy3clTbU8Y9rDVXrGLtI.jpg",
         "https://image.tmdb.org/t/p/w780/xq5oGSuhktFcynbGSSUuVO325pH.jpg",
-        "https://image.tmdb.org/t/p/w780/8txRYB8a5aYHLhzOY8TOXaTNa3W.jpg",
-        "https://image.tmdb.org/t/p/w780/xMBnofCrjfx7GLa5PL9LnYFl1sj.jpg"
+        "https://image.tmdb.org/t/p/w780/8txRYB8a5aYHLhzOY8TOXaTNa3W.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1595124"
     },
@@ -812,7 +806,7 @@
         "Romance",
         "Comédia"
       ],
-      "vote_average": 6.1,
+      "vote_average": 6.117,
       "providers": [],
       "videos": [
         {
@@ -860,7 +854,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.453,
+      "vote_average": 7.5,
       "providers": [
         {
           "id": 350,
@@ -916,7 +910,7 @@
         "Fantasia",
         "Família"
       ],
-      "vote_average": 5.939,
+      "vote_average": 6.0,
       "providers": [],
       "videos": [
         {
@@ -972,7 +966,7 @@
       "genres": [
         "Documentário"
       ],
-      "vote_average": 8.6,
+      "vote_average": 8.5,
       "providers": [],
       "videos": [
         {
