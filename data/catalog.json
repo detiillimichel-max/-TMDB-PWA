@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T20:03:18.232686+00:00",
+  "updated_at": "2026-11-29T07:28:39.399348+00:00",
   "region": "BR",
   "items": [
     {
@@ -8,7 +8,7 @@
       "title": "A Pescadora Solitária",
       "release_date": "2026-10-21",
       "poster": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "overview": "Uma pescadora condenada ao ostracismo contrata o fabricante de cestos local de criar um marido para ela, mas quando sua criação de vime se mostra inesperadamente extraordinária, a presença dele desperta ciúmes e agitação que ameaçam sua pacata vila.",
       "tagline": "",
       "runtime": 105,
@@ -17,7 +17,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.544,
       "providers": [],
       "videos": [
         {
@@ -117,7 +117,7 @@
         "Terror",
         "Thriller"
       ],
-      "vote_average": 7.202,
+      "vote_average": 7.13,
       "providers": [],
       "videos": [
         {
@@ -166,7 +166,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 6.636,
+      "vote_average": 6.644,
       "providers": [],
       "videos": [
         {
@@ -215,7 +215,7 @@
         "Guerra",
         "Drama"
       ],
-      "vote_average": 7.5,
+      "vote_average": 7.597,
       "providers": [
         {
           "id": 8,
@@ -271,7 +271,7 @@
         "Terror",
         "Mistério"
       ],
-      "vote_average": 6.673,
+      "vote_average": 6.7,
       "providers": [],
       "videos": [
         {
@@ -312,7 +312,7 @@
       "title": "Soldado Fantasma",
       "release_date": "2026-11-04",
       "poster": "https://image.tmdb.org/t/p/w500/h1MUn834b2u1FDQWObUBwp5jlHJ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/ggqvhSdAASrseKuMlzk51sbvbE8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hXcaOKFULsr7bawjAZJirYafMPb.jpg",
       "overview": "Um engenheiro de sistemas de armas e ex-boina verde protege seus vizinhos em Wyoming contra uma corporação implacável que ameaça sua comunidade rural.",
       "tagline": "",
       "runtime": 90,
@@ -320,7 +320,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.684,
+      "vote_average": 8.718,
       "providers": [],
       "videos": [
         {
@@ -344,6 +344,7 @@
       ],
       "director": "William Eubank",
       "images": [
+        "https://image.tmdb.org/t/p/w780/hXcaOKFULsr7bawjAZJirYafMPb.jpg",
         "https://image.tmdb.org/t/p/w780/ggqvhSdAASrseKuMlzk51sbvbE8.jpg",
         "https://image.tmdb.org/t/p/w780/nHhkgPp4kZUwlTTEZe5g3MoKl8g.jpg",
         "https://image.tmdb.org/t/p/w780/rhtE77mUo6I1LBGbtnVphRxcnQb.jpg",
@@ -367,7 +368,7 @@
         "Terror",
         "Ação"
       ],
-      "vote_average": 7.619,
+      "vote_average": 7.639,
       "providers": [],
       "videos": [
         {
@@ -408,7 +409,7 @@
       "title": "Sem Desistir",
       "release_date": "2026-11-11",
       "poster": "https://image.tmdb.org/t/p/w500/k0f4a5RVBwLJUq3UYXnfcOaXjCu.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/bjt53Hjqwl9VrtJkDv39GwmE1QN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
       "overview": "Depois que uma gangue violenta invade sua casa isolada, um veterano atormentado pela culpa e os netos que ele mal conhece precisam unir forças para sobreviver.",
       "tagline": "",
       "runtime": 140,
@@ -417,7 +418,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.9,
+      "vote_average": 6.828,
       "providers": [
         {
           "id": 8,
@@ -447,9 +448,9 @@
       ],
       "director": "Sidharta Tata",
       "images": [
+        "https://image.tmdb.org/t/p/w780/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
         "https://image.tmdb.org/t/p/w780/bjt53Hjqwl9VrtJkDv39GwmE1QN.jpg",
         "https://image.tmdb.org/t/p/w780/umxN2kMcUm6VoxSOdcEcQoXuC4q.jpg",
-        "https://image.tmdb.org/t/p/w780/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
         "https://image.tmdb.org/t/p/w780/1ngwrORtxlaCFMnJBTaQp2O2U3e.jpg",
         "https://image.tmdb.org/t/p/w780/idWYM68ru3F43zCR8nLksJSyG8V.jpg",
         "https://image.tmdb.org/t/p/w780/oFXfw4CynigC70uJ8tyHtJ9rv5u.jpg",
@@ -477,8 +478,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "xwt0tnhDhb4",
-          "name": "Best Pancakes in the County - Official Trailer (2026) Nicolas Cage, Justin Long",
+          "key": "OFGNjmOn0Y4",
+          "name": "Best Pancakes in the County | Official Trailer (Nicolas Cage, 2026)",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -520,7 +521,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.735,
+      "vote_average": 7.718,
       "providers": [],
       "videos": [
         {
@@ -585,7 +586,7 @@
         "Romance",
         "Comédia"
       ],
-      "vote_average": 6.77,
+      "vote_average": 6.774,
       "providers": [
         {
           "id": 8,
@@ -641,7 +642,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.437,
+      "vote_average": 7.4,
       "providers": [],
       "videos": [
         {
@@ -691,7 +692,7 @@
         "Romance",
         "Thriller"
       ],
-      "vote_average": 7.104,
+      "vote_average": 7.078,
       "providers": [],
       "videos": [
         {
@@ -743,7 +744,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.1,
+      "vote_average": 7.118,
       "providers": [
         {
           "id": 8,
@@ -806,7 +807,7 @@
         "Romance",
         "Comédia"
       ],
-      "vote_average": 6.117,
+      "vote_average": 6.159,
       "providers": [],
       "videos": [
         {
@@ -854,7 +855,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.5,
+      "vote_average": 7.599,
       "providers": [
         {
           "id": 350,
@@ -910,7 +911,7 @@
         "Fantasia",
         "Família"
       ],
-      "vote_average": 6.0,
+      "vote_average": 6.378,
       "providers": [],
       "videos": [
         {
@@ -966,7 +967,7 @@
       "genres": [
         "Documentário"
       ],
-      "vote_average": 8.5,
+      "vote_average": 8.536,
       "providers": [],
       "videos": [
         {
