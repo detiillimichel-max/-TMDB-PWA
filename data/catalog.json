@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:28:39.399348+00:00",
+  "updated_at": "2026-11-29T20:31:44.905712+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.544,
+      "vote_average": 7.5,
       "providers": [],
       "videos": [
         {
@@ -39,7 +39,7 @@
         "Richard E. Grant",
         "Phil Daniels"
       ],
-      "director": "Alex Huston Fischer",
+      "director": "Eleanor Wilson",
       "images": [
         "https://image.tmdb.org/t/p/w780/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
         "https://image.tmdb.org/t/p/w780/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
@@ -72,8 +72,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "rv4XN7az0Yc",
-          "name": "La Venganza del Charro Negro - Teaser Tráiler Oficial HD ",
+          "key": "ksIJ-ShGZv0",
+          "name": "La Venganza del Charro Negro [ Trailer Oficial ] Calidad HD",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -117,12 +117,12 @@
         "Terror",
         "Thriller"
       ],
-      "vote_average": 7.13,
+      "vote_average": 7.104,
       "providers": [],
       "videos": [
         {
-          "key": "unbInIcEv9w",
-          "name": "Breeder (2026) HD Trailer Oficial Subtitulado Español - Dot-Marie Jones - Terror/Thriller",
+          "key": "sgTVtpJUegQ",
+          "name": "BREEDER Official Trailer (NEW 2026)",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -166,7 +166,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 6.644,
+      "vote_average": 6.6,
       "providers": [],
       "videos": [
         {
@@ -215,7 +215,7 @@
         "Guerra",
         "Drama"
       ],
-      "vote_average": 7.597,
+      "vote_average": 7.51,
       "providers": [
         {
           "id": 8,
@@ -271,7 +271,7 @@
         "Terror",
         "Mistério"
       ],
-      "vote_average": 6.7,
+      "vote_average": 6.677,
       "providers": [],
       "videos": [
         {
@@ -320,7 +320,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.718,
+      "vote_average": 8.7,
       "providers": [],
       "videos": [
         {
@@ -368,7 +368,7 @@
         "Terror",
         "Ação"
       ],
-      "vote_average": 7.639,
+      "vote_average": 7.638,
       "providers": [],
       "videos": [
         {
@@ -408,7 +408,7 @@
       "type": "movie",
       "title": "Sem Desistir",
       "release_date": "2026-11-11",
-      "poster": "https://image.tmdb.org/t/p/w500/k0f4a5RVBwLJUq3UYXnfcOaXjCu.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/cPUtVN5sLRl8H5RvoxNbgBCFC4O.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
       "overview": "Depois que uma gangue violenta invade sua casa isolada, um veterano atormentado pela culpa e os netos que ele mal conhece precisam unir forças para sobreviver.",
       "tagline": "",
@@ -460,53 +460,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1616687"
     },
     {
-      "id": 1615596,
-      "type": "movie",
-      "title": "Best Pancakes in the County",
-      "release_date": "2026-11-12",
-      "poster": "https://image.tmdb.org/t/p/w500/wXVYDQl2ENk3NhT1ETS4C8cAEOC.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/34eWzsWpZa17DqT8KeL5InlvRK7.jpg",
-      "overview": "Sinopse não disponível.",
-      "tagline": "",
-      "runtime": 91,
-      "genres": [
-        "Ação",
-        "Thriller",
-        "Crime"
-      ],
-      "vote_average": 6.0,
-      "providers": [],
-      "videos": [
-        {
-          "key": "OFGNjmOn0Y4",
-          "name": "Best Pancakes in the County | Official Trailer (Nicolas Cage, 2026)",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
-      "cast": [
-        "Nicolas Cage",
-        "Justin Long",
-        "Shelley Hennig",
-        "Ravi Patel",
-        "Brandon Mychal Smith",
-        "Kelly Greyson",
-        "Jaylen Moore",
-        "Michael Sirow"
-      ],
-      "director": "Ken Sanzel",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/34eWzsWpZa17DqT8KeL5InlvRK7.jpg",
-        "https://image.tmdb.org/t/p/w780/J07IuhpnFtT4Ag7b2BXNauym3E.jpg",
-        "https://image.tmdb.org/t/p/w780/mPGrXA0WHnaAPFaoxPCYmpbEBRk.jpg",
-        "https://image.tmdb.org/t/p/w780/kmfJjV73M4dRaL7vf4N5t7fe6Wl.jpg",
-        "https://image.tmdb.org/t/p/w780/spEyPut2NTRM66Pd0VNZLojXa7e.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1615596"
-    },
-    {
       "id": 1300968,
       "type": "movie",
       "title": "Jogos Vorazes: Amanhecer na Colheita",
@@ -521,7 +474,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.718,
+      "vote_average": 7.715,
       "providers": [],
       "videos": [
         {
@@ -551,10 +504,10 @@
       ],
       "cast": [
         "Joseph Zada",
-        "Ralph Fiennes",
-        "Jesse Plemons",
-        "Glenn Close",
         "Mckenna Grace",
+        "Jesse Plemons",
+        "Ralph Fiennes",
+        "Glenn Close",
         "Whitney Peak",
         "Elle Fanning",
         "Kieran Culkin"
@@ -562,13 +515,13 @@
       "director": "Francis Lawrence",
       "images": [
         "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+        "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
         "https://image.tmdb.org/t/p/w780/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
         "https://image.tmdb.org/t/p/w780/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
         "https://image.tmdb.org/t/p/w780/qW47xOGl0dOMRUtAS2XugBlOO1t.jpg",
         "https://image.tmdb.org/t/p/w780/l1QkmF1vuYk65Y3pCNe8K5gJ0Wk.jpg",
         "https://image.tmdb.org/t/p/w780/497KYpXqaxh99RPMVmsxAg76Nal.jpg",
-        "https://image.tmdb.org/t/p/w780/9B3AMSs7A3bqqFLKlOv6W4LyAHG.jpg",
-        "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg"
+        "https://image.tmdb.org/t/p/w780/9B3AMSs7A3bqqFLKlOv6W4LyAHG.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1300968"
     },
@@ -636,7 +589,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
       "overview": "Rama é um príncipe cujo destino é marcado pelo sacrifício, enquanto Ravana é um rei imortal movido pela vingança. Uma profecia une os destinos dos dois.",
       "tagline": "A maior história da humanidade ganha vida.",
-      "runtime": 195,
+      "runtime": 193,
       "genres": [
         "Fantasia",
         "Ação",
@@ -678,56 +631,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/656908"
     },
     {
-      "id": 1568060,
-      "type": "movie",
-      "title": "Perfeitos Mentirosos",
-      "release_date": "2026-11-20",
-      "poster": "https://image.tmdb.org/t/p/w500/lKgbxuLuupPgIUAw0Ren7ZlOHLg.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg",
-      "overview": "Jude Derry chega à exclusiva Universidade de Tagus com uma missão secreta: se infiltrar no círculo dos irmãos Cash e descobrir a verdade sobre a morte do irmão dela. O que começa como vingança vira um perigoso triângulo de sedução, atração proibida e mentiras, que a empurra rumo a uma verdade para a qual talvez ela não esteja preparada. Baseado no romance de Alex Mírez.",
-      "tagline": "",
-      "runtime": 108,
-      "genres": [
-        "Drama",
-        "Romance",
-        "Thriller"
-      ],
-      "vote_average": 7.078,
-      "providers": [],
-      "videos": [
-        {
-          "key": "rjmsRsHvg_Q",
-          "name": "Perfeitos Mentirosos | Trailer Oficial | Prime Video",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Irene Balmes",
-        "Глеб Абросимов",
-        "Pau Simon",
-        "Pablo Scapigliati",
-        "Asier Etxeandia",
-        "Irene Ferreiro",
-        "Silvia Kal",
-        "Jorge Motos"
-      ],
-      "director": "Jesús Colmenar",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg",
-        "https://image.tmdb.org/t/p/w780/2kJQcGmQsxQnBMQP1ZhtX4Ra6CO.jpg",
-        "https://image.tmdb.org/t/p/w780/fM4nlx2lwoTla790wJJ9SoKdcrT.jpg",
-        "https://image.tmdb.org/t/p/w780/1O3qRwSo1acGMWvof1Ad859DzdZ.jpg",
-        "https://image.tmdb.org/t/p/w780/ylYK5Zc8AdZHwuSwt4pe8gGXm83.jpg",
-        "https://image.tmdb.org/t/p/w780/rUVCwT0tgONxYOEjPah67qnxeet.jpg",
-        "https://image.tmdb.org/t/p/w780/zMATnamQSzg5TRUMZjITlePlnMY.jpg",
-        "https://image.tmdb.org/t/p/w780/fvgDqHyYQBmOmfopvzX4dGLcQOO.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1568060"
-    },
-    {
       "id": 1595124,
       "type": "movie",
       "title": "Tipo Irmãs",
@@ -744,7 +647,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.118,
+      "vote_average": 7.2,
       "providers": [
         {
           "id": 8,
@@ -799,7 +702,7 @@
       "title": "Correndo para o Natal",
       "release_date": "2026-11-23",
       "poster": "https://image.tmdb.org/t/p/w500/38xHqU2bKbsXs0KD8bXtrDFpc8n.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/x6kwEsxxqLIoqpIrZOXRV0LORqm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
       "overview": "Os editores rivais Ryan Mitchell e Hannah Hendricks não podem voar por causa de uma tempestade e são obrigados a dividir um carro alugado para chegar em Nova York, onde uma reunião pode salvar suas carreiras. À medida que imprevistos na estrada e paradas em cidadezinhas acontecem, o espírito natalino vai transformando a rivalidade entre eles em algo inesperado.",
       "tagline": "",
       "runtime": 110,
@@ -807,7 +710,7 @@
         "Romance",
         "Comédia"
       ],
-      "vote_average": 6.159,
+      "vote_average": 6.099,
       "providers": [],
       "videos": [
         {
@@ -831,14 +734,14 @@
       ],
       "director": "Carlson Young",
       "images": [
+        "https://image.tmdb.org/t/p/w780/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
         "https://image.tmdb.org/t/p/w780/x6kwEsxxqLIoqpIrZOXRV0LORqm.jpg",
         "https://image.tmdb.org/t/p/w780/41DVIYKlQTuYievhZSlroBafBmW.jpg",
         "https://image.tmdb.org/t/p/w780/6bSaWdMW4KE15oVQXBO8klHrkVX.jpg",
         "https://image.tmdb.org/t/p/w780/r7lqFWOrHLUw5LKDheRV7y4JV6A.jpg",
         "https://image.tmdb.org/t/p/w780/liEL99zHVy9U1ggzACqgDH9ujQv.jpg",
         "https://image.tmdb.org/t/p/w780/5yfUd1bWEd6eJAaZrLjhE41dCal.jpg",
-        "https://image.tmdb.org/t/p/w780/6S5G9OeBpggwlcEvF1rO5AJCmw9.jpg",
-        "https://image.tmdb.org/t/p/w780/fkJixsoSsCTbfz6b3HkGkxilswV.jpg"
+        "https://image.tmdb.org/t/p/w780/6S5G9OeBpggwlcEvF1rO5AJCmw9.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1611767"
     },
@@ -855,7 +758,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.599,
+      "vote_average": 7.691,
       "providers": [
         {
           "id": 350,
@@ -897,6 +800,55 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1280115"
     },
     {
+      "id": 1400336,
+      "type": "movie",
+      "title": "Entrando Numa Grande Fria",
+      "release_date": "2026-11-25",
+      "poster": "https://image.tmdb.org/t/p/w500/aoJYSUEBOS1MYEf4nqjsH0K3PWB.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "overview": "Henry, filho de Greg e Pam Focker, enfrenta o caos familiar ao decidir se casar com uma mulher de personalidade forte que parece ser totalmente incompatível com ele.",
+      "tagline": "O círculo de confiança acaba de ficar maior.",
+      "runtime": 105,
+      "genres": [
+        "Comédia",
+        "Romance"
+      ],
+      "vote_average": 7.16,
+      "providers": [],
+      "videos": [
+        {
+          "key": "QXKcb7lJTXA",
+          "name": "Trailer Oficial",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Ben Stiller",
+        "Robert De Niro",
+        "Ariana Grande",
+        "Skyler Gisondo",
+        "Teri Polo",
+        "Beanie Feldstein",
+        "Eduardo Franco",
+        "Owen Wilson"
+      ],
+      "director": "John Hamburg",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+        "https://image.tmdb.org/t/p/w780/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+        "https://image.tmdb.org/t/p/w780/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+        "https://image.tmdb.org/t/p/w780/5eXAgqztpwmihfUlnr4020c1FuV.jpg",
+        "https://image.tmdb.org/t/p/w780/gxzFbGgGugDNXdLNPjB5RaTbAXN.jpg",
+        "https://image.tmdb.org/t/p/w780/AttXyiHvoOlqYXmAgO8EmgSt5ZC.jpg",
+        "https://image.tmdb.org/t/p/w780/jTNyKQdcSGJB06Nvc14276ZdbiZ.jpg",
+        "https://image.tmdb.org/t/p/w780/doPExtM3bMPIaibkDQ7IkKSqEYb.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1400336"
+    },
+    {
       "id": 1538497,
       "type": "movie",
       "title": "Enfeitiçadas: Bem-vindos a Hexe",
@@ -911,7 +863,7 @@
         "Fantasia",
         "Família"
       ],
-      "vote_average": 6.378,
+      "vote_average": 6.472,
       "providers": [],
       "videos": [
         {
@@ -967,7 +919,7 @@
       "genres": [
         "Documentário"
       ],
-      "vote_average": 8.536,
+      "vote_average": 8.5,
       "providers": [],
       "videos": [
         {
@@ -1009,6 +961,58 @@
         "https://image.tmdb.org/t/p/w780/9rPqDhrZu82mI3ckisMWIKKJod8.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1765072"
+    },
+    {
+      "id": 1480665,
+      "type": "movie",
+      "title": "Quasímodo: A Alma de Paris",
+      "release_date": "2026-11-27",
+      "poster": "https://image.tmdb.org/t/p/w500/gs5gsFA8FN9Oxur6utsCwjVDh78.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "overview": "Enquanto a cólera ameaça devastar a cidade de Paris em 1830, um corcunda é caçado para experimentos médicos e fica dividido entre o caos político e um amor impossível.",
+      "tagline": "",
+      "runtime": 106,
+      "genres": [
+        "Drama"
+      ],
+      "vote_average": 6.7,
+      "providers": [
+        {
+          "id": 8,
+          "name": "Netflix",
+          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+        }
+      ],
+      "videos": [
+        {
+          "key": "ybAyHq1-EtY",
+          "name": "Quasímodo: A Alma de Paris | Trailer oficial | Netflix",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Vincent Cassel",
+        "Karim Leklou",
+        "Daphné Patakia",
+        "Benjamin Voisin",
+        "Noémie Lvovsky",
+        "Sébastien Pouderoux",
+        "Eli Nachmani",
+        "Alexis Rosenstiehl"
+      ],
+      "director": "Jean-François Richet",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+        "https://image.tmdb.org/t/p/w780/fILFJb7okqkNdzAataH4CxywwZX.jpg",
+        "https://image.tmdb.org/t/p/w780/dVhJEClwQnNp8ynGkxJbPR2hpJ4.jpg",
+        "https://image.tmdb.org/t/p/w780/de3ZYPwpcrHM1EErSoTNgtNr1R6.jpg",
+        "https://image.tmdb.org/t/p/w780/kY4YKQMPM65XvaeTF4VKpjeaY36.jpg",
+        "https://image.tmdb.org/t/p/w780/mqoQ4oJfEZ8X7pt3GnjmJGzD1zE.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1480665"
     },
     {
       "id": 1003596,
