@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T20:31:44.905712+00:00",
+  "updated_at": "2026-11-30T08:23:45.846386+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,12 +17,12 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.5,
+      "vote_average": 7.521,
       "providers": [],
       "videos": [
         {
-          "key": "u_P-81BiJxI",
-          "name": "A Pescadora Solitária 2026 | Trailer Final Oficial Wicker Olivia Colman Alexander Skarsgård",
+          "key": "MWvYAq8bceg",
+          "name": "A Pescadora Solitária ( Wicker ) - Trailer Legendado (2026) Olivia Colman, Alexander Skarsgård",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -53,6 +53,88 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1195803"
     },
     {
+      "id": 1400940,
+      "type": "movie",
+      "title": "Cara-de-Barro",
+      "release_date": "2026-10-22",
+      "poster": "https://image.tmdb.org/t/p/w500/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "overview": "A ascensão meteórica de Matt Hagen de garoto das ruas de Gotham a astro de Hollywood é tragicamente interrompida quando as ações de um chefão do crime local o deixam terrivelmente desfigurado. Abandonado por sua equipe e sem nada, Matt busca um tratamento de ponta que, milagrosamente, o devolve à sua antiga forma... mas que também afeta, de maneira inesperada, sua percepção da realidade, lançando-o em uma espiral destrutiva de obsessão e vingança.",
+      "tagline": "Enfrente o medo cara a cara.",
+      "runtime": 109,
+      "genres": [
+        "Terror",
+        "Thriller",
+        "Ficção científica"
+      ],
+      "vote_average": 7.389,
+      "providers": [],
+      "videos": [
+        {
+          "key": "Qn17zXheL6Q",
+          "name": "Cara-De-Barro | Trailer Final Oficial Dublado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "UYU8hTM-rfM",
+          "name": "Cara de Barro | Trailer Final Oficial",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "0UNpg8OZueI",
+          "name": "Cara-de-Barro | Trailer Oficial Dublado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "otWwAkuEnPc",
+          "name": "Cara de Barro | Trailer Oficial",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "m4G1Sfz1qeU",
+          "name": "Teaser Oficial",
+          "type": "Teaser",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Tom Rhys Harries",
+        "Naomi Ackie",
+        "Eddie Marsan",
+        "Max Minghella",
+        "David Dencik",
+        "Francesca Corney",
+        "Ruby Sear",
+        "Wil Coban"
+      ],
+      "director": "James Watkins",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+        "https://image.tmdb.org/t/p/w780/xSDoxv4pHvs4xZjvTb0Iqg1A6ro.jpg",
+        "https://image.tmdb.org/t/p/w780/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg",
+        "https://image.tmdb.org/t/p/w780/kVtOcoUJ68chBD2tmERkdWz7lK5.jpg",
+        "https://image.tmdb.org/t/p/w780/VnT9D7NogVWrmN2UuT30exIYPh.jpg",
+        "https://image.tmdb.org/t/p/w780/3YHeDqu5MCyqan4ptiY8q726vzU.jpg",
+        "https://image.tmdb.org/t/p/w780/3QyLZOEJJgBSDhnE1Ma3QzI82aT.jpg",
+        "https://image.tmdb.org/t/p/w780/tTx9LSJ6qRhs37UBWWongBrqeqP.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1400940"
+    },
+    {
       "id": 1406492,
       "type": "movie",
       "title": "La venganza del Charro Negro",
@@ -72,8 +154,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "ksIJ-ShGZv0",
-          "name": "La Venganza del Charro Negro [ Trailer Oficial ] Calidad HD",
+          "key": "LVx6fGU6GzQ",
+          "name": "LA VENGANZA DEL CHARRO NEGRO Teaser Oficial Español (2026)",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -106,9 +188,9 @@
     {
       "id": 1496696,
       "type": "movie",
-      "title": "Breeder",
+      "title": "O Criadouro",
       "release_date": "2026-10-28",
-      "poster": "https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/kRkUuYQixMCOElVMvS0rMqB1OYX.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
       "overview": "Uma excêntrica criadora de poodles atrai uma estudante universitária sem dinheiro para seu rancho remoto com a promessa de financiar sua pesquisa. Mas, como ela logo descobre, há um problema.",
       "tagline": "",
@@ -117,7 +199,7 @@
         "Terror",
         "Thriller"
       ],
-      "vote_average": 7.104,
+      "vote_average": 7.116,
       "providers": [],
       "videos": [
         {
@@ -166,7 +248,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 6.6,
+      "vote_average": 6.638,
       "providers": [],
       "videos": [
         {
@@ -215,7 +297,7 @@
         "Guerra",
         "Drama"
       ],
-      "vote_average": 7.51,
+      "vote_average": 7.496,
       "providers": [
         {
           "id": 8,
@@ -271,7 +353,7 @@
         "Terror",
         "Mistério"
       ],
-      "vote_average": 6.677,
+      "vote_average": 6.7,
       "providers": [],
       "videos": [
         {
@@ -320,7 +402,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.7,
+      "vote_average": 8.65,
       "providers": [],
       "videos": [
         {
@@ -354,56 +436,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1562642"
     },
     {
-      "id": 1381071,
-      "type": "movie",
-      "title": "Godzilla Minus Zero",
-      "release_date": "2026-11-05",
-      "poster": "https://image.tmdb.org/t/p/w500/ebVZ8n64rtHsSItTei4EgTKzPVu.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
-      "overview": "A guerra reduziu o Japão a zero, e o Godzilla mergulhou-o no negativo. Passaram-se dois anos desde então, e o país tem enfrentado lutas agonizantes para alcançar a recuperação e, finalmente, voltar à vida normal. No momento em que a humanidade conseguiu se agarrar a uma paz conquistada com dificuldade, surge uma nova ameaça, esmagando a esperança num instante.",
-      "tagline": "Não existe uma terceira vez. Tudo termina aqui.",
-      "runtime": 135,
-      "genres": [
-        "Ficção científica",
-        "Terror",
-        "Ação"
-      ],
-      "vote_average": 7.638,
-      "providers": [],
-      "videos": [
-        {
-          "key": "QneeQgZnKpo",
-          "name": "Teaser Oficial",
-          "type": "Teaser",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Ryunosuke Kamiki",
-        "Minami Hamabe",
-        "Hidetaka Yoshioka",
-        "田中泯",
-        "長澤まさみ",
-        "Yuki Yamada",
-        "Kuranosuke Sasaki",
-        "Sakura Ando"
-      ],
-      "director": "Takashi Yamazaki",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
-        "https://image.tmdb.org/t/p/w780/drSQQgzsgXt9NIO9I2n6Bp4lBci.jpg",
-        "https://image.tmdb.org/t/p/w780/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
-        "https://image.tmdb.org/t/p/w780/oiL12oK3fiWCV6lA8zslI3H6zRK.jpg",
-        "https://image.tmdb.org/t/p/w780/7QRn1bNoETZcCgdvtJpBCz67Rtv.jpg",
-        "https://image.tmdb.org/t/p/w780/92SalmRlhl2nuSxNEBIRhpoUW68.jpg",
-        "https://image.tmdb.org/t/p/w780/2OQw6NMAX94Oh0N7EvrB6Y9Zwzd.jpg",
-        "https://image.tmdb.org/t/p/w780/qWZp9e4kDPFJgLFZrjGIRkDSn2S.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1381071"
-    },
-    {
       "id": 1616687,
       "type": "movie",
       "title": "Sem Desistir",
@@ -418,7 +450,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.828,
+      "vote_average": 6.8,
       "providers": [
         {
           "id": 8,
@@ -465,7 +497,7 @@
       "title": "Jogos Vorazes: Amanhecer na Colheita",
       "release_date": "2026-11-18",
       "poster": "https://image.tmdb.org/t/p/w500/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
       "overview": "Revisite o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
       "tagline": "O massacre mais voraz de todos os tempos!",
       "runtime": 158,
@@ -474,7 +506,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.715,
+      "vote_average": 7.674,
       "providers": [],
       "videos": [
         {
@@ -539,7 +571,7 @@
         "Romance",
         "Comédia"
       ],
-      "vote_average": 6.774,
+      "vote_average": 6.8,
       "providers": [
         {
           "id": 8,
@@ -710,7 +742,7 @@
         "Romance",
         "Comédia"
       ],
-      "vote_average": 6.099,
+      "vote_average": 6.156,
       "providers": [],
       "videos": [
         {
@@ -758,7 +790,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.691,
+      "vote_average": 7.979,
       "providers": [
         {
           "id": 350,
@@ -813,7 +845,7 @@
         "Comédia",
         "Romance"
       ],
-      "vote_average": 7.16,
+      "vote_average": 7.1,
       "providers": [],
       "videos": [
         {
@@ -859,11 +891,13 @@
       "tagline": "Algo está acontecendo com Billie...",
       "runtime": 103,
       "genres": [
+        "Aventura",
         "Animação",
         "Fantasia",
-        "Família"
+        "Família",
+        "Comédia"
       ],
-      "vote_average": 6.472,
+      "vote_average": 6.5,
       "providers": [],
       "videos": [
         {
@@ -975,7 +1009,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 6.7,
+      "vote_average": 6.678,
       "providers": [
         {
           "id": 8,
