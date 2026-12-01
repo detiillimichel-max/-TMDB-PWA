@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T08:23:45.846386+00:00",
+  "updated_at": "2026-12-01T02:04:49.480382+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,12 +17,12 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.521,
+      "vote_average": 7.529,
       "providers": [],
       "videos": [
         {
-          "key": "MWvYAq8bceg",
-          "name": "A Pescadora Solitária ( Wicker ) - Trailer Legendado (2026) Olivia Colman, Alexander Skarsgård",
+          "key": "u_P-81BiJxI",
+          "name": "A Pescadora Solitária 2026 | Trailer Final Oficial Wicker Olivia Colman Alexander Skarsgård",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -67,7 +67,7 @@
         "Thriller",
         "Ficção científica"
       ],
-      "vote_average": 7.389,
+      "vote_average": 7.385,
       "providers": [],
       "videos": [
         {
@@ -123,12 +123,12 @@
       ],
       "director": "James Watkins",
       "images": [
-        "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
         "https://image.tmdb.org/t/p/w780/xSDoxv4pHvs4xZjvTb0Iqg1A6ro.jpg",
+        "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
         "https://image.tmdb.org/t/p/w780/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg",
-        "https://image.tmdb.org/t/p/w780/kVtOcoUJ68chBD2tmERkdWz7lK5.jpg",
         "https://image.tmdb.org/t/p/w780/VnT9D7NogVWrmN2UuT30exIYPh.jpg",
-        "https://image.tmdb.org/t/p/w780/3YHeDqu5MCyqan4ptiY8q726vzU.jpg",
+        "https://image.tmdb.org/t/p/w780/kVtOcoUJ68chBD2tmERkdWz7lK5.jpg",
+        "https://image.tmdb.org/t/p/w780/nNdH5t0BPZ9Wjobj58p2D86HtJb.jpg",
         "https://image.tmdb.org/t/p/w780/3QyLZOEJJgBSDhnE1Ma3QzI82aT.jpg",
         "https://image.tmdb.org/t/p/w780/tTx9LSJ6qRhs37UBWWongBrqeqP.jpg"
       ],
@@ -154,8 +154,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "LVx6fGU6GzQ",
-          "name": "LA VENGANZA DEL CHARRO NEGRO Teaser Oficial Español (2026)",
+          "key": "JUOrtZmJoKY",
+          "name": "La Venganza del Charro Negro Teaser OFICIAL",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -199,7 +199,7 @@
         "Terror",
         "Thriller"
       ],
-      "vote_average": 7.116,
+      "vote_average": 7.144,
       "providers": [],
       "videos": [
         {
@@ -235,55 +235,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1496696"
     },
     {
-      "id": 1294189,
-      "type": "movie",
-      "title": "Fuga Mortal",
-      "release_date": "2026-10-29",
-      "poster": "https://image.tmdb.org/t/p/w500/3QX08keJGtcIJsCyy4Mdaq28ZGq.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/uAe2LEuZ2xg312FY7D8Ei4bl0aG.jpg",
-      "overview": "Um herói de guerra falsamente acusado, sem nada a perder, lidera a polícia em uma épica perseguição televisiva de carro pelo país, ajudado por membros de seu antigo batalhão das Forças Especiais do Exército e monitorado de perto por um público fascinado que torce por sua fuga segura.",
-      "tagline": "Os inocentes não fogem. Eles dirigem.",
-      "runtime": 100,
-      "genres": [
-        "Ação",
-        "Thriller"
-      ],
-      "vote_average": 6.638,
-      "providers": [],
-      "videos": [
-        {
-          "key": "v8HyRrwocR4",
-          "name": "Fuga Mortal | Trailer Oficial | Prime Video",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Liam Neeson",
-        "Marisa Tomei",
-        "Ving Rhames",
-        "Marcus Thomas",
-        "Michael Chiklis",
-        "Maurice Marvel Meredith",
-        "Brett Tucker",
-        "Ryan Morgan"
-      ],
-      "director": "Mark Vanselow",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/uAe2LEuZ2xg312FY7D8Ei4bl0aG.jpg",
-        "https://image.tmdb.org/t/p/w780/bySCyjQXNPgsnLTlgJpSMnRazPD.jpg",
-        "https://image.tmdb.org/t/p/w780/fEpP7Kib3LeUz0ckTsNJ52cl1k0.jpg",
-        "https://image.tmdb.org/t/p/w780/byuwrUG1nkGv8a2lGkBmD7pULo6.jpg",
-        "https://image.tmdb.org/t/p/w780/lN1UjjelengJU9W4o0YxuQzPJv9.jpg",
-        "https://image.tmdb.org/t/p/w780/aezAUwTATFwXVvN1HUTglE8NGwu.jpg",
-        "https://image.tmdb.org/t/p/w780/iRIhPqqoUHiFBxn8oYf3gCQnaKk.jpg",
-        "https://image.tmdb.org/t/p/w780/mfWwnoRLARGXAqZ1B8bP8SFIqF6.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1294189"
-    },
-    {
       "id": 1458300,
       "type": "movie",
       "title": "The Mosquito Bowl",
@@ -297,7 +248,7 @@
         "Guerra",
         "Drama"
       ],
-      "vote_average": 7.496,
+      "vote_average": 7.484,
       "providers": [
         {
           "id": 8,
@@ -353,7 +304,7 @@
         "Terror",
         "Mistério"
       ],
-      "vote_average": 6.7,
+      "vote_average": 6.66,
       "providers": [],
       "videos": [
         {
@@ -394,7 +345,7 @@
       "title": "Soldado Fantasma",
       "release_date": "2026-11-04",
       "poster": "https://image.tmdb.org/t/p/w500/h1MUn834b2u1FDQWObUBwp5jlHJ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hXcaOKFULsr7bawjAZJirYafMPb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/oG2xaOERbYKs9RtEtOBkkDqqChb.jpg",
       "overview": "Um engenheiro de sistemas de armas e ex-boina verde protege seus vizinhos em Wyoming contra uma corporação implacável que ameaça sua comunidade rural.",
       "tagline": "",
       "runtime": 90,
@@ -402,7 +353,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.65,
+      "vote_average": 8.643,
       "providers": [],
       "videos": [
         {
@@ -426,11 +377,11 @@
       ],
       "director": "William Eubank",
       "images": [
+        "https://image.tmdb.org/t/p/w780/oG2xaOERbYKs9RtEtOBkkDqqChb.jpg",
+        "https://image.tmdb.org/t/p/w780/nHhkgPp4kZUwlTTEZe5g3MoKl8g.jpg",
         "https://image.tmdb.org/t/p/w780/hXcaOKFULsr7bawjAZJirYafMPb.jpg",
         "https://image.tmdb.org/t/p/w780/ggqvhSdAASrseKuMlzk51sbvbE8.jpg",
-        "https://image.tmdb.org/t/p/w780/nHhkgPp4kZUwlTTEZe5g3MoKl8g.jpg",
         "https://image.tmdb.org/t/p/w780/rhtE77mUo6I1LBGbtnVphRxcnQb.jpg",
-        "https://image.tmdb.org/t/p/w780/oG2xaOERbYKs9RtEtOBkkDqqChb.jpg",
         "https://image.tmdb.org/t/p/w780/xN8v8UqG14qOFXSOgc0JrHsB1lN.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1562642"
@@ -450,7 +401,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.8,
+      "vote_average": 6.863,
       "providers": [
         {
           "id": 8,
@@ -492,6 +443,63 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1616687"
     },
     {
+      "id": 1567605,
+      "type": "movie",
+      "title": "Ebenezer e os Fantasmas do Natal",
+      "release_date": "2026-11-12",
+      "poster": "https://image.tmdb.org/t/p/w500/7MBeM27NNcCYUszjTNYJUycPDhV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "overview": "Ebenezer Scrooge é um velho avarento que recebe a visita do fantasma de seu antigo sócio, Jacob Marley, e dos Espíritos do Natal Passado, Presente e Futuro. Os encontros o força a confrontar o próprio passado e a lutar por uma segunda chance de ser feliz.",
+      "tagline": "Antes de ser Scrooge, ele era Ebenézer.",
+      "runtime": 115,
+      "genres": [
+        "Fantasia",
+        "Comédia"
+      ],
+      "vote_average": 7.521,
+      "providers": [],
+      "videos": [
+        {
+          "key": "jouBFFKteGY",
+          "name": "Trailer Oficial 2 | DUB",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "x4VyyZONfPE",
+          "name": "Trailer Oficial | DUB",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Johnny Depp",
+        "Rupert Grint",
+        "Daisy Ridley",
+        "Ian McKellen",
+        "Andrea Riseborough",
+        "Sam Claflin",
+        "Tramell Tillman",
+        "Arthur Conti"
+      ],
+      "director": "Ti West",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+        "https://image.tmdb.org/t/p/w780/fdOVxyNNL95SuI8BGaN6vudEuYX.jpg",
+        "https://image.tmdb.org/t/p/w780/bF6nvHAt2jU7PnkOI4cnaUF2DZn.jpg",
+        "https://image.tmdb.org/t/p/w780/oveb9ughaDh4GkjmVHvSgFnEzlM.jpg",
+        "https://image.tmdb.org/t/p/w780/bG8uwYAq5Y9bPDaoxq2eHjopA9T.jpg",
+        "https://image.tmdb.org/t/p/w780/1xlpGn67p0rYP9tJq5W0H8NGXsL.jpg",
+        "https://image.tmdb.org/t/p/w780/vrzZM9fdevl2syF6igHAMfRAwP8.jpg",
+        "https://image.tmdb.org/t/p/w780/6VlTpWnm6DjNlK1NKFv1o4eMU33.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1567605"
+    },
+    {
       "id": 1300968,
       "type": "movie",
       "title": "Jogos Vorazes: Amanhecer na Colheita",
@@ -506,7 +514,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.674,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
@@ -546,8 +554,8 @@
       ],
       "director": "Francis Lawrence",
       "images": [
-        "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
         "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+        "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
         "https://image.tmdb.org/t/p/w780/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
         "https://image.tmdb.org/t/p/w780/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
         "https://image.tmdb.org/t/p/w780/qW47xOGl0dOMRUtAS2XugBlOO1t.jpg",
@@ -571,7 +579,7 @@
         "Romance",
         "Comédia"
       ],
-      "vote_average": 6.8,
+      "vote_average": 6.785,
       "providers": [
         {
           "id": 8,
@@ -627,7 +635,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.449,
       "providers": [],
       "videos": [
         {
@@ -679,7 +687,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.2,
+      "vote_average": 7.162,
       "providers": [
         {
           "id": 8,
@@ -742,7 +750,7 @@
         "Romance",
         "Comédia"
       ],
-      "vote_average": 6.156,
+      "vote_average": 6.245,
       "providers": [],
       "videos": [
         {
@@ -767,13 +775,13 @@
       "director": "Carlson Young",
       "images": [
         "https://image.tmdb.org/t/p/w780/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+        "https://image.tmdb.org/t/p/w780/ouvyKKbxVOQZLKDufQH5nF8ajh1.jpg",
         "https://image.tmdb.org/t/p/w780/x6kwEsxxqLIoqpIrZOXRV0LORqm.jpg",
         "https://image.tmdb.org/t/p/w780/41DVIYKlQTuYievhZSlroBafBmW.jpg",
         "https://image.tmdb.org/t/p/w780/6bSaWdMW4KE15oVQXBO8klHrkVX.jpg",
         "https://image.tmdb.org/t/p/w780/r7lqFWOrHLUw5LKDheRV7y4JV6A.jpg",
         "https://image.tmdb.org/t/p/w780/liEL99zHVy9U1ggzACqgDH9ujQv.jpg",
-        "https://image.tmdb.org/t/p/w780/5yfUd1bWEd6eJAaZrLjhE41dCal.jpg",
-        "https://image.tmdb.org/t/p/w780/6S5G9OeBpggwlcEvF1rO5AJCmw9.jpg"
+        "https://image.tmdb.org/t/p/w780/5yfUd1bWEd6eJAaZrLjhE41dCal.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1611767"
     },
@@ -790,7 +798,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.979,
+      "vote_average": 7.95,
       "providers": [
         {
           "id": 350,
@@ -845,7 +853,7 @@
         "Comédia",
         "Romance"
       ],
-      "vote_average": 7.1,
+      "vote_average": 7.183,
       "providers": [],
       "videos": [
         {
@@ -876,7 +884,7 @@
         "https://image.tmdb.org/t/p/w780/gxzFbGgGugDNXdLNPjB5RaTbAXN.jpg",
         "https://image.tmdb.org/t/p/w780/AttXyiHvoOlqYXmAgO8EmgSt5ZC.jpg",
         "https://image.tmdb.org/t/p/w780/jTNyKQdcSGJB06Nvc14276ZdbiZ.jpg",
-        "https://image.tmdb.org/t/p/w780/doPExtM3bMPIaibkDQ7IkKSqEYb.jpg"
+        "https://image.tmdb.org/t/p/w780/cYSrXQo8UDq44FCyWXPBRrGFOl2.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1400336"
     },
@@ -891,8 +899,8 @@
       "tagline": "Algo está acontecendo com Billie...",
       "runtime": 103,
       "genres": [
-        "Aventura",
         "Animação",
+        "Aventura",
         "Fantasia",
         "Família",
         "Comédia"
@@ -941,62 +949,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1538497"
     },
     {
-      "id": 1765072,
-      "type": "movie",
-      "title": "Tudo Pode Ser Visto",
-      "release_date": "2026-11-26",
-      "poster": "https://image.tmdb.org/t/p/w500/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-      "overview": "Trinta e quatro dias antes de ser enviada para a prisão, a notória fundadora do Vale do Silício, Elizabeth Holmes, convida uma equipe de filmagem cética para documentar cada passo seu. O que começa como um retrato íntimo de uma criminosa enigmática se transforma em uma jornada alucinante de três anos rumo ao abismo.",
-      "tagline": "Ver para crer.",
-      "runtime": 175,
-      "genres": [
-        "Documentário"
-      ],
-      "vote_average": 8.5,
-      "providers": [],
-      "videos": [
-        {
-          "key": "SRIfMnMrzsg",
-          "name": "Tudo pode ser visto | Trailer",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "jqYc3U81B28",
-          "name": "Tudo Pode Ser Visto - Trailer Legendado (2026)",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Elizabeth Holmes",
-        "Nathan Fielder",
-        "Billy Evans",
-        "Amanda Seyfried",
-        "Christopher Abbott",
-        "Lance Oppenheim",
-        "Christian Rasmus Holmes IV",
-        "Noel Anne Holmes"
-      ],
-      "director": "Nathan Fielder",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/tSyQHEFeufaC3Q29uTb2s35YaLl.jpg",
-        "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-        "https://image.tmdb.org/t/p/w780/4W04y3gVE60o1ELosscjxUajC3G.jpg",
-        "https://image.tmdb.org/t/p/w780/rrbbzCyS45yooXpUGJatfptlHYI.jpg",
-        "https://image.tmdb.org/t/p/w780/nhIL3O4W9h5V5JbNQm7yjoDk3So.jpg",
-        "https://image.tmdb.org/t/p/w780/gsSAPAcHDSQOSIDZVm1alSZpDCv.jpg",
-        "https://image.tmdb.org/t/p/w780/edYRAs5wYv9QC4VrHcnUEeiaUHv.jpg",
-        "https://image.tmdb.org/t/p/w780/9rPqDhrZu82mI3ckisMWIKKJod8.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1765072"
-    },
-    {
       "id": 1480665,
       "type": "movie",
       "title": "Quasímodo: A Alma de Paris",
@@ -1009,7 +961,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 6.678,
+      "vote_average": 6.4,
       "providers": [
         {
           "id": 8,
@@ -1047,6 +999,42 @@
         "https://image.tmdb.org/t/p/w780/mqoQ4oJfEZ8X7pt3GnjmJGzD1zE.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1480665"
+    },
+    {
+      "id": 1584720,
+      "type": "movie",
+      "title": "Recep İvedik 8: Veresiye",
+      "release_date": "2026-12-11",
+      "poster": "https://image.tmdb.org/t/p/w500/mpdCEMQwFn9Oq5sjix5EMc4mZQf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/pmJmyFilPESnOxnrsx7hoHGdlix.jpg",
+      "overview": "Sinopse não disponível.",
+      "tagline": "",
+      "runtime": 0,
+      "genres": [
+        "Comédia"
+      ],
+      "vote_average": 0,
+      "providers": [],
+      "videos": [
+        {
+          "key": "aVVkuahi28U",
+          "name": "Recep İvedik 8 Bölüm 1: Veresiye | Teaser Fragman | Disney+",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
+      "cast": [
+        "Şahan Gökbakar",
+        "Nurullah Çelebi"
+      ],
+      "director": "Togan Gökbakar",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/kBLlTytR1AMZNztNlK8LAfjuUR2.jpg",
+        "https://image.tmdb.org/t/p/w780/pmJmyFilPESnOxnrsx7hoHGdlix.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1584720"
     },
     {
       "id": 1003596,
