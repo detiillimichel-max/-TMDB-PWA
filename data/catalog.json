@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T02:31:23.259588+00:00",
+  "updated_at": "2026-12-03T07:22:21.594593+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.552,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
@@ -67,7 +67,7 @@
         "Thriller",
         "Ficção científica"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.5,
       "providers": [],
       "videos": [
         {
@@ -154,8 +154,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "-d4hinFe590",
-          "name": "A Vingança do Charro Negro 2026 | Trailer Oficial HD La Venganza del Charro Negro",
+          "key": "ksIJ-ShGZv0",
+          "name": "La Venganza del Charro Negro [ Trailer Oficial ] Calidad HD",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -199,12 +199,12 @@
         "Terror",
         "Thriller"
       ],
-      "vote_average": 7.047,
+      "vote_average": 7.0,
       "providers": [],
       "videos": [
         {
-          "key": "sgTVtpJUegQ",
-          "name": "BREEDER Official Trailer (NEW 2026)",
+          "key": "5uTjuuncbTk",
+          "name": "BREEDER Official Trailer (2026) Horror Movie [4K]",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -248,7 +248,7 @@
         "Guerra",
         "Drama"
       ],
-      "vote_average": 7.507,
+      "vote_average": 7.491,
       "providers": [
         {
           "id": 8,
@@ -303,7 +303,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.605,
+      "vote_average": 8.511,
       "providers": [],
       "videos": [
         {
@@ -342,7 +342,7 @@
       "title": "Godzilla Minus Zero",
       "release_date": "2026-11-05",
       "poster": "https://image.tmdb.org/t/p/w500/ebVZ8n64rtHsSItTei4EgTKzPVu.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
       "overview": "A guerra reduziu o Japão a zero, e o Godzilla mergulhou-o no negativo. Passaram-se dois anos desde então, e o país tem enfrentado lutas agonizantes para alcançar a recuperação e, finalmente, voltar à vida normal. No momento em que a humanidade conseguiu se agarrar a uma paz conquistada com dificuldade, surge uma nova ameaça, esmagando a esperança num instante.",
       "tagline": "Não existe uma terceira vez. Tudo termina aqui.",
       "runtime": 135,
@@ -351,7 +351,7 @@
         "Terror",
         "Ação"
       ],
-      "vote_average": 7.637,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
@@ -375,9 +375,9 @@
       ],
       "director": "Takashi Yamazaki",
       "images": [
+        "https://image.tmdb.org/t/p/w780/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
         "https://image.tmdb.org/t/p/w780/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
         "https://image.tmdb.org/t/p/w780/drSQQgzsgXt9NIO9I2n6Bp4lBci.jpg",
-        "https://image.tmdb.org/t/p/w780/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
         "https://image.tmdb.org/t/p/w780/oiL12oK3fiWCV6lA8zslI3H6zRK.jpg",
         "https://image.tmdb.org/t/p/w780/7QRn1bNoETZcCgdvtJpBCz67Rtv.jpg",
         "https://image.tmdb.org/t/p/w780/92SalmRlhl2nuSxNEBIRhpoUW68.jpg",
@@ -385,62 +385,6 @@
         "https://image.tmdb.org/t/p/w780/qWZp9e4kDPFJgLFZrjGIRkDSn2S.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1381071"
-    },
-    {
-      "id": 1616687,
-      "type": "movie",
-      "title": "Sem Desistir",
-      "release_date": "2026-11-11",
-      "poster": "https://image.tmdb.org/t/p/w500/cPUtVN5sLRl8H5RvoxNbgBCFC4O.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
-      "overview": "Depois que uma gangue violenta invade sua casa isolada, um veterano atormentado pela culpa e os netos que ele mal conhece precisam unir forças para sobreviver.",
-      "tagline": "",
-      "runtime": 140,
-      "genres": [
-        "Ação",
-        "Crime",
-        "Thriller"
-      ],
-      "vote_average": 6.9,
-      "providers": [
-        {
-          "id": 8,
-          "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-        }
-      ],
-      "videos": [
-        {
-          "key": "8H-hmOxsyGE",
-          "name": "Sem Desistir | Trailer oficial | Netflix",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Lukman Sardi",
-        "Callista Arum",
-        "Sulthan Hamonangan",
-        "Derby Romero",
-        "Donny Alamsyah",
-        "Dennis Adishwara",
-        "Ismi Melinda",
-        "David Hendrawan"
-      ],
-      "director": "Sidharta Tata",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
-        "https://image.tmdb.org/t/p/w780/bjt53Hjqwl9VrtJkDv39GwmE1QN.jpg",
-        "https://image.tmdb.org/t/p/w780/umxN2kMcUm6VoxSOdcEcQoXuC4q.jpg",
-        "https://image.tmdb.org/t/p/w780/1ngwrORtxlaCFMnJBTaQp2O2U3e.jpg",
-        "https://image.tmdb.org/t/p/w780/idWYM68ru3F43zCR8nLksJSyG8V.jpg",
-        "https://image.tmdb.org/t/p/w780/oFXfw4CynigC70uJ8tyHtJ9rv5u.jpg",
-        "https://image.tmdb.org/t/p/w780/rYJ0J1m12qu0bUNoqwYsdzm3mR3.jpg",
-        "https://image.tmdb.org/t/p/w780/Af1I2r8NdPxlWonkrOAg6zSMmel.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1616687"
     },
     {
       "id": 1567605,
@@ -456,7 +400,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.51,
+      "vote_average": 7.52,
       "providers": [],
       "videos": [
         {
@@ -514,7 +458,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.654,
+      "vote_average": 7.7,
       "providers": [],
       "videos": [
         {
@@ -579,7 +523,7 @@
         "Romance",
         "Comédia"
       ],
-      "vote_average": 6.755,
+      "vote_average": 6.749,
       "providers": [
         {
           "id": 8,
@@ -635,7 +579,7 @@
         "Aventura",
         "Drama"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.438,
       "providers": [],
       "videos": [
         {
@@ -661,12 +605,12 @@
       "images": [
         "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
         "https://image.tmdb.org/t/p/w780/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
+        "https://image.tmdb.org/t/p/w780/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
         "https://image.tmdb.org/t/p/w780/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
         "https://image.tmdb.org/t/p/w780/wE38Vvr1w577h1ndljzaEnXTKQ3.jpg",
         "https://image.tmdb.org/t/p/w780/kJAklyTOaIu3BTxYGtlw3m1HlHo.jpg",
         "https://image.tmdb.org/t/p/w780/wfGbMf0e9tZhq7ZQ1uKgtWQCKOl.jpg",
-        "https://image.tmdb.org/t/p/w780/xmtdDK5FaBgwDPc9oUSRDmBFJfm.jpg",
-        "https://image.tmdb.org/t/p/w780/f5Lq2ndFETM1V5RNmFhpl2FKrHL.jpg"
+        "https://image.tmdb.org/t/p/w780/xmtdDK5FaBgwDPc9oUSRDmBFJfm.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/656908"
     },
@@ -749,7 +693,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 8.0,
+      "vote_average": 7.977,
       "providers": [
         {
           "id": 350,
@@ -807,7 +751,7 @@
         "Família",
         "Comédia"
       ],
-      "vote_average": 6.433,
+      "vote_average": 6.525,
       "providers": [],
       "videos": [
         {
@@ -856,7 +800,7 @@
       "title": "Entrando Numa Grande Fria",
       "release_date": "2026-11-26",
       "poster": "https://image.tmdb.org/t/p/w500/aoJYSUEBOS1MYEf4nqjsH0K3PWB.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
       "overview": "Henry, filho de Greg e Pam Focker, enfrenta o caos familiar ao decidir se casar com uma mulher de personalidade forte que parece ser totalmente incompatível com ele.",
       "tagline": "O círculo de confiança acaba de ficar maior.",
       "runtime": 105,
@@ -864,7 +808,7 @@
         "Comédia",
         "Romance"
       ],
-      "vote_average": 7.239,
+      "vote_average": 7.201,
       "providers": [],
       "videos": [
         {
@@ -888,8 +832,8 @@
       ],
       "director": "John Hamburg",
       "images": [
-        "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
         "https://image.tmdb.org/t/p/w780/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+        "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
         "https://image.tmdb.org/t/p/w780/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
         "https://image.tmdb.org/t/p/w780/5eXAgqztpwmihfUlnr4020c1FuV.jpg",
         "https://image.tmdb.org/t/p/w780/gxzFbGgGugDNXdLNPjB5RaTbAXN.jpg",
@@ -912,7 +856,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 6.495,
+      "vote_average": 6.523,
       "providers": [
         {
           "id": 8,
@@ -952,6 +896,65 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1480665"
     },
     {
+      "id": 1137888,
+      "type": "movie",
+      "title": "Missão Resgate de Natal",
+      "release_date": "2026-12-02",
+      "poster": "https://image.tmdb.org/t/p/w500/qOpCG3suOQrqPFPjdKvJnG9N6La.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "overview": "Quando o icônico saco vermelho do Papai Noel é roubado por uma elfa rebelde e rancorosa, o Natal de repente corre risco. Com a maior noite do ano se aproximando rapidamente, o Papai Noel, que marca seu retorno ao gênero natalino após 30 anos, recruta um ladrão de sua \"Lista de Travessos\" para ajudá-lo. O criminoso, chamado Vance, contará com a ajuda de sua filha, do próprio Papai Noel e de um grupo de desajustados com habilidades ilícitas (além de uma ajudinha de elfos e renas) para realizar o maior assalto de sua vida e recuperar o item mágico.",
+      "tagline": "Malcriado, esse é o bonzinho.",
+      "runtime": 111,
+      "genres": [
+        "Família",
+        "Comédia",
+        "Ação",
+        "Fantasia"
+      ],
+      "vote_average": 5.8,
+      "providers": [],
+      "videos": [
+        {
+          "key": "ueMeGOgZUiU",
+          "name": "Trailer Oficial",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "glaaqM6SoRQ",
+          "name": "Teaser Oficial",
+          "type": "Teaser",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Alan Michael Ritchson",
+        "Arnold Schwarzenegger",
+        "Awkwafina",
+        "Michael Cyril Creighton",
+        "Liza Koshy",
+        "Kyle Mooney",
+        "Berkeley James",
+        "Jesmille Darbouze"
+      ],
+      "director": "Adam Shankman",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/oxYK7kX7Vq9BaheUIJVHlap2Vfb.jpg",
+        "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+        "https://image.tmdb.org/t/p/w780/1YB8jAjC1EaYmmvc1aXB2BSYYih.jpg",
+        "https://image.tmdb.org/t/p/w780/gMqRqfm4ajCIbzSvwoy4IiDg2Ch.jpg",
+        "https://image.tmdb.org/t/p/w780/pi8c5iEPamGFaZSnxaMSVSLhMlr.jpg",
+        "https://image.tmdb.org/t/p/w780/qxNJhCQyScw24Ddg2TMBGF80yex.jpg",
+        "https://image.tmdb.org/t/p/w780/q8LGKbSUUjUxgF8vAhphucnwHm9.jpg",
+        "https://image.tmdb.org/t/p/w780/u8657sGyY9bBnX2Ma04lSY3KJF3.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1137888"
+    },
+    {
       "id": 1584720,
       "type": "movie",
       "title": "Recep İvedik 8: Veresiye",
@@ -988,85 +991,12 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1584720"
     },
     {
-      "id": 1170608,
-      "type": "movie",
-      "title": "Duna: Parte Três",
-      "release_date": "2026-12-15",
-      "poster": "https://image.tmdb.org/t/p/w500/8WBjwT8TBCt5PCFHjmBeb1St8BS.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
-      "overview": "Na qualidade de Imperador, Paul Atreides debate-se com as consequências da sua ascensão ao poder, enquanto conspirações políticas e uma guerra santa que se estende por toda a galáxia ameaçam o futuro que só ele consegue prever.",
-      "tagline": "A conclusão épica.",
-      "runtime": 150,
-      "genres": [
-        "Ficção científica",
-        "Aventura"
-      ],
-      "vote_average": 0,
-      "providers": [],
-      "videos": [
-        {
-          "key": "iwNb50uScFM",
-          "name": "Duna: Parte Três | Trailer Final Dublado",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "vRq6txB8Ifo",
-          "name": "Duna: Parte Três | Trailer Final",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "Hl8inT6qHfE",
-          "name": "Duna: Parte Três | Trailer Oficial Dublado",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "uhqF8iVbumc",
-          "name": "Teaser Trailer Oficial Dublado",
-          "type": "Teaser",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Jason Momoa",
-        "Florence Pugh",
-        "Rebecca Ferguson",
-        "Isaach de Bankolé",
-        "Charlotte Rampling",
-        "Anya Taylor-Joy"
-      ],
-      "director": "Denis Villeneuve",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
-        "https://image.tmdb.org/t/p/w780/bU206dN0ucfOFRK17OXabkdHKFC.jpg",
-        "https://image.tmdb.org/t/p/w780/8SyOIiJhIzqX5frbD7m3i5K6a7U.jpg",
-        "https://image.tmdb.org/t/p/w780/o6zWOH9tgalkqAx6QS3QmUeaZx1.jpg",
-        "https://image.tmdb.org/t/p/w780/jmFqk7FFgmB7BrNZFON3p2XN9PA.jpg",
-        "https://image.tmdb.org/t/p/w780/w6DjFvXTXbSlG8pfGcqjBTjrSWc.jpg",
-        "https://image.tmdb.org/t/p/w780/cbpPzk1mC7jdU0y944JJ3zLviU9.jpg",
-        "https://image.tmdb.org/t/p/w780/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1170608"
-    },
-    {
       "id": 1003596,
       "type": "movie",
       "title": "Vingadores: Doutor Destino",
       "release_date": "2026-12-16",
       "poster": "https://image.tmdb.org/t/p/w500/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
       "overview": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
       "tagline": "Encare o seu destino.",
       "runtime": 150,
@@ -1155,16 +1085,89 @@
       ],
       "director": "Joe Russo",
       "images": [
-        "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-        "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
         "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
         "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
         "https://image.tmdb.org/t/p/w780/pGbP900NvKzOtLWdyH0sWmLQu1G.jpg",
+        "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
         "https://image.tmdb.org/t/p/w780/g3gpP5YDbA85DsA0bt5mgGQIe5q.jpg",
-        "https://image.tmdb.org/t/p/w780/Ad0C6CKwmp9mNz2iit2r9shuZTN.jpg",
-        "https://image.tmdb.org/t/p/w780/6TgmIXoVGEDyp0MSoVytIeyfhDR.jpg"
+        "https://image.tmdb.org/t/p/w780/6KDDoTq8Vq3HuQHULzuvPiCJbMI.jpg",
+        "https://image.tmdb.org/t/p/w780/Ad0C6CKwmp9mNz2iit2r9shuZTN.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1003596"
+    },
+    {
+      "id": 1170608,
+      "type": "movie",
+      "title": "Duna: Parte Três",
+      "release_date": "2026-12-17",
+      "poster": "https://image.tmdb.org/t/p/w500/1vqK5KEGbD8ItrxHZnvuvvdBhKe.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "overview": "Na qualidade de Imperador, Paul Atreides debate-se com as consequências da sua ascensão ao poder, enquanto conspirações políticas e uma guerra santa que se estende por toda a galáxia ameaçam o futuro que só ele consegue prever.",
+      "tagline": "A conclusão épica.",
+      "runtime": 150,
+      "genres": [
+        "Ficção científica",
+        "Aventura"
+      ],
+      "vote_average": 0,
+      "providers": [],
+      "videos": [
+        {
+          "key": "iwNb50uScFM",
+          "name": "Duna: Parte Três | Trailer Final Dublado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "vRq6txB8Ifo",
+          "name": "Duna: Parte Três | Trailer Final",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "Hl8inT6qHfE",
+          "name": "Duna: Parte Três | Trailer Oficial Dublado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "uhqF8iVbumc",
+          "name": "Teaser Trailer Oficial Dublado",
+          "type": "Teaser",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Jason Momoa",
+        "Florence Pugh",
+        "Rebecca Ferguson",
+        "Isaach de Bankolé",
+        "Charlotte Rampling",
+        "Anya Taylor-Joy"
+      ],
+      "director": "Denis Villeneuve",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w780/bU206dN0ucfOFRK17OXabkdHKFC.jpg",
+        "https://image.tmdb.org/t/p/w780/8SyOIiJhIzqX5frbD7m3i5K6a7U.jpg",
+        "https://image.tmdb.org/t/p/w780/o6zWOH9tgalkqAx6QS3QmUeaZx1.jpg",
+        "https://image.tmdb.org/t/p/w780/jmFqk7FFgmB7BrNZFON3p2XN9PA.jpg",
+        "https://image.tmdb.org/t/p/w780/w6DjFvXTXbSlG8pfGcqjBTjrSWc.jpg",
+        "https://image.tmdb.org/t/p/w780/cbpPzk1mC7jdU0y944JJ3zLviU9.jpg",
+        "https://image.tmdb.org/t/p/w780/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1170608"
     }
   ]
 }
