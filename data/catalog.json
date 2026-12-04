@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:22:21.594593+00:00",
+  "updated_at": "2026-12-04T07:56:28.298545+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.5,
       "providers": [],
       "videos": [
         {
@@ -39,7 +39,7 @@
         "Richard E. Grant",
         "Phil Daniels"
       ],
-      "director": "Eleanor Wilson",
+      "director": "Alex Huston Fischer",
       "images": [
         "https://image.tmdb.org/t/p/w780/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
         "https://image.tmdb.org/t/p/w780/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
@@ -51,88 +51,6 @@
         "https://image.tmdb.org/t/p/w780/vObmTqZYx9x8sjvcHnU7qojWNNo.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1195803"
-    },
-    {
-      "id": 1400940,
-      "type": "movie",
-      "title": "Cara-de-Barro",
-      "release_date": "2026-10-22",
-      "poster": "https://image.tmdb.org/t/p/w500/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-      "overview": "A ascensão meteórica de Matt Hagen de garoto das ruas de Gotham a astro de Hollywood é tragicamente interrompida quando as ações de um chefão do crime local o deixam terrivelmente desfigurado. Abandonado por sua equipe e sem nada, Matt busca um tratamento de ponta que, milagrosamente, o devolve à sua antiga forma... mas que também afeta, de maneira inesperada, sua percepção da realidade, lançando-o em uma espiral destrutiva de obsessão e vingança.",
-      "tagline": "Enfrente o medo cara a cara.",
-      "runtime": 109,
-      "genres": [
-        "Terror",
-        "Thriller",
-        "Ficção científica"
-      ],
-      "vote_average": 7.5,
-      "providers": [],
-      "videos": [
-        {
-          "key": "Qn17zXheL6Q",
-          "name": "Cara-De-Barro | Trailer Final Oficial Dublado",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "UYU8hTM-rfM",
-          "name": "Cara de Barro | Trailer Final Oficial",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "0UNpg8OZueI",
-          "name": "Cara-de-Barro | Trailer Oficial Dublado",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "otWwAkuEnPc",
-          "name": "Cara de Barro | Trailer Oficial",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "m4G1Sfz1qeU",
-          "name": "Teaser Oficial",
-          "type": "Teaser",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Tom Rhys Harries",
-        "Naomi Ackie",
-        "Eddie Marsan",
-        "Max Minghella",
-        "David Dencik",
-        "Francesca Corney",
-        "Ruby Sear",
-        "Wil Coban"
-      ],
-      "director": "James Watkins",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-        "https://image.tmdb.org/t/p/w780/xSDoxv4pHvs4xZjvTb0Iqg1A6ro.jpg",
-        "https://image.tmdb.org/t/p/w780/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg",
-        "https://image.tmdb.org/t/p/w780/VnT9D7NogVWrmN2UuT30exIYPh.jpg",
-        "https://image.tmdb.org/t/p/w780/kVtOcoUJ68chBD2tmERkdWz7lK5.jpg",
-        "https://image.tmdb.org/t/p/w780/nNdH5t0BPZ9Wjobj58p2D86HtJb.jpg",
-        "https://image.tmdb.org/t/p/w780/3QyLZOEJJgBSDhnE1Ma3QzI82aT.jpg",
-        "https://image.tmdb.org/t/p/w780/tTx9LSJ6qRhs37UBWWongBrqeqP.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1400940"
     },
     {
       "id": 1406492,
@@ -154,8 +72,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "ksIJ-ShGZv0",
-          "name": "La Venganza del Charro Negro [ Trailer Oficial ] Calidad HD",
+          "key": "LVx6fGU6GzQ",
+          "name": "LA VENGANZA DEL CHARRO NEGRO Teaser Oficial Español (2026)",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -199,7 +117,7 @@
         "Terror",
         "Thriller"
       ],
-      "vote_average": 7.0,
+      "vote_average": 7.088,
       "providers": [],
       "videos": [
         {
@@ -248,7 +166,7 @@
         "Guerra",
         "Drama"
       ],
-      "vote_average": 7.491,
+      "vote_average": 7.482,
       "providers": [
         {
           "id": 8,
@@ -303,7 +221,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.511,
+      "vote_average": 8.489,
       "providers": [],
       "videos": [
         {
@@ -342,7 +260,7 @@
       "title": "Godzilla Minus Zero",
       "release_date": "2026-11-05",
       "poster": "https://image.tmdb.org/t/p/w500/ebVZ8n64rtHsSItTei4EgTKzPVu.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
       "overview": "A guerra reduziu o Japão a zero, e o Godzilla mergulhou-o no negativo. Passaram-se dois anos desde então, e o país tem enfrentado lutas agonizantes para alcançar a recuperação e, finalmente, voltar à vida normal. No momento em que a humanidade conseguiu se agarrar a uma paz conquistada com dificuldade, surge uma nova ameaça, esmagando a esperança num instante.",
       "tagline": "Não existe uma terceira vez. Tudo termina aqui.",
       "runtime": 135,
@@ -351,7 +269,7 @@
         "Terror",
         "Ação"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.632,
       "providers": [],
       "videos": [
         {
@@ -375,8 +293,8 @@
       ],
       "director": "Takashi Yamazaki",
       "images": [
-        "https://image.tmdb.org/t/p/w780/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
         "https://image.tmdb.org/t/p/w780/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+        "https://image.tmdb.org/t/p/w780/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
         "https://image.tmdb.org/t/p/w780/drSQQgzsgXt9NIO9I2n6Bp4lBci.jpg",
         "https://image.tmdb.org/t/p/w780/oiL12oK3fiWCV6lA8zslI3H6zRK.jpg",
         "https://image.tmdb.org/t/p/w780/7QRn1bNoETZcCgdvtJpBCz67Rtv.jpg",
@@ -400,7 +318,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.52,
+      "vote_average": 7.516,
       "providers": [],
       "videos": [
         {
@@ -449,7 +367,7 @@
       "title": "Jogos Vorazes: Amanhecer na Colheita",
       "release_date": "2026-11-18",
       "poster": "https://image.tmdb.org/t/p/w500/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
       "overview": "Revisite o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
       "tagline": "O massacre mais voraz de todos os tempos!",
       "runtime": 158,
@@ -498,10 +416,10 @@
       ],
       "director": "Francis Lawrence",
       "images": [
+        "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
         "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
         "https://image.tmdb.org/t/p/w780/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
         "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-        "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
         "https://image.tmdb.org/t/p/w780/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
         "https://image.tmdb.org/t/p/w780/l1QkmF1vuYk65Y3pCNe8K5gJ0Wk.jpg",
         "https://image.tmdb.org/t/p/w780/tiSGcP36GfjqEcyAO9nY4xJvlB1.jpg",
@@ -523,7 +441,7 @@
         "Romance",
         "Comédia"
       ],
-      "vote_average": 6.749,
+      "vote_average": 6.745,
       "providers": [
         {
           "id": 8,
@@ -579,7 +497,7 @@
         "Aventura",
         "Drama"
       ],
-      "vote_average": 7.438,
+      "vote_average": 7.4,
       "providers": [],
       "videos": [
         {
@@ -631,7 +549,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.156,
+      "vote_average": 7.2,
       "providers": [
         {
           "id": 8,
@@ -693,7 +611,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.977,
+      "vote_average": 7.971,
       "providers": [
         {
           "id": 350,
@@ -751,7 +669,7 @@
         "Família",
         "Comédia"
       ],
-      "vote_average": 6.525,
+      "vote_average": 6.453,
       "providers": [],
       "videos": [
         {
@@ -808,9 +726,17 @@
         "Comédia",
         "Romance"
       ],
-      "vote_average": 7.201,
+      "vote_average": 7.2,
       "providers": [],
       "videos": [
+        {
+          "key": "5AJ3rJH-3gI",
+          "name": "Trailer Oficial Dublado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
         {
           "key": "QXKcb7lJTXA",
           "name": "Trailer Oficial",
@@ -856,7 +782,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 6.523,
+      "vote_average": 6.609,
       "providers": [
         {
           "id": 8,
@@ -901,17 +827,17 @@
       "title": "Missão Resgate de Natal",
       "release_date": "2026-12-02",
       "poster": "https://image.tmdb.org/t/p/w500/qOpCG3suOQrqPFPjdKvJnG9N6La.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-      "overview": "Quando o icônico saco vermelho do Papai Noel é roubado por uma elfa rebelde e rancorosa, o Natal de repente corre risco. Com a maior noite do ano se aproximando rapidamente, o Papai Noel, que marca seu retorno ao gênero natalino após 30 anos, recruta um ladrão de sua \"Lista de Travessos\" para ajudá-lo. O criminoso, chamado Vance, contará com a ajuda de sua filha, do próprio Papai Noel e de um grupo de desajustados com habilidades ilícitas (além de uma ajudinha de elfos e renas) para realizar o maior assalto de sua vida e recuperar o item mágico.",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
+      "overview": "Quando o icônico saco vermelho do Papai Noel é roubado por uma elfa rebelde e rancorosa, o Natal corre perigo. Com a maior noite do ano batendo à porta, o Papai Noel pede a ajuda de um ladrão que ele encontra na sua \"Lista de Malcriados\" e que rapidamente reúne uma equipe de bandidos habilidosos para realizar o assalto mais inusitado de suas vidas, com uma ajudinha dos elfos e renas, é claro.",
       "tagline": "Malcriado, esse é o bonzinho.",
-      "runtime": 111,
+      "runtime": 114,
       "genres": [
         "Família",
         "Comédia",
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 5.8,
+      "vote_average": 6.043,
       "providers": [],
       "videos": [
         {
@@ -944,15 +870,64 @@
       "director": "Adam Shankman",
       "images": [
         "https://image.tmdb.org/t/p/w780/oxYK7kX7Vq9BaheUIJVHlap2Vfb.jpg",
+        "https://image.tmdb.org/t/p/w780/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
         "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
         "https://image.tmdb.org/t/p/w780/1YB8jAjC1EaYmmvc1aXB2BSYYih.jpg",
         "https://image.tmdb.org/t/p/w780/gMqRqfm4ajCIbzSvwoy4IiDg2Ch.jpg",
         "https://image.tmdb.org/t/p/w780/pi8c5iEPamGFaZSnxaMSVSLhMlr.jpg",
-        "https://image.tmdb.org/t/p/w780/qxNJhCQyScw24Ddg2TMBGF80yex.jpg",
-        "https://image.tmdb.org/t/p/w780/q8LGKbSUUjUxgF8vAhphucnwHm9.jpg",
-        "https://image.tmdb.org/t/p/w780/u8657sGyY9bBnX2Ma04lSY3KJF3.jpg"
+        "https://image.tmdb.org/t/p/w780/jbgOz7SDQnxbM59ELuG9CRZI0Dr.jpg",
+        "https://image.tmdb.org/t/p/w780/qxNJhCQyScw24Ddg2TMBGF80yex.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1137888"
+    },
+    {
+      "id": 1078446,
+      "type": "movie",
+      "title": "Noite Ainda Mais Infeliz",
+      "release_date": "2026-12-03",
+      "poster": "https://image.tmdb.org/t/p/w500/e2olETeXHDasOr30feVU7JCxFJN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+      "overview": "O Papai Noel se encontra preso em um shopping, em Nova Jersey, e isolado do Polo Norte. Ele precisa fazer justiça à sua maneira contra um implacável Senhor do Crime e seus capangas, que invadem o estabelecimento.",
+      "tagline": "Você não vai querer estar na lista dele.",
+      "runtime": 110,
+      "genres": [
+        "Ação",
+        "Comédia"
+      ],
+      "vote_average": 6.5,
+      "providers": [],
+      "videos": [
+        {
+          "key": "JysxgGOqUgw",
+          "name": "Trailer Oficial Legendado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "David Harbour",
+        "Kristen Bell",
+        "Daniela Melchior",
+        "Jared Harris",
+        "Joe Pantoliano",
+        "Maxwell Jacob Friedman",
+        "Andrew Bachelor",
+        "Maggie Robertson"
+      ],
+      "director": "Tommy Wirkola",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/hYwevWQFTbA7ZNbfTomd6bWpfBh.jpg",
+        "https://image.tmdb.org/t/p/w780/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+        "https://image.tmdb.org/t/p/w780/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
+        "https://image.tmdb.org/t/p/w780/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
+        "https://image.tmdb.org/t/p/w780/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+        "https://image.tmdb.org/t/p/w780/xp4TtJapI1nPmvgmYr60VbEuasd.jpg",
+        "https://image.tmdb.org/t/p/w780/1lenrJNEqsCxKqhPcKOTgXRQowm.jpg",
+        "https://image.tmdb.org/t/p/w780/h5ITaYCNyxvwc5BD8KplyJEmfi.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1078446"
     },
     {
       "id": 1584720,
@@ -1164,8 +1139,8 @@
         "https://image.tmdb.org/t/p/w780/o6zWOH9tgalkqAx6QS3QmUeaZx1.jpg",
         "https://image.tmdb.org/t/p/w780/jmFqk7FFgmB7BrNZFON3p2XN9PA.jpg",
         "https://image.tmdb.org/t/p/w780/w6DjFvXTXbSlG8pfGcqjBTjrSWc.jpg",
-        "https://image.tmdb.org/t/p/w780/cbpPzk1mC7jdU0y944JJ3zLviU9.jpg",
-        "https://image.tmdb.org/t/p/w780/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg"
+        "https://image.tmdb.org/t/p/w780/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w780/9z70zz43UCvP7QpCt7IfexKJwuv.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1170608"
     }
