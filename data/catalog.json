@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T07:56:28.298545+00:00",
+  "updated_at": "2026-12-04T20:51:25.903930+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.5,
+      "vote_average": 7.491,
       "providers": [],
       "videos": [
         {
@@ -53,62 +53,11 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1195803"
     },
     {
-      "id": 1406492,
-      "type": "movie",
-      "title": "La venganza del Charro Negro",
-      "release_date": "2026-10-22",
-      "poster": "https://image.tmdb.org/t/p/w500/in3F0moyJ5EDpwRmXRFV9UVac1B.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hWiWUU8GydzJkapzmBL6JMV7J6n.jpg",
-      "overview": "Sinopse não disponível.",
-      "tagline": "",
-      "runtime": 94,
-      "genres": [
-        "Animação",
-        "Fantasia",
-        "Família",
-        "Terror"
-      ],
-      "vote_average": 7.0,
-      "providers": [],
-      "videos": [
-        {
-          "key": "LVx6fGU6GzQ",
-          "name": "LA VENGANZA DEL CHARRO NEGRO Teaser Oficial Español (2026)",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
-      "cast": [
-        "Benny Emmanuel",
-        "Emilio Treviño",
-        "Mayté Cordero",
-        "Erick Elías",
-        "Annie Rojas",
-        "Eduardo España",
-        "José Luis Orozco",
-        "Andrés Couturier"
-      ],
-      "director": "Marvick Eduardo Núñez Aguilera",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/hWiWUU8GydzJkapzmBL6JMV7J6n.jpg",
-        "https://image.tmdb.org/t/p/w780/gEQtqCN5e3joMJiYmiFH69i78d6.jpg",
-        "https://image.tmdb.org/t/p/w780/u0kUsg2J1naZ2bU2NRMGRIxC7lT.jpg",
-        "https://image.tmdb.org/t/p/w780/gNIBTWoSBcZCLnax1gWnH2BmRgT.jpg",
-        "https://image.tmdb.org/t/p/w780/ruPzl8NMXOJ2TTQiDuaQFCSSntL.jpg",
-        "https://image.tmdb.org/t/p/w780/gvyj0eEPqFEXzJotgNHDKo4thlN.jpg",
-        "https://image.tmdb.org/t/p/w780/hz79tlrBsz48PZ4pRyvpUC6cHh4.jpg",
-        "https://image.tmdb.org/t/p/w780/2hlk93hf96b31YZCX8UzLtUKzNC.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1406492"
-    },
-    {
       "id": 1496696,
       "type": "movie",
       "title": "O Criadouro",
       "release_date": "2026-10-28",
-      "poster": "https://image.tmdb.org/t/p/w500/kRkUuYQixMCOElVMvS0rMqB1OYX.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/6vVZ7S7oqkjqsJttMDLWvgMWvOw.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
       "overview": "Uma excêntrica criadora de poodles atrai uma estudante universitária sem dinheiro para seu rancho remoto com a promessa de financiar sua pesquisa. Mas, como ela logo descobre, há um problema.",
       "tagline": "",
@@ -117,12 +66,12 @@
         "Terror",
         "Thriller"
       ],
-      "vote_average": 7.088,
+      "vote_average": 7.1,
       "providers": [],
       "videos": [
         {
-          "key": "5uTjuuncbTk",
-          "name": "BREEDER Official Trailer (2026) Horror Movie [4K]",
+          "key": "sgTVtpJUegQ",
+          "name": "BREEDER Official Trailer (NEW 2026)",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -166,7 +115,7 @@
         "Guerra",
         "Drama"
       ],
-      "vote_average": 7.482,
+      "vote_average": 7.494,
       "providers": [
         {
           "id": 8,
@@ -221,7 +170,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.489,
+      "vote_average": 8.521,
       "providers": [],
       "videos": [
         {
@@ -318,7 +267,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.516,
+      "vote_average": 7.504,
       "providers": [],
       "videos": [
         {
@@ -367,7 +316,7 @@
       "title": "Jogos Vorazes: Amanhecer na Colheita",
       "release_date": "2026-11-18",
       "poster": "https://image.tmdb.org/t/p/w500/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "overview": "Revisite o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
       "tagline": "O massacre mais voraz de todos os tempos!",
       "runtime": 158,
@@ -416,10 +365,10 @@
       ],
       "director": "Francis Lawrence",
       "images": [
-        "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+        "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
         "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
         "https://image.tmdb.org/t/p/w780/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
-        "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+        "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
         "https://image.tmdb.org/t/p/w780/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
         "https://image.tmdb.org/t/p/w780/l1QkmF1vuYk65Y3pCNe8K5gJ0Wk.jpg",
         "https://image.tmdb.org/t/p/w780/tiSGcP36GfjqEcyAO9nY4xJvlB1.jpg",
@@ -441,7 +390,7 @@
         "Romance",
         "Comédia"
       ],
-      "vote_average": 6.745,
+      "vote_average": 6.735,
       "providers": [
         {
           "id": 8,
@@ -549,7 +498,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.2,
+      "vote_average": 7.207,
       "providers": [
         {
           "id": 8,
@@ -611,7 +560,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.971,
+      "vote_average": 7.975,
       "providers": [
         {
           "id": 350,
@@ -669,7 +618,7 @@
         "Família",
         "Comédia"
       ],
-      "vote_average": 6.453,
+      "vote_average": 6.471,
       "providers": [],
       "videos": [
         {
@@ -782,7 +731,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 6.609,
+      "vote_average": 6.604,
       "providers": [
         {
           "id": 8,
@@ -837,7 +786,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.043,
+      "vote_average": 6.183,
       "providers": [],
       "videos": [
         {
@@ -881,6 +830,62 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1137888"
     },
     {
+      "id": 1588626,
+      "type": "movie",
+      "title": "Um Sonho de Férias",
+      "release_date": "2026-12-02",
+      "poster": "https://image.tmdb.org/t/p/w500/9hK62ch7L3nP2wlfSKV1b35QEJt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+      "overview": "Presa em um loop temporal natalino, Mae precisa reviver as férias em família e se declarar para o crush de longa data se quiser conquistar o futuro que realmente deseja.",
+      "tagline": "",
+      "runtime": 107,
+      "genres": [
+        "Romance",
+        "Comédia",
+        "Fantasia"
+      ],
+      "vote_average": 7.2,
+      "providers": [
+        {
+          "id": 8,
+          "name": "Netflix",
+          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+        }
+      ],
+      "videos": [
+        {
+          "key": "wePmrtMCVAg",
+          "name": "Um Sonho de Férias | Trailer oficial | Netflix",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Maddie Ziegler",
+        "Graham Phillips",
+        "Rob Lowe",
+        "Elias Kacavas",
+        "Patton Oswalt",
+        "Jackie Sandler",
+        "Gil Bellows",
+        "Andrea Anders"
+      ],
+      "director": "Tiffany Paulsen",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+        "https://image.tmdb.org/t/p/w780/1fUaEYlsk9ep0ukHrDpiRLePfip.jpg",
+        "https://image.tmdb.org/t/p/w780/ke1Rtugar0TYFnUaK3UUMLZFiYi.jpg",
+        "https://image.tmdb.org/t/p/w780/1d8ITTS79wQX6jGLREJ0AXT84lp.jpg",
+        "https://image.tmdb.org/t/p/w780/eOuBbnMDdYHSh6aClP4DwWtKbku.jpg",
+        "https://image.tmdb.org/t/p/w780/iwZwCOYT59tTJ7CUZsiKo9t7ji0.jpg",
+        "https://image.tmdb.org/t/p/w780/h70BqO9hEID6RoTZmZBs7uv2ZFa.jpg",
+        "https://image.tmdb.org/t/p/w780/91wLJ3ma8ZoJL5pEjjUItJVHTte.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1588626"
+    },
+    {
       "id": 1078446,
       "type": "movie",
       "title": "Noite Ainda Mais Infeliz",
@@ -894,7 +899,7 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 6.5,
+      "vote_average": 6.972,
       "providers": [],
       "videos": [
         {
