@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T20:51:25.903930+00:00",
+  "updated_at": "2026-12-05T07:46:48.888120+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.491,
+      "vote_average": 7.568,
       "providers": [],
       "videos": [
         {
@@ -39,7 +39,7 @@
         "Richard E. Grant",
         "Phil Daniels"
       ],
-      "director": "Alex Huston Fischer",
+      "director": "Eleanor Wilson",
       "images": [
         "https://image.tmdb.org/t/p/w780/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
         "https://image.tmdb.org/t/p/w780/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
@@ -57,21 +57,21 @@
       "type": "movie",
       "title": "O Criadouro",
       "release_date": "2026-10-28",
-      "poster": "https://image.tmdb.org/t/p/w500/6vVZ7S7oqkjqsJttMDLWvgMWvOw.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ucLqqVgNsB0rym9OYgkX5vfGfWb.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
-      "overview": "Uma excêntrica criadora de poodles atrai uma estudante universitária sem dinheiro para seu rancho remoto com a promessa de financiar sua pesquisa. Mas, como ela logo descobre, há um problema.",
+      "overview": "Neste inquietante thriller de terror, um estudante universitário que precisa de recursos para sua pesquisa recebe uma oferta tentadora de uma ex-criadora de cães. Mas o dinheiro vem com uma condição perturbadora.",
       "tagline": "",
-      "runtime": 97,
+      "runtime": 98,
       "genres": [
         "Terror",
         "Thriller"
       ],
-      "vote_average": 7.1,
+      "vote_average": 7.0,
       "providers": [],
       "videos": [
         {
-          "key": "sgTVtpJUegQ",
-          "name": "BREEDER Official Trailer (NEW 2026)",
+          "key": "lIJ8R2lY6a4",
+          "name": "BREEDER Official Trailer (2026) Maddie Phillips",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -115,7 +115,7 @@
         "Guerra",
         "Drama"
       ],
-      "vote_average": 7.494,
+      "vote_average": 7.503,
       "providers": [
         {
           "id": 8,
@@ -170,7 +170,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.521,
+      "vote_average": 8.561,
       "providers": [],
       "videos": [
         {
@@ -204,111 +204,55 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1562642"
     },
     {
-      "id": 1381071,
+      "id": 1402181,
       "type": "movie",
-      "title": "Godzilla Minus Zero",
+      "title": "சீன்",
       "release_date": "2026-11-05",
-      "poster": "https://image.tmdb.org/t/p/w500/ebVZ8n64rtHsSItTei4EgTKzPVu.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
-      "overview": "A guerra reduziu o Japão a zero, e o Godzilla mergulhou-o no negativo. Passaram-se dois anos desde então, e o país tem enfrentado lutas agonizantes para alcançar a recuperação e, finalmente, voltar à vida normal. No momento em que a humanidade conseguiu se agarrar a uma paz conquistada com dificuldade, surge uma nova ameaça, esmagando a esperança num instante.",
-      "tagline": "Não existe uma terceira vez. Tudo termina aqui.",
-      "runtime": 135,
+      "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+      "overview": "Sinopse não disponível.",
+      "tagline": "",
+      "runtime": 149,
       "genres": [
-        "Ficção científica",
-        "Terror",
+        "Comédia",
+        "Romance",
+        "Crime",
         "Ação"
       ],
-      "vote_average": 7.632,
+      "vote_average": 8.1,
       "providers": [],
       "videos": [
         {
-          "key": "QneeQgZnKpo",
-          "name": "Teaser Oficial",
-          "type": "Teaser",
-          "official": true,
+          "key": "Fc-slQ5O2nE",
+          "name": "Vaanavedikkai Official Trailer | Shanmugapandiyan, Shivani, Mohan Raja|Thiru | Sam CS |LK Sudhish MP",
+          "type": "Trailer",
+          "official": false,
           "site": "YouTube",
-          "source": "tmdb"
+          "source": "youtube_search"
         }
       ],
       "cast": [
-        "Ryunosuke Kamiki",
-        "Minami Hamabe",
-        "Hidetaka Yoshioka",
-        "田中泯",
-        "長澤まさみ",
-        "Yuki Yamada",
-        "Kuranosuke Sasaki",
-        "Sakura Ando"
+        "Suriya",
+        "Nazriya Nazim",
+        "Naslen",
+        "Anandaraj",
+        "Suresh Mathiyalagan",
+        "Lal",
+        "Raj Priyan",
+        "Thilagavathi"
       ],
-      "director": "Takashi Yamazaki",
+      "director": "Jithu Madhavan",
       "images": [
-        "https://image.tmdb.org/t/p/w780/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
-        "https://image.tmdb.org/t/p/w780/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
-        "https://image.tmdb.org/t/p/w780/drSQQgzsgXt9NIO9I2n6Bp4lBci.jpg",
-        "https://image.tmdb.org/t/p/w780/oiL12oK3fiWCV6lA8zslI3H6zRK.jpg",
-        "https://image.tmdb.org/t/p/w780/7QRn1bNoETZcCgdvtJpBCz67Rtv.jpg",
-        "https://image.tmdb.org/t/p/w780/92SalmRlhl2nuSxNEBIRhpoUW68.jpg",
-        "https://image.tmdb.org/t/p/w780/2OQw6NMAX94Oh0N7EvrB6Y9Zwzd.jpg",
-        "https://image.tmdb.org/t/p/w780/qWZp9e4kDPFJgLFZrjGIRkDSn2S.jpg"
+        "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+        "https://image.tmdb.org/t/p/w780/vSZYVmxI810mMdDMCfksI0ZRNVN.jpg",
+        "https://image.tmdb.org/t/p/w780/zYiUafcGC7JqK01GYbkimBYNaUR.jpg",
+        "https://image.tmdb.org/t/p/w780/qRjonpuZUVwb8rGELSN8dbdatjm.jpg",
+        "https://image.tmdb.org/t/p/w780/3Q71d5cPaMuE8JEIjbfu74PJdAI.jpg",
+        "https://image.tmdb.org/t/p/w780/xhBaF3bpEnZhf61klsWaFKkNZF.jpg",
+        "https://image.tmdb.org/t/p/w780/a1nsfMzXavGWe7zyDL4HrlQcLwO.jpg",
+        "https://image.tmdb.org/t/p/w780/9LoBoEFUcruyFADWb30jTyUwCcF.jpg"
       ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1381071"
-    },
-    {
-      "id": 1567605,
-      "type": "movie",
-      "title": "Ebenezer e os Fantasmas do Natal",
-      "release_date": "2026-11-12",
-      "poster": "https://image.tmdb.org/t/p/w500/7MBeM27NNcCYUszjTNYJUycPDhV.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "overview": "Ebenezer Scrooge é um velho avarento que recebe a visita do fantasma de seu antigo sócio, Jacob Marley, e dos Espíritos do Natal Passado, Presente e Futuro. Os encontros o força a confrontar o próprio passado e a lutar por uma segunda chance de ser feliz.",
-      "tagline": "Antes de ser Scrooge, ele era Ebenézer.",
-      "runtime": 115,
-      "genres": [
-        "Fantasia",
-        "Comédia"
-      ],
-      "vote_average": 7.504,
-      "providers": [],
-      "videos": [
-        {
-          "key": "jouBFFKteGY",
-          "name": "Trailer Oficial 2 | DUB",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "x4VyyZONfPE",
-          "name": "Trailer Oficial | DUB",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Johnny Depp",
-        "Rupert Grint",
-        "Daisy Ridley",
-        "Ian McKellen",
-        "Andrea Riseborough",
-        "Sam Claflin",
-        "Tramell Tillman",
-        "Arthur Conti"
-      ],
-      "director": "Ti West",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-        "https://image.tmdb.org/t/p/w780/fdOVxyNNL95SuI8BGaN6vudEuYX.jpg",
-        "https://image.tmdb.org/t/p/w780/bF6nvHAt2jU7PnkOI4cnaUF2DZn.jpg",
-        "https://image.tmdb.org/t/p/w780/oveb9ughaDh4GkjmVHvSgFnEzlM.jpg",
-        "https://image.tmdb.org/t/p/w780/bG8uwYAq5Y9bPDaoxq2eHjopA9T.jpg",
-        "https://image.tmdb.org/t/p/w780/1xlpGn67p0rYP9tJq5W0H8NGXsL.jpg",
-        "https://image.tmdb.org/t/p/w780/vrzZM9fdevl2syF6igHAMfRAwP8.jpg",
-        "https://image.tmdb.org/t/p/w780/6VlTpWnm6DjNlK1NKFv1o4eMU33.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1567605"
+      "tmdb_url": "https://www.themoviedb.org/movie/1402181"
     },
     {
       "id": 1300968,
@@ -390,7 +334,7 @@
         "Romance",
         "Comédia"
       ],
-      "vote_average": 6.735,
+      "vote_average": 6.722,
       "providers": [
         {
           "id": 8,
@@ -446,7 +390,7 @@
         "Aventura",
         "Drama"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.444,
       "providers": [],
       "videos": [
         {
@@ -498,7 +442,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.207,
+      "vote_average": 7.193,
       "providers": [
         {
           "id": 8,
@@ -560,7 +504,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.975,
+      "vote_average": 7.865,
       "providers": [
         {
           "id": 350,
@@ -618,7 +562,7 @@
         "Família",
         "Comédia"
       ],
-      "vote_average": 6.471,
+      "vote_average": 6.5,
       "providers": [],
       "videos": [
         {
@@ -675,7 +619,7 @@
         "Comédia",
         "Romance"
       ],
-      "vote_average": 7.2,
+      "vote_average": 7.21,
       "providers": [],
       "videos": [
         {
@@ -731,7 +675,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 6.604,
+      "vote_average": 6.647,
       "providers": [
         {
           "id": 8,
@@ -786,7 +730,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.183,
+      "vote_average": 6.221,
       "providers": [],
       "videos": [
         {
@@ -844,7 +788,7 @@
         "Comédia",
         "Fantasia"
       ],
-      "vote_average": 7.2,
+      "vote_average": 6.932,
       "providers": [
         {
           "id": 8,
@@ -899,7 +843,7 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 6.972,
+      "vote_average": 7.1,
       "providers": [],
       "videos": [
         {
@@ -935,6 +879,55 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1078446"
     },
     {
+      "id": 1379537,
+      "type": "movie",
+      "title": "The Gallerist",
+      "release_date": "2026-12-04",
+      "poster": "https://image.tmdb.org/t/p/w500/1vX2Eb8v6uRRWuXokg5vCNIkl5a.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+      "overview": "Desesperada para salvar a carreira, a oportunista dona de uma galeria faz um cadáver passar por arte na Art Basel Miami, atraindo a atenção de influencers e da polícia.",
+      "tagline": "",
+      "runtime": 94,
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "vote_average": 6.841,
+      "providers": [],
+      "videos": [
+        {
+          "key": "Wg1LBJ_Tvew",
+          "name": "The Gallerist | Official Trailer (Natalie Portman &amp; Jenna Ortega, 2026)",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
+      "cast": [
+        "Natalie Portman",
+        "Jenna Ortega",
+        "Youssef Kerkour",
+        "Zach Galifianakis",
+        "Da'Vine Joy Randolph",
+        "Lucie Fleming",
+        "Ciaran Cresswell",
+        "Lexie Baker"
+      ],
+      "director": "Cathy Yan",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+        "https://image.tmdb.org/t/p/w780/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
+        "https://image.tmdb.org/t/p/w780/4dGu39VdavPOURlL1T8tNlOlLMr.jpg",
+        "https://image.tmdb.org/t/p/w780/4uDXO60HkXiDMgMgmC2zzHvOW6k.jpg",
+        "https://image.tmdb.org/t/p/w780/9124LLkc5VzlzseShFTOIn983Xd.jpg",
+        "https://image.tmdb.org/t/p/w780/xEEFImXZnBwOhZmMcu8KK7no6ce.jpg",
+        "https://image.tmdb.org/t/p/w780/cQpTCPdaJCKm88BBuwJb5wecWZL.jpg",
+        "https://image.tmdb.org/t/p/w780/cPSrBri7jQAJ9JNj85R0YyL6ERp.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1379537"
+    },
+    {
       "id": 1584720,
       "type": "movie",
       "title": "Recep İvedik 8: Veresiye",
@@ -951,7 +944,7 @@
       "providers": [],
       "videos": [
         {
-          "key": "aVVkuahi28U",
+          "key": "NZkFn5JZjPU",
           "name": "Recep İvedik 8 Bölüm 1: Veresiye | Teaser Fragman | Disney+",
           "type": "Trailer",
           "official": false,
