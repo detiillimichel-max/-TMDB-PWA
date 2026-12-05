@@ -1,106 +1,7 @@
 {
-  "updated_at": "2026-12-05T07:46:48.888120+00:00",
+  "updated_at": "2026-12-05T20:30:04.441839+00:00",
   "region": "BR",
   "items": [
-    {
-      "id": 1195803,
-      "type": "movie",
-      "title": "A Pescadora Solitária",
-      "release_date": "2026-10-21",
-      "poster": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-      "overview": "Uma pescadora condenada ao ostracismo contrata o fabricante de cestos local de criar um marido para ela, mas quando sua criação de vime se mostra inesperadamente extraordinária, a presença dele desperta ciúmes e agitação que ameaçam sua pacata vila.",
-      "tagline": "",
-      "runtime": 105,
-      "genres": [
-        "Romance",
-        "Fantasia",
-        "Comédia"
-      ],
-      "vote_average": 7.568,
-      "providers": [],
-      "videos": [
-        {
-          "key": "u_P-81BiJxI",
-          "name": "A Pescadora Solitária 2026 | Trailer Final Oficial Wicker Olivia Colman Alexander Skarsgård",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
-      "cast": [
-        "Olivia Colman",
-        "Alexander Skarsgård",
-        "Peter Dinklage",
-        "Elizabeth Debicki",
-        "Marli Siu",
-        "Nabhaan Rizwan",
-        "Richard E. Grant",
-        "Phil Daniels"
-      ],
-      "director": "Eleanor Wilson",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-        "https://image.tmdb.org/t/p/w780/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
-        "https://image.tmdb.org/t/p/w780/dP4W6k5GhqUCjGdH6Chm2bv9yi5.jpg",
-        "https://image.tmdb.org/t/p/w780/n2EuvgaPM8nppc26wlSeKgkTp3H.jpg",
-        "https://image.tmdb.org/t/p/w780/pj3jTlPqdznSkeXQkhfLGgvlTPL.jpg",
-        "https://image.tmdb.org/t/p/w780/rgNUI94UOCOQ2rGee9851trSvII.jpg",
-        "https://image.tmdb.org/t/p/w780/4k3KBbN3mRNBcraV8KxsNzUUWSu.jpg",
-        "https://image.tmdb.org/t/p/w780/vObmTqZYx9x8sjvcHnU7qojWNNo.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1195803"
-    },
-    {
-      "id": 1496696,
-      "type": "movie",
-      "title": "O Criadouro",
-      "release_date": "2026-10-28",
-      "poster": "https://image.tmdb.org/t/p/w500/ucLqqVgNsB0rym9OYgkX5vfGfWb.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
-      "overview": "Neste inquietante thriller de terror, um estudante universitário que precisa de recursos para sua pesquisa recebe uma oferta tentadora de uma ex-criadora de cães. Mas o dinheiro vem com uma condição perturbadora.",
-      "tagline": "",
-      "runtime": 98,
-      "genres": [
-        "Terror",
-        "Thriller"
-      ],
-      "vote_average": 7.0,
-      "providers": [],
-      "videos": [
-        {
-          "key": "lIJ8R2lY6a4",
-          "name": "BREEDER Official Trailer (2026) Maddie Phillips",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
-      "cast": [
-        "Daniel Doheny",
-        "Dot-Marie Jones",
-        "Maddie Phillips",
-        "Tanaya Beatty",
-        "Lillian Doucet-Roche",
-        "Isla Spencer",
-        "Paige McGarvin",
-        "John Murphy"
-      ],
-      "director": "Alex Goyette",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/pRXsVckp0kqa6AzNsfH90sDKP4U.jpg",
-        "https://image.tmdb.org/t/p/w780/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
-        "https://image.tmdb.org/t/p/w780/l5gJE9xW1FFtub3gUezh1PjBbY5.jpg",
-        "https://image.tmdb.org/t/p/w780/jcM2nzRn8lIi3q3mQPxoWsqOUa8.jpg",
-        "https://image.tmdb.org/t/p/w780/mVaGq1dSLZrYZUObUTKjIcLHFMt.jpg",
-        "https://image.tmdb.org/t/p/w780/2sIqRw3jan2WhwQ46ulcD1iol3z.jpg",
-        "https://image.tmdb.org/t/p/w780/9e3QXZyHswJgWE6SOO0hRcQMnqd.jpg",
-        "https://image.tmdb.org/t/p/w780/s0Um9kLDpq0N372UED4D36iJ6J1.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1496696"
-    },
     {
       "id": 1458300,
       "type": "movie",
@@ -115,7 +16,7 @@
         "Guerra",
         "Drama"
       ],
-      "vote_average": 7.503,
+      "vote_average": 7.505,
       "providers": [
         {
           "id": 8,
@@ -170,7 +71,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.561,
+      "vote_average": 8.59,
       "providers": [],
       "videos": [
         {
@@ -255,6 +156,63 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1402181"
     },
     {
+      "id": 1567605,
+      "type": "movie",
+      "title": "Ebenezer e os Fantasmas do Natal",
+      "release_date": "2026-11-12",
+      "poster": "https://image.tmdb.org/t/p/w500/7MBeM27NNcCYUszjTNYJUycPDhV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "overview": "Ebenezer Scrooge é um velho avarento que recebe a visita do fantasma de seu antigo sócio, Jacob Marley, e dos Espíritos do Natal Passado, Presente e Futuro. Os encontros o força a confrontar o próprio passado e a lutar por uma segunda chance de ser feliz.",
+      "tagline": "Antes de ser Scrooge, ele era Ebenézer.",
+      "runtime": 115,
+      "genres": [
+        "Fantasia",
+        "Comédia"
+      ],
+      "vote_average": 7.49,
+      "providers": [],
+      "videos": [
+        {
+          "key": "jouBFFKteGY",
+          "name": "Trailer Oficial 2 | DUB",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "x4VyyZONfPE",
+          "name": "Trailer Oficial | DUB",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Johnny Depp",
+        "Rupert Grint",
+        "Daisy Ridley",
+        "Ian McKellen",
+        "Andrea Riseborough",
+        "Sam Claflin",
+        "Tramell Tillman",
+        "Arthur Conti"
+      ],
+      "director": "Ti West",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+        "https://image.tmdb.org/t/p/w780/fdOVxyNNL95SuI8BGaN6vudEuYX.jpg",
+        "https://image.tmdb.org/t/p/w780/bF6nvHAt2jU7PnkOI4cnaUF2DZn.jpg",
+        "https://image.tmdb.org/t/p/w780/oveb9ughaDh4GkjmVHvSgFnEzlM.jpg",
+        "https://image.tmdb.org/t/p/w780/bG8uwYAq5Y9bPDaoxq2eHjopA9T.jpg",
+        "https://image.tmdb.org/t/p/w780/1xlpGn67p0rYP9tJq5W0H8NGXsL.jpg",
+        "https://image.tmdb.org/t/p/w780/vrzZM9fdevl2syF6igHAMfRAwP8.jpg",
+        "https://image.tmdb.org/t/p/w780/6VlTpWnm6DjNlK1NKFv1o4eMU33.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1567605"
+    },
+    {
       "id": 1300968,
       "type": "movie",
       "title": "Jogos Vorazes: Amanhecer na Colheita",
@@ -269,7 +227,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.7,
+      "vote_average": 7.653,
       "providers": [],
       "videos": [
         {
@@ -315,8 +273,8 @@
         "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
         "https://image.tmdb.org/t/p/w780/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
         "https://image.tmdb.org/t/p/w780/l1QkmF1vuYk65Y3pCNe8K5gJ0Wk.jpg",
-        "https://image.tmdb.org/t/p/w780/tiSGcP36GfjqEcyAO9nY4xJvlB1.jpg",
-        "https://image.tmdb.org/t/p/w780/qW47xOGl0dOMRUtAS2XugBlOO1t.jpg"
+        "https://image.tmdb.org/t/p/w780/qW47xOGl0dOMRUtAS2XugBlOO1t.jpg",
+        "https://image.tmdb.org/t/p/w780/497KYpXqaxh99RPMVmsxAg76Nal.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1300968"
     },
@@ -334,7 +292,7 @@
         "Romance",
         "Comédia"
       ],
-      "vote_average": 6.722,
+      "vote_average": 6.684,
       "providers": [
         {
           "id": 8,
@@ -390,7 +348,7 @@
         "Aventura",
         "Drama"
       ],
-      "vote_average": 7.444,
+      "vote_average": 7.451,
       "providers": [],
       "videos": [
         {
@@ -497,14 +455,14 @@
       "title": "O Pequeno Guerreiro",
       "release_date": "2026-11-24",
       "poster": "https://image.tmdb.org/t/p/w500/79VKzdDYRCvfZWNAEYBoPxeEHm6.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kHLvxw9oN6aYIuw5tn3f8CtKrHH.jpg",
       "overview": "Jake é um fuzileiro naval ferido que se torna mentor de seu tímido e angustiado sobrinho, Marc. Usando os princípios de seu treinamento militar, Jake ensina Marc a ser um pequeno guerreiro ao entrar no ensino médio.",
       "tagline": "É preciso um herói para treinar outro.",
       "runtime": 107,
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.865,
+      "vote_average": 7.83,
       "providers": [
         {
           "id": 350,
@@ -562,7 +520,7 @@
         "Família",
         "Comédia"
       ],
-      "vote_average": 6.5,
+      "vote_average": 6.522,
       "providers": [],
       "videos": [
         {
@@ -619,7 +577,7 @@
         "Comédia",
         "Romance"
       ],
-      "vote_average": 7.21,
+      "vote_average": 7.165,
       "providers": [],
       "videos": [
         {
@@ -675,7 +633,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 6.647,
+      "vote_average": 6.649,
       "providers": [
         {
           "id": 8,
@@ -730,7 +688,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.221,
+      "vote_average": 6.23,
       "providers": [],
       "videos": [
         {
@@ -788,7 +746,7 @@
         "Comédia",
         "Fantasia"
       ],
-      "vote_average": 6.932,
+      "vote_average": 6.788,
       "providers": [
         {
           "id": 8,
@@ -828,6 +786,54 @@
         "https://image.tmdb.org/t/p/w780/91wLJ3ma8ZoJL5pEjjUItJVHTte.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1588626"
+    },
+    {
+      "id": 1301248,
+      "type": "movie",
+      "title": "2 Aile Arasında",
+      "release_date": "2026-12-03",
+      "poster": "https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
+      "overview": "Sinopse não disponível.",
+      "tagline": "",
+      "runtime": 137,
+      "genres": [
+        "Comédia"
+      ],
+      "vote_average": 7.3,
+      "providers": [],
+      "videos": [
+        {
+          "key": "YY77rQsV0FI",
+          "name": "2 Aile Arasında | Teaser Fragman",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
+      "cast": [
+        "Engin Günaydın",
+        "Demet Evgar",
+        "Erdal Özyağcılar",
+        "Devrim Yakut",
+        "Fatih Artman",
+        "Su Kutlu",
+        "Ayta Sözeri",
+        "Derya Karadaş"
+      ],
+      "director": "Ozan Açıktan",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
+        "https://image.tmdb.org/t/p/w780/gYuPvxBneOTDpGaani5mVNMwcPt.jpg",
+        "https://image.tmdb.org/t/p/w780/2QyyF6grhLHlwDadmZ1APASWGs6.jpg",
+        "https://image.tmdb.org/t/p/w780/krCxhZRUPmTIUVVftDfnY4RdIPa.jpg",
+        "https://image.tmdb.org/t/p/w780/ho7gOcb7plvc5Eu4tj6G3Hb3LR4.jpg",
+        "https://image.tmdb.org/t/p/w780/8pQbB5hBEgFHDmr15JDCP35zbxv.jpg",
+        "https://image.tmdb.org/t/p/w780/cEw6f8PSFMshMNMkUuErLJVrg5A.jpg",
+        "https://image.tmdb.org/t/p/w780/i2g1NAwaIze5ksT5KbjlqSFfn3R.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1301248"
     },
     {
       "id": 1078446,
@@ -892,8 +898,14 @@
         "Comédia",
         "Drama"
       ],
-      "vote_average": 6.841,
-      "providers": [],
+      "vote_average": 6.3,
+      "providers": [
+        {
+          "id": 8,
+          "name": "Netflix",
+          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+        }
+      ],
       "videos": [
         {
           "key": "Wg1LBJ_Tvew",
@@ -917,11 +929,11 @@
       "director": "Cathy Yan",
       "images": [
         "https://image.tmdb.org/t/p/w780/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+        "https://image.tmdb.org/t/p/w780/5yEZiV7SggHKcn4W91ZbuqWqSmh.jpg",
         "https://image.tmdb.org/t/p/w780/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
         "https://image.tmdb.org/t/p/w780/4dGu39VdavPOURlL1T8tNlOlLMr.jpg",
         "https://image.tmdb.org/t/p/w780/4uDXO60HkXiDMgMgmC2zzHvOW6k.jpg",
         "https://image.tmdb.org/t/p/w780/9124LLkc5VzlzseShFTOIn983Xd.jpg",
-        "https://image.tmdb.org/t/p/w780/xEEFImXZnBwOhZmMcu8KK7no6ce.jpg",
         "https://image.tmdb.org/t/p/w780/cQpTCPdaJCKm88BBuwJb5wecWZL.jpg",
         "https://image.tmdb.org/t/p/w780/cPSrBri7jQAJ9JNj85R0YyL6ERp.jpg"
       ],
@@ -944,7 +956,7 @@
       "providers": [],
       "videos": [
         {
-          "key": "NZkFn5JZjPU",
+          "key": "aVVkuahi28U",
           "name": "Recep İvedik 8 Bölüm 1: Veresiye | Teaser Fragman | Disney+",
           "type": "Trailer",
           "official": false,
