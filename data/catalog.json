@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:31:45.842503+00:00",
+  "updated_at": "2026-12-07T08:13:17.718008+00:00",
   "region": "BR",
   "items": [
     {
@@ -16,7 +16,7 @@
         "Guerra",
         "Drama"
       ],
-      "vote_average": 7.5,
+      "vote_average": 7.458,
       "providers": [
         {
           "id": 8,
@@ -71,7 +71,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.48,
+      "vote_average": 8.5,
       "providers": [],
       "videos": [
         {
@@ -120,7 +120,7 @@
         "Crime",
         "Ação"
       ],
-      "vote_average": 7.71,
+      "vote_average": 7.688,
       "providers": [
         {
           "id": 8,
@@ -241,7 +241,7 @@
         "Romance",
         "Comédia"
       ],
-      "vote_average": 6.67,
+      "vote_average": 6.669,
       "providers": [
         {
           "id": 8,
@@ -349,7 +349,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.237,
+      "vote_average": 7.217,
       "providers": [
         {
           "id": 8,
@@ -404,14 +404,14 @@
       "title": "O Pequeno Guerreiro",
       "release_date": "2026-11-24",
       "poster": "https://image.tmdb.org/t/p/w500/79VKzdDYRCvfZWNAEYBoPxeEHm6.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/kHLvxw9oN6aYIuw5tn3f8CtKrHH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
       "overview": "Jake é um fuzileiro naval ferido que se torna mentor de seu tímido e angustiado sobrinho, Marc. Usando os princípios de seu treinamento militar, Jake ensina Marc a ser um pequeno guerreiro ao entrar no ensino médio.",
       "tagline": "É preciso um herói para treinar outro.",
       "runtime": 107,
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.761,
+      "vote_average": 7.795,
       "providers": [
         {
           "id": 350,
@@ -526,7 +526,7 @@
         "Comédia",
         "Romance"
       ],
-      "vote_average": 7.018,
+      "vote_average": 7.026,
       "providers": [],
       "videos": [
         {
@@ -582,7 +582,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 6.674,
+      "vote_average": 6.658,
       "providers": [
         {
           "id": 8,
@@ -637,7 +637,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.525,
+      "vote_average": 6.52,
       "providers": [],
       "videos": [
         {
@@ -798,7 +798,7 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 6.869,
+      "vote_average": 6.9,
       "providers": [],
       "videos": [
         {
@@ -812,9 +812,9 @@
       ],
       "cast": [
         "David Harbour",
-        "Kristen Bell",
-        "Daniela Melchior",
         "Jared Harris",
+        "Daniela Melchior",
+        "Kristen Bell",
         "Joe Pantoliano",
         "Maxwell Jacob Friedman",
         "Andrew Bachelor",
@@ -823,10 +823,10 @@
       "director": "Tommy Wirkola",
       "images": [
         "https://image.tmdb.org/t/p/w780/hYwevWQFTbA7ZNbfTomd6bWpfBh.jpg",
-        "https://image.tmdb.org/t/p/w780/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+        "https://image.tmdb.org/t/p/w780/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
         "https://image.tmdb.org/t/p/w780/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
         "https://image.tmdb.org/t/p/w780/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
-        "https://image.tmdb.org/t/p/w780/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+        "https://image.tmdb.org/t/p/w780/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
         "https://image.tmdb.org/t/p/w780/xp4TtJapI1nPmvgmYr60VbEuasd.jpg",
         "https://image.tmdb.org/t/p/w780/1lenrJNEqsCxKqhPcKOTgXRQowm.jpg",
         "https://image.tmdb.org/t/p/w780/h5ITaYCNyxvwc5BD8KplyJEmfi.jpg"
@@ -849,7 +849,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 9.1,
+      "vote_average": 9.188,
       "providers": [],
       "videos": [
         {
@@ -906,7 +906,7 @@
         "Comédia",
         "Drama"
       ],
-      "vote_average": 6.412,
+      "vote_average": 6.414,
       "providers": [
         {
           "id": 8,
@@ -934,16 +934,16 @@
         "Charli xcx",
         "Daniel Brühl"
       ],
-      "director": "Cathy Yan",
+      "director": "閻羽茜",
       "images": [
         "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
         "https://image.tmdb.org/t/p/w780/5yEZiV7SggHKcn4W91ZbuqWqSmh.jpg",
+        "https://image.tmdb.org/t/p/w780/4g7YJFSJP7eoCnZlGeit9Ivy15u.jpg",
         "https://image.tmdb.org/t/p/w780/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
         "https://image.tmdb.org/t/p/w780/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
         "https://image.tmdb.org/t/p/w780/4dGu39VdavPOURlL1T8tNlOlLMr.jpg",
         "https://image.tmdb.org/t/p/w780/4uDXO60HkXiDMgMgmC2zzHvOW6k.jpg",
-        "https://image.tmdb.org/t/p/w780/9124LLkc5VzlzseShFTOIn983Xd.jpg",
-        "https://image.tmdb.org/t/p/w780/cQpTCPdaJCKm88BBuwJb5wecWZL.jpg"
+        "https://image.tmdb.org/t/p/w780/9124LLkc5VzlzseShFTOIn983Xd.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1379537"
     },
@@ -1095,7 +1095,7 @@
       "title": "Duna: Parte Três",
       "release_date": "2026-12-17",
       "poster": "https://image.tmdb.org/t/p/w500/1vqK5KEGbD8ItrxHZnvuvvdBhKe.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "overview": "Na qualidade de Imperador, Paul Atreides debate-se com as consequências da sua ascensão ao poder, enquanto conspirações políticas e uma guerra santa que se estende por toda a galáxia ameaçam o futuro que só ele consegue prever.",
       "tagline": "A conclusão épica.",
       "runtime": 150,
