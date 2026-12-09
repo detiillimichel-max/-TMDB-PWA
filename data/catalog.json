@@ -1,62 +1,7 @@
 {
-  "updated_at": "2026-12-08T18:27:45.827846+00:00",
+  "updated_at": "2026-12-09T11:23:00.053323+00:00",
   "region": "BR",
   "items": [
-    {
-      "id": 1458300,
-      "type": "movie",
-      "title": "The Mosquito Bowl",
-      "release_date": "2026-10-29",
-      "poster": "https://image.tmdb.org/t/p/w500/zTCY09GmAd3ZtIIiOTs2sqfVoLG.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-      "overview": "Depois de Pearl Harbor, quatro astros do futebol americano universitário se alistam nos fuzileiros navais e descobrem o poder da amizade e o preço da guerra.",
-      "tagline": "",
-      "runtime": 129,
-      "genres": [
-        "Guerra",
-        "Drama"
-      ],
-      "vote_average": 7.43,
-      "providers": [
-        {
-          "id": 8,
-          "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-        }
-      ],
-      "videos": [
-        {
-          "key": "rFMyHeRy3i4",
-          "name": "The Mosquito Bowl | Trailer oficial | Netflix",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Nicholas Galitzine",
-        "Bill Skarsgård",
-        "Ray Nicholson",
-        "Tom Francis",
-        "Brent Comer",
-        "Jack Ingram",
-        "Ella Newton",
-        "Peter Berg"
-      ],
-      "director": "Peter Berg",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-        "https://image.tmdb.org/t/p/w780/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
-        "https://image.tmdb.org/t/p/w780/k2djfMwL3LhpvZMfPN7IFX4DG5N.jpg",
-        "https://image.tmdb.org/t/p/w780/6BQf817glhR9motzKeCPynPGySi.jpg",
-        "https://image.tmdb.org/t/p/w780/dObdq4vWxdYP25Y7q4HnnKcHSRV.jpg",
-        "https://image.tmdb.org/t/p/w780/yNUxtzo7Wv0jY9Moen6PLBNlgMu.jpg",
-        "https://image.tmdb.org/t/p/w780/8KwbItXHztvexjeNtiWrXBBnyVZ.jpg",
-        "https://image.tmdb.org/t/p/w780/s1c5hts3lKokeiw5I14rpIzZKEh.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1458300"
-    },
     {
       "id": 1562642,
       "type": "movie",
@@ -71,7 +16,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.5,
+      "vote_average": 8.59,
       "providers": [],
       "videos": [
         {
@@ -170,7 +115,7 @@
         "Crime",
         "Ação"
       ],
-      "vote_average": 7.7,
+      "vote_average": 7.743,
       "providers": [
         {
           "id": 8,
@@ -180,8 +125,8 @@
       ],
       "videos": [
         {
-          "key": "1Zydh3CSMYA",
-          "name": "Scene | Official Trailer | Suriya, Nazriya Nazim, Naslen | Netflix India",
+          "key": "LM4ByXufv2w",
+          "name": "Scene - Official Trailer | Suriya | Nazriya Nazim | Naslen | Sushin Shyam | Jithu Madhavan",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -212,6 +157,64 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1402181"
     },
     {
+      "id": 1437511,
+      "type": "movie",
+      "title": "Como Roubar um Banco",
+      "release_date": "2026-11-12",
+      "poster": "https://image.tmdb.org/t/p/w500/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "overview": "Um grupo de assaltantes de banco habilidosos transmite seus ousados roubos ao vivo, sem perceber que sua crescente fama viral os colocou na mira de um veterano agente do FBI e de uma brilhante engenheira de software. Mesmo com a dupla se aproximando cada vez mais, a quadrilha ultrapassa todos os limites, arriscando tudo por aquilo em que acredita — e por seu assalto mais ambicioso até então.",
+      "tagline": "Quem rouba quem?",
+      "runtime": 122,
+      "genres": [
+        "Ação",
+        "Crime",
+        "Thriller"
+      ],
+      "vote_average": 6.5,
+      "providers": [],
+      "videos": [
+        {
+          "key": "pGVxbYtsxMQ",
+          "name": "COMO ROUBAR UM BANCO - Trailer Oficial 2 - Dublado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "95_kJ_De0nQ",
+          "name": "Trailer Oficial Legendado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Nicholas Hoult",
+        "Zoë Kravitz",
+        "Pete Davidson",
+        "John C. Reilly",
+        "Anna Sawai",
+        "Rhenzy Feliz",
+        "Christian Slater",
+        "Tati Gabrielle"
+      ],
+      "director": "David Leitch",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+        "https://image.tmdb.org/t/p/w780/ppewaP6oidexAwweD3P2kk94724.jpg",
+        "https://image.tmdb.org/t/p/w780/vvsK4B4KMYMKfhxmujEGV836iOc.jpg",
+        "https://image.tmdb.org/t/p/w780/bjkIes3i5DWeJ7zMIhG1vd79ncp.jpg",
+        "https://image.tmdb.org/t/p/w780/8PUI613HkvjL4te3M4ZRvOh9H7c.jpg",
+        "https://image.tmdb.org/t/p/w780/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
+        "https://image.tmdb.org/t/p/w780/8n8IiMO96sdB6sFfL0WyfRXsdJc.jpg",
+        "https://image.tmdb.org/t/p/w780/9n56IMl989VFUCzdJHGE7oIn3Qi.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1437511"
+    },
+    {
       "id": 1567605,
       "type": "movie",
       "title": "Ebenezer e os Fantasmas do Natal",
@@ -225,7 +228,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.462,
+      "vote_average": 7.468,
       "providers": [],
       "videos": [
         {
@@ -348,7 +351,7 @@
         "Romance",
         "Comédia"
       ],
-      "vote_average": 6.698,
+      "vote_average": 6.715,
       "providers": [
         {
           "id": 8,
@@ -404,7 +407,7 @@
         "Aventura",
         "Drama"
       ],
-      "vote_average": 7.372,
+      "vote_average": 7.395,
       "providers": [],
       "videos": [
         {
@@ -456,7 +459,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.249,
+      "vote_average": 7.317,
       "providers": [
         {
           "id": 8,
@@ -518,7 +521,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.775,
+      "vote_average": 7.79,
       "providers": [
         {
           "id": 350,
@@ -576,7 +579,7 @@
         "Família",
         "Comédia"
       ],
-      "vote_average": 6.422,
+      "vote_average": 6.4,
       "providers": [],
       "videos": [
         {
@@ -633,7 +636,7 @@
         "Comédia",
         "Romance"
       ],
-      "vote_average": 6.963,
+      "vote_average": 7.0,
       "providers": [],
       "videos": [
         {
@@ -692,7 +695,7 @@
         "Crime",
         "Comédia"
       ],
-      "vote_average": 2.0,
+      "vote_average": 0,
       "providers": [],
       "videos": [
         {
@@ -736,7 +739,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.5,
+      "vote_average": 6.452,
       "providers": [],
       "videos": [
         {
@@ -794,7 +797,7 @@
         "Comédia",
         "Fantasia"
       ],
-      "vote_average": 6.4,
+      "vote_average": 6.375,
       "providers": [
         {
           "id": 8,
@@ -848,7 +851,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 7.667,
+      "vote_average": 7.4,
       "providers": [],
       "videos": [
         {
@@ -897,7 +900,7 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 6.7,
+      "vote_average": 6.763,
       "providers": [],
       "videos": [
         {
@@ -946,7 +949,7 @@
         "Comédia",
         "Drama"
       ],
-      "vote_average": 6.2,
+      "vote_average": 6.1,
       "providers": [
         {
           "id": 8,
@@ -976,8 +979,8 @@
       ],
       "director": "Cathy Yan",
       "images": [
-        "https://image.tmdb.org/t/p/w780/5yEZiV7SggHKcn4W91ZbuqWqSmh.jpg",
         "https://image.tmdb.org/t/p/w780/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+        "https://image.tmdb.org/t/p/w780/5yEZiV7SggHKcn4W91ZbuqWqSmh.jpg",
         "https://image.tmdb.org/t/p/w780/4dGu39VdavPOURlL1T8tNlOlLMr.jpg",
         "https://image.tmdb.org/t/p/w780/4uDXO60HkXiDMgMgmC2zzHvOW6k.jpg",
         "https://image.tmdb.org/t/p/w780/9124LLkc5VzlzseShFTOIn983Xd.jpg",
@@ -1066,7 +1069,7 @@
       "title": "Vingadores: Doutor Destino",
       "release_date": "2026-12-16",
       "poster": "https://image.tmdb.org/t/p/w500/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
       "overview": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
       "tagline": "Encare o seu destino.",
       "runtime": 150,
@@ -1155,11 +1158,11 @@
       ],
       "director": "Joe Russo",
       "images": [
-        "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-        "https://image.tmdb.org/t/p/w780/pGbP900NvKzOtLWdyH0sWmLQu1G.jpg",
-        "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
         "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+        "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
         "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w780/pGbP900NvKzOtLWdyH0sWmLQu1G.jpg",
         "https://image.tmdb.org/t/p/w780/g3gpP5YDbA85DsA0bt5mgGQIe5q.jpg",
         "https://image.tmdb.org/t/p/w780/6KDDoTq8Vq3HuQHULzuvPiCJbMI.jpg",
         "https://image.tmdb.org/t/p/w780/Ad0C6CKwmp9mNz2iit2r9shuZTN.jpg"
