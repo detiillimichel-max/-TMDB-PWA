@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T11:23:00.053323+00:00",
+  "updated_at": "2026-12-10T03:01:53.356026+00:00",
   "region": "BR",
   "items": [
     {
@@ -64,7 +64,7 @@
         "Terror",
         "Ação"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.627,
       "providers": [],
       "videos": [
         {
@@ -115,7 +115,7 @@
         "Crime",
         "Ação"
       ],
-      "vote_average": 7.743,
+      "vote_average": 7.8,
       "providers": [
         {
           "id": 8,
@@ -125,8 +125,8 @@
       ],
       "videos": [
         {
-          "key": "LM4ByXufv2w",
-          "name": "Scene - Official Trailer | Suriya | Nazriya Nazim | Naslen | Sushin Shyam | Jithu Madhavan",
+          "key": "1Zydh3CSMYA",
+          "name": "Scene | Official Trailer | Suriya, Nazriya Nazim, Naslen | Netflix India",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -171,7 +171,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.5,
+      "vote_average": 6.416,
       "providers": [],
       "videos": [
         {
@@ -228,7 +228,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.468,
+      "vote_average": 7.5,
       "providers": [],
       "videos": [
         {
@@ -459,7 +459,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.317,
+      "vote_average": 7.357,
       "providers": [
         {
           "id": 8,
@@ -521,7 +521,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.79,
+      "vote_average": 7.782,
       "providers": [
         {
           "id": 350,
@@ -739,7 +739,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.452,
+      "vote_average": 6.481,
       "providers": [],
       "videos": [
         {
@@ -797,7 +797,7 @@
         "Comédia",
         "Fantasia"
       ],
-      "vote_average": 6.375,
+      "vote_average": 6.307,
       "providers": [
         {
           "id": 8,
@@ -851,7 +851,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.875,
       "providers": [],
       "videos": [
         {
@@ -900,7 +900,7 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 6.763,
+      "vote_average": 6.7,
       "providers": [],
       "videos": [
         {
@@ -949,7 +949,7 @@
         "Comédia",
         "Drama"
       ],
-      "vote_average": 6.1,
+      "vote_average": 6.084,
       "providers": [
         {
           "id": 8,
@@ -981,11 +981,11 @@
       "images": [
         "https://image.tmdb.org/t/p/w780/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
         "https://image.tmdb.org/t/p/w780/5yEZiV7SggHKcn4W91ZbuqWqSmh.jpg",
+        "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
         "https://image.tmdb.org/t/p/w780/4dGu39VdavPOURlL1T8tNlOlLMr.jpg",
         "https://image.tmdb.org/t/p/w780/4uDXO60HkXiDMgMgmC2zzHvOW6k.jpg",
         "https://image.tmdb.org/t/p/w780/9124LLkc5VzlzseShFTOIn983Xd.jpg",
         "https://image.tmdb.org/t/p/w780/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
-        "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
         "https://image.tmdb.org/t/p/w780/4g7YJFSJP7eoCnZlGeit9Ivy15u.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1379537"
@@ -1004,7 +1004,7 @@
         "Ficção científica",
         "Aventura"
       ],
-      "vote_average": 0,
+      "vote_average": 7.333,
       "providers": [],
       "videos": [
         {
