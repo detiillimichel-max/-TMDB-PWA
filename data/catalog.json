@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:01:53.356026+00:00",
+  "updated_at": "2026-12-10T22:45:26.509734+00:00",
   "region": "BR",
   "items": [
     {
@@ -16,7 +16,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.59,
+      "vote_average": 8.5,
       "providers": [],
       "videos": [
         {
@@ -115,7 +115,7 @@
         "Crime",
         "Ação"
       ],
-      "vote_average": 7.8,
+      "vote_average": 7.744,
       "providers": [
         {
           "id": 8,
@@ -171,7 +171,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.416,
+      "vote_average": 6.386,
       "providers": [],
       "videos": [
         {
@@ -228,7 +228,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.5,
+      "vote_average": 7.487,
       "providers": [],
       "videos": [
         {
@@ -351,7 +351,7 @@
         "Romance",
         "Comédia"
       ],
-      "vote_average": 6.715,
+      "vote_average": 6.737,
       "providers": [
         {
           "id": 8,
@@ -407,7 +407,7 @@
         "Aventura",
         "Drama"
       ],
-      "vote_average": 7.395,
+      "vote_average": 7.391,
       "providers": [],
       "videos": [
         {
@@ -434,11 +434,11 @@
         "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
         "https://image.tmdb.org/t/p/w780/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
         "https://image.tmdb.org/t/p/w780/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
+        "https://image.tmdb.org/t/p/w780/mAYpYjhsz92zD2JWhjEglIyrLV.jpg",
         "https://image.tmdb.org/t/p/w780/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
         "https://image.tmdb.org/t/p/w780/wE38Vvr1w577h1ndljzaEnXTKQ3.jpg",
         "https://image.tmdb.org/t/p/w780/kJAklyTOaIu3BTxYGtlw3m1HlHo.jpg",
-        "https://image.tmdb.org/t/p/w780/wfGbMf0e9tZhq7ZQ1uKgtWQCKOl.jpg",
-        "https://image.tmdb.org/t/p/w780/xmtdDK5FaBgwDPc9oUSRDmBFJfm.jpg"
+        "https://image.tmdb.org/t/p/w780/wfGbMf0e9tZhq7ZQ1uKgtWQCKOl.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/656908"
     },
@@ -459,7 +459,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.357,
+      "vote_average": 7.374,
       "providers": [
         {
           "id": 8,
@@ -579,7 +579,7 @@
         "Família",
         "Comédia"
       ],
-      "vote_average": 6.4,
+      "vote_average": 6.403,
       "providers": [],
       "videos": [
         {
@@ -636,7 +636,7 @@
         "Comédia",
         "Romance"
       ],
-      "vote_average": 7.0,
+      "vote_average": 6.985,
       "providers": [],
       "videos": [
         {
@@ -699,8 +699,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "hxGmJA_x7c8",
-          "name": "พี่หน่วง ปะทะ มือปืน | ชวนคุยตัวอย่าง &quot;ประเสริฐ&quot; - Official Trailer | [&quot;หนัง&quot; ทอด PODCAST]",
+          "key": "-TgSmGPtig8",
+          "name": "ประเสริฐ - Unofficial Trailer #ประเสริฐ #Prasert #parody",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -739,7 +739,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.481,
+      "vote_average": 6.483,
       "providers": [],
       "videos": [
         {
@@ -797,7 +797,7 @@
         "Comédia",
         "Fantasia"
       ],
-      "vote_average": 6.307,
+      "vote_average": 6.297,
       "providers": [
         {
           "id": 8,
@@ -851,7 +851,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 7.875,
+      "vote_average": 7.9,
       "providers": [],
       "videos": [
         {
@@ -900,7 +900,7 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 6.7,
+      "vote_average": 6.603,
       "providers": [],
       "videos": [
         {
@@ -949,7 +949,7 @@
         "Comédia",
         "Drama"
       ],
-      "vote_average": 6.084,
+      "vote_average": 6.1,
       "providers": [
         {
           "id": 8,
@@ -1004,7 +1004,7 @@
         "Ficção científica",
         "Aventura"
       ],
-      "vote_average": 7.333,
+      "vote_average": 4.7,
       "providers": [],
       "videos": [
         {
@@ -1069,7 +1069,7 @@
       "title": "Vingadores: Doutor Destino",
       "release_date": "2026-12-16",
       "poster": "https://image.tmdb.org/t/p/w500/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "overview": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
       "tagline": "Encare o seu destino.",
       "runtime": 150,
@@ -1158,8 +1158,8 @@
       ],
       "director": "Joe Russo",
       "images": [
-        "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
         "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+        "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
         "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
         "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
         "https://image.tmdb.org/t/p/w780/pGbP900NvKzOtLWdyH0sWmLQu1G.jpg",
