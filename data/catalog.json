@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T22:45:26.509734+00:00",
+  "updated_at": "2026-12-11T15:07:18.439405+00:00",
   "region": "BR",
   "items": [
     {
@@ -16,7 +16,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.5,
+      "vote_average": 8.51,
       "providers": [],
       "videos": [
         {
@@ -55,7 +55,7 @@
       "title": "Godzilla Minus Zero",
       "release_date": "2026-11-05",
       "poster": "https://image.tmdb.org/t/p/w500/ebVZ8n64rtHsSItTei4EgTKzPVu.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
       "overview": "A guerra reduziu o Japão a zero, e o Godzilla mergulhou-o no negativo. Passaram-se dois anos desde então, e o país tem enfrentado lutas agonizantes para alcançar a recuperação e, finalmente, voltar à vida normal. No momento em que a humanidade conseguiu se agarrar a uma paz conquistada com dificuldade, surge uma nova ameaça, esmagando a esperança num instante.",
       "tagline": "Não existe uma terceira vez. Tudo termina aqui.",
       "runtime": 135,
@@ -64,7 +64,7 @@
         "Terror",
         "Ação"
       ],
-      "vote_average": 7.627,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
@@ -88,8 +88,8 @@
       ],
       "director": "Takashi Yamazaki",
       "images": [
-        "https://image.tmdb.org/t/p/w780/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
         "https://image.tmdb.org/t/p/w780/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+        "https://image.tmdb.org/t/p/w780/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
         "https://image.tmdb.org/t/p/w780/drSQQgzsgXt9NIO9I2n6Bp4lBci.jpg",
         "https://image.tmdb.org/t/p/w780/oiL12oK3fiWCV6lA8zslI3H6zRK.jpg",
         "https://image.tmdb.org/t/p/w780/7QRn1bNoETZcCgdvtJpBCz67Rtv.jpg",
@@ -115,7 +115,7 @@
         "Crime",
         "Ação"
       ],
-      "vote_average": 7.744,
+      "vote_average": 7.575,
       "providers": [
         {
           "id": 8,
@@ -125,8 +125,8 @@
       ],
       "videos": [
         {
-          "key": "1Zydh3CSMYA",
-          "name": "Scene | Official Trailer | Suriya, Nazriya Nazim, Naslen | Netflix India",
+          "key": "LM4ByXufv2w",
+          "name": "Scene - Official Trailer | Suriya | Nazriya Nazim | Naslen | Sushin Shyam | Jithu Madhavan",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -171,7 +171,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.386,
+      "vote_average": 6.405,
       "providers": [],
       "videos": [
         {
@@ -228,7 +228,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.487,
+      "vote_average": 7.5,
       "providers": [],
       "videos": [
         {
@@ -286,7 +286,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.628,
       "providers": [],
       "videos": [
         {
@@ -351,7 +351,7 @@
         "Romance",
         "Comédia"
       ],
-      "vote_average": 6.737,
+      "vote_average": 6.74,
       "providers": [
         {
           "id": 8,
@@ -401,13 +401,14 @@
       "backdrop": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
       "overview": "Rama é um príncipe cujo destino é marcado pelo sacrifício, enquanto Ravana é um rei imortal movido pela vingança. Uma profecia une os destinos dos dois.",
       "tagline": "A maior história da humanidade ganha vida.",
-      "runtime": 193,
+      "runtime": 195,
       "genres": [
         "Ação",
         "Aventura",
+        "Fantasia",
         "Drama"
       ],
-      "vote_average": 7.391,
+      "vote_average": 7.4,
       "providers": [],
       "videos": [
         {
@@ -459,7 +460,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.374,
+      "vote_average": 7.368,
       "providers": [
         {
           "id": 8,
@@ -498,13 +499,13 @@
       "director": "Alyce Tzue",
       "images": [
         "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-        "https://image.tmdb.org/t/p/w780/7tSbvjo8HGZjm3qi70Fp2gB8SLf.jpg",
-        "https://image.tmdb.org/t/p/w780/5zkLvvPk1Mb4Yf0JzHW6KDZZ41u.jpg",
         "https://image.tmdb.org/t/p/w780/5DPnxhB0rsshMFAvmBwAoJSqbmz.jpg",
         "https://image.tmdb.org/t/p/w780/27IITQqpqXAGRWeeNtRWoPW0Xxn.jpg",
         "https://image.tmdb.org/t/p/w780/kxHYBjGfy3clTbU8Y9rDVXrGLtI.jpg",
         "https://image.tmdb.org/t/p/w780/xq5oGSuhktFcynbGSSUuVO325pH.jpg",
-        "https://image.tmdb.org/t/p/w780/8txRYB8a5aYHLhzOY8TOXaTNa3W.jpg"
+        "https://image.tmdb.org/t/p/w780/8txRYB8a5aYHLhzOY8TOXaTNa3W.jpg",
+        "https://image.tmdb.org/t/p/w780/xMBnofCrjfx7GLa5PL9LnYFl1sj.jpg",
+        "https://image.tmdb.org/t/p/w780/7tSbvjo8HGZjm3qi70Fp2gB8SLf.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1595124"
     },
@@ -514,14 +515,14 @@
       "title": "O Pequeno Guerreiro",
       "release_date": "2026-11-24",
       "poster": "https://image.tmdb.org/t/p/w500/79VKzdDYRCvfZWNAEYBoPxeEHm6.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tF878APStScPbRUuse1VT3x7FgX.jpg",
       "overview": "Jake é um fuzileiro naval ferido que se torna mentor de seu tímido e angustiado sobrinho, Marc. Usando os princípios de seu treinamento militar, Jake ensina Marc a ser um pequeno guerreiro ao entrar no ensino médio.",
       "tagline": "É preciso um herói para treinar outro.",
       "runtime": 107,
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.782,
+      "vote_average": 7.794,
       "providers": [
         {
           "id": 350,
@@ -553,12 +554,12 @@
       "images": [
         "https://image.tmdb.org/t/p/w780/2Cezcsd4KMC1zpzNSmibXhnfjUO.jpg",
         "https://image.tmdb.org/t/p/w780/A4aRF6f1FroOH9Ty3iZVORC4xIj.jpg",
+        "https://image.tmdb.org/t/p/w780/tF878APStScPbRUuse1VT3x7FgX.jpg",
         "https://image.tmdb.org/t/p/w780/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
         "https://image.tmdb.org/t/p/w780/1JL6mDxYRauwv81bLupSZczC39M.jpg",
         "https://image.tmdb.org/t/p/w780/kHLvxw9oN6aYIuw5tn3f8CtKrHH.jpg",
         "https://image.tmdb.org/t/p/w780/wYVdQkHUjkcFEa9xxM5pWWFi1b8.jpg",
-        "https://image.tmdb.org/t/p/w780/eMc4dlMS0szxVVmlwChTEof7F3Z.jpg",
-        "https://image.tmdb.org/t/p/w780/f7zJadaLI8ikSBjcy6ox9a61yb7.jpg"
+        "https://image.tmdb.org/t/p/w780/eMc4dlMS0szxVVmlwChTEof7F3Z.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1280115"
     },
@@ -579,7 +580,7 @@
         "Família",
         "Comédia"
       ],
-      "vote_average": 6.403,
+      "vote_average": 6.4,
       "providers": [],
       "videos": [
         {
@@ -636,7 +637,7 @@
         "Comédia",
         "Romance"
       ],
-      "vote_average": 6.985,
+      "vote_average": 7.0,
       "providers": [],
       "videos": [
         {
@@ -699,8 +700,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "-TgSmGPtig8",
-          "name": "ประเสริฐ - Unofficial Trailer #ประเสริฐ #Prasert #parody",
+          "key": "hxGmJA_x7c8",
+          "name": "พี่หน่วง ปะทะ มือปืน | ชวนคุยตัวอย่าง &quot;ประเสริฐ&quot; - Official Trailer | [&quot;หนัง&quot; ทอด PODCAST]",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -739,7 +740,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.483,
+      "vote_average": 6.495,
       "providers": [],
       "videos": [
         {
@@ -783,62 +784,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1137888"
     },
     {
-      "id": 1588626,
-      "type": "movie",
-      "title": "Um Sonho de Férias",
-      "release_date": "2026-12-02",
-      "poster": "https://image.tmdb.org/t/p/w500/9hK62ch7L3nP2wlfSKV1b35QEJt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
-      "overview": "Presa em um loop temporal natalino, Mae precisa reviver as férias em família e se declarar para o crush de longa data se quiser conquistar o futuro que realmente deseja.",
-      "tagline": "",
-      "runtime": 107,
-      "genres": [
-        "Romance",
-        "Comédia",
-        "Fantasia"
-      ],
-      "vote_average": 6.297,
-      "providers": [
-        {
-          "id": 8,
-          "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-        }
-      ],
-      "videos": [
-        {
-          "key": "wePmrtMCVAg",
-          "name": "Um Sonho de Férias | Trailer oficial | Netflix",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Maddie Ziegler",
-        "Graham Phillips",
-        "Rob Lowe",
-        "Elias Kacavas",
-        "Patton Oswalt",
-        "Jackie Sandler",
-        "Gil Bellows",
-        "Andrea Anders"
-      ],
-      "director": "Tiffany Paulsen",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
-        "https://image.tmdb.org/t/p/w780/1fUaEYlsk9ep0ukHrDpiRLePfip.jpg",
-        "https://image.tmdb.org/t/p/w780/ke1Rtugar0TYFnUaK3UUMLZFiYi.jpg",
-        "https://image.tmdb.org/t/p/w780/1d8ITTS79wQX6jGLREJ0AXT84lp.jpg",
-        "https://image.tmdb.org/t/p/w780/eOuBbnMDdYHSh6aClP4DwWtKbku.jpg",
-        "https://image.tmdb.org/t/p/w780/iwZwCOYT59tTJ7CUZsiKo9t7ji0.jpg",
-        "https://image.tmdb.org/t/p/w780/h70BqO9hEID6RoTZmZBs7uv2ZFa.jpg",
-        "https://image.tmdb.org/t/p/w780/91wLJ3ma8ZoJL5pEjjUItJVHTte.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1588626"
-    },
-    {
       "id": 1301248,
       "type": "movie",
       "title": "Confusão em Família 2",
@@ -851,7 +796,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 7.9,
+      "vote_average": 7.75,
       "providers": [],
       "videos": [
         {
@@ -900,7 +845,7 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 6.603,
+      "vote_average": 6.7,
       "providers": [],
       "videos": [
         {
@@ -941,7 +886,7 @@
       "title": "A Galerista",
       "release_date": "2026-12-04",
       "poster": "https://image.tmdb.org/t/p/w500/1vX2Eb8v6uRRWuXokg5vCNIkl5a.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
       "overview": "Desesperada para salvar a carreira, a oportunista dona de uma galeria faz um cadáver passar por arte na Art Basel Miami, atraindo a atenção de influencers e da polícia.",
       "tagline": "",
       "runtime": 89,
@@ -949,7 +894,7 @@
         "Comédia",
         "Drama"
       ],
-      "vote_average": 6.1,
+      "vote_average": 6.139,
       "providers": [
         {
           "id": 8,
@@ -979,16 +924,58 @@
       ],
       "director": "Cathy Yan",
       "images": [
+        "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
         "https://image.tmdb.org/t/p/w780/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
         "https://image.tmdb.org/t/p/w780/5yEZiV7SggHKcn4W91ZbuqWqSmh.jpg",
-        "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
+        "https://image.tmdb.org/t/p/w780/xhMYQwfSi2g21TiCcIMX9o8a1Lh.jpg",
         "https://image.tmdb.org/t/p/w780/4dGu39VdavPOURlL1T8tNlOlLMr.jpg",
         "https://image.tmdb.org/t/p/w780/4uDXO60HkXiDMgMgmC2zzHvOW6k.jpg",
         "https://image.tmdb.org/t/p/w780/9124LLkc5VzlzseShFTOIn983Xd.jpg",
-        "https://image.tmdb.org/t/p/w780/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
-        "https://image.tmdb.org/t/p/w780/4g7YJFSJP7eoCnZlGeit9Ivy15u.jpg"
+        "https://image.tmdb.org/t/p/w780/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1379537"
+    },
+    {
+      "id": 1584720,
+      "type": "movie",
+      "title": "Recep İvedik 8 - Bölüm 1: Veresiye",
+      "release_date": "2026-12-11",
+      "poster": "https://image.tmdb.org/t/p/w500/mpdCEMQwFn9Oq5sjix5EMc4mZQf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sxQvnQCwcU6RIMkSGOPLWe3HH4g.jpg",
+      "overview": "Sinopse não disponível.",
+      "tagline": "",
+      "runtime": 88,
+      "genres": [
+        "Comédia"
+      ],
+      "vote_average": 1.0,
+      "providers": [],
+      "videos": [
+        {
+          "key": "aVVkuahi28U",
+          "name": "Recep İvedik 8 Bölüm 1: Veresiye | Teaser Fragman | Disney+",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
+      "cast": [
+        "Şahan Gökbakar",
+        "Nurullah Çelebi"
+      ],
+      "director": "Togan Gökbakar",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/sxQvnQCwcU6RIMkSGOPLWe3HH4g.jpg",
+        "https://image.tmdb.org/t/p/w780/kBLlTytR1AMZNztNlK8LAfjuUR2.jpg",
+        "https://image.tmdb.org/t/p/w780/pmJmyFilPESnOxnrsx7hoHGdlix.jpg",
+        "https://image.tmdb.org/t/p/w780/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
+        "https://image.tmdb.org/t/p/w780/g6XfnsR7imZU3eE8xAcdGKrrfIt.jpg",
+        "https://image.tmdb.org/t/p/w780/tFOdoR6qAbgEs9r9aEC8fvAfAuD.jpg",
+        "https://image.tmdb.org/t/p/w780/jCgE4swjJW6PaZXE5XLgrmRHD69.jpg",
+        "https://image.tmdb.org/t/p/w780/qiNE04RMU8p0afJt42hQuEFPo5L.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1584720"
     },
     {
       "id": 1170608,
@@ -1004,7 +991,7 @@
         "Ficção científica",
         "Aventura"
       ],
-      "vote_average": 4.7,
+      "vote_average": 5.455,
       "providers": [],
       "videos": [
         {
@@ -1078,7 +1065,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 0,
+      "vote_average": 7.4,
       "providers": [],
       "videos": [
         {
@@ -1158,14 +1145,14 @@
       ],
       "director": "Joe Russo",
       "images": [
+        "https://image.tmdb.org/t/p/w780/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
         "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
         "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
         "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
         "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
         "https://image.tmdb.org/t/p/w780/pGbP900NvKzOtLWdyH0sWmLQu1G.jpg",
         "https://image.tmdb.org/t/p/w780/g3gpP5YDbA85DsA0bt5mgGQIe5q.jpg",
-        "https://image.tmdb.org/t/p/w780/6KDDoTq8Vq3HuQHULzuvPiCJbMI.jpg",
-        "https://image.tmdb.org/t/p/w780/Ad0C6CKwmp9mNz2iit2r9shuZTN.jpg"
+        "https://image.tmdb.org/t/p/w780/6KDDoTq8Vq3HuQHULzuvPiCJbMI.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1003596"
     }
