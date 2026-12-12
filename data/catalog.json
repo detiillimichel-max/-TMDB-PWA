@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T15:07:18.439405+00:00",
+  "updated_at": "2026-12-12T09:35:00.222677+00:00",
   "region": "BR",
   "items": [
     {
@@ -8,7 +8,7 @@
       "title": "Soldado Fantasma",
       "release_date": "2026-11-04",
       "poster": "https://image.tmdb.org/t/p/w500/h1MUn834b2u1FDQWObUBwp5jlHJ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/oG2xaOERbYKs9RtEtOBkkDqqChb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hXcaOKFULsr7bawjAZJirYafMPb.jpg",
       "overview": "Um engenheiro de sistemas de armas e ex-boina verde protege seus vizinhos em Wyoming contra uma corporação implacável que ameaça sua comunidade rural.",
       "tagline": "",
       "runtime": 90,
@@ -16,7 +16,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.51,
+      "vote_average": 8.5,
       "providers": [],
       "videos": [
         {
@@ -64,7 +64,7 @@
         "Terror",
         "Ação"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.629,
       "providers": [],
       "videos": [
         {
@@ -111,11 +111,9 @@
       "runtime": 149,
       "genres": [
         "Comédia",
-        "Romance",
-        "Crime",
-        "Ação"
+        "Thriller"
       ],
-      "vote_average": 7.575,
+      "vote_average": 7.61,
       "providers": [
         {
           "id": 8,
@@ -161,7 +159,7 @@
       "type": "movie",
       "title": "Como Roubar um Banco",
       "release_date": "2026-11-12",
-      "poster": "https://image.tmdb.org/t/p/w500/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/pEcf4yThzfVA438WEEwMWmWpn1z.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
       "overview": "Um grupo de assaltantes de banco habilidosos transmite seus ousados roubos ao vivo, sem perceber que sua crescente fama viral os colocou na mira de um veterano agente do FBI e de uma brilhante engenheira de software. Mesmo com a dupla se aproximando cada vez mais, a quadrilha ultrapassa todos os limites, arriscando tudo por aquilo em que acredita — e por seu assalto mais ambicioso até então.",
       "tagline": "Quem rouba quem?",
@@ -171,7 +169,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.405,
+      "vote_average": 6.445,
       "providers": [],
       "videos": [
         {
@@ -228,7 +226,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.5,
+      "vote_average": 7.482,
       "providers": [],
       "videos": [
         {
@@ -286,7 +284,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.628,
+      "vote_average": 7.626,
       "providers": [],
       "videos": [
         {
@@ -338,67 +336,12 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1300968"
     },
     {
-      "id": 1551025,
-      "type": "movie",
-      "title": "Protegendo Estrelas",
-      "release_date": "2026-11-18",
-      "poster": "https://image.tmdb.org/t/p/w500/lcjabMgrRfWGs81vq9vGK0tERDo.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
-      "overview": "Uma guarda-costas pragmática tem que proteger um ator de Hollywood durante as festas de fim de ano, mas o clima esquenta, segredos vêm à tona e o Natal fica bem mais complicado.",
-      "tagline": "",
-      "runtime": 109,
-      "genres": [
-        "Romance",
-        "Comédia"
-      ],
-      "vote_average": 6.74,
-      "providers": [
-        {
-          "id": 8,
-          "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-        }
-      ],
-      "videos": [
-        {
-          "key": "cAq_Vie8uz4",
-          "name": "Protegendo Estrelas 2026 Trailer Oficial Dublado",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Leighton Meester",
-        "Jared Padalecki",
-        "Andie MacDowell",
-        "Noah LaLonde",
-        "Shaun Johnston",
-        "Toby Sandeman",
-        "Rachael Ancheril",
-        "Phil Brooks"
-      ],
-      "director": "Elizabeth Allen Rosenbaum",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
-        "https://image.tmdb.org/t/p/w780/4Ps3mPq3UjlM0BwC2vxY5cHyDEz.jpg",
-        "https://image.tmdb.org/t/p/w780/eMiuv9HEuK4L0G3bUDrKx1zuDpr.jpg",
-        "https://image.tmdb.org/t/p/w780/zVb9lr5yn1BsPX2EyApI5ayboP6.jpg",
-        "https://image.tmdb.org/t/p/w780/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-        "https://image.tmdb.org/t/p/w780/1DdNU6D30sopGSO0ldT4Xngsvp3.jpg",
-        "https://image.tmdb.org/t/p/w780/5c5qTq0mnTiMU3SVK8ve024kukB.jpg",
-        "https://image.tmdb.org/t/p/w780/3E7OLg92VA65xvKk6eA8etKSl88.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1551025"
-    },
-    {
       "id": 656908,
       "type": "movie",
       "title": "Ramayana: O Nascimento de uma Lenda",
       "release_date": "2026-11-19",
       "poster": "https://image.tmdb.org/t/p/w500/lV7b3n4tqwlKGUsl72r3fI7COH1.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
       "overview": "Rama é um príncipe cujo destino é marcado pelo sacrifício, enquanto Ravana é um rei imortal movido pela vingança. Uma profecia une os destinos dos dois.",
       "tagline": "A maior história da humanidade ganha vida.",
       "runtime": 195,
@@ -432,9 +375,9 @@
       ],
       "director": "Nitesh Tiwari",
       "images": [
+        "https://image.tmdb.org/t/p/w780/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
         "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
         "https://image.tmdb.org/t/p/w780/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
-        "https://image.tmdb.org/t/p/w780/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
         "https://image.tmdb.org/t/p/w780/mAYpYjhsz92zD2JWhjEglIyrLV.jpg",
         "https://image.tmdb.org/t/p/w780/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
         "https://image.tmdb.org/t/p/w780/wE38Vvr1w577h1ndljzaEnXTKQ3.jpg",
@@ -460,7 +403,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.368,
+      "vote_average": 7.374,
       "providers": [
         {
           "id": 8,
@@ -508,60 +451,6 @@
         "https://image.tmdb.org/t/p/w780/7tSbvjo8HGZjm3qi70Fp2gB8SLf.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1595124"
-    },
-    {
-      "id": 1280115,
-      "type": "movie",
-      "title": "O Pequeno Guerreiro",
-      "release_date": "2026-11-24",
-      "poster": "https://image.tmdb.org/t/p/w500/79VKzdDYRCvfZWNAEYBoPxeEHm6.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tF878APStScPbRUuse1VT3x7FgX.jpg",
-      "overview": "Jake é um fuzileiro naval ferido que se torna mentor de seu tímido e angustiado sobrinho, Marc. Usando os princípios de seu treinamento militar, Jake ensina Marc a ser um pequeno guerreiro ao entrar no ensino médio.",
-      "tagline": "É preciso um herói para treinar outro.",
-      "runtime": 107,
-      "genres": [
-        "Drama"
-      ],
-      "vote_average": 7.794,
-      "providers": [
-        {
-          "id": 350,
-          "name": "Apple TV",
-          "logo": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
-        }
-      ],
-      "videos": [
-        {
-          "key": "9zQy-Vrnk3Y",
-          "name": "Trailer oficial",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Chris Pratt",
-        "Jude Hill",
-        "Linda Cardellini",
-        "Jocko Willink",
-        "Ava Torres",
-        "Levi McConaughey",
-        "Darien Sills-Evans",
-        "Carl McDowell"
-      ],
-      "director": "McG",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/2Cezcsd4KMC1zpzNSmibXhnfjUO.jpg",
-        "https://image.tmdb.org/t/p/w780/A4aRF6f1FroOH9Ty3iZVORC4xIj.jpg",
-        "https://image.tmdb.org/t/p/w780/tF878APStScPbRUuse1VT3x7FgX.jpg",
-        "https://image.tmdb.org/t/p/w780/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
-        "https://image.tmdb.org/t/p/w780/1JL6mDxYRauwv81bLupSZczC39M.jpg",
-        "https://image.tmdb.org/t/p/w780/kHLvxw9oN6aYIuw5tn3f8CtKrHH.jpg",
-        "https://image.tmdb.org/t/p/w780/wYVdQkHUjkcFEa9xxM5pWWFi1b8.jpg",
-        "https://image.tmdb.org/t/p/w780/eMc4dlMS0szxVVmlwChTEof7F3Z.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1280115"
     },
     {
       "id": 1538497,
@@ -637,7 +526,7 @@
         "Comédia",
         "Romance"
       ],
-      "vote_average": 7.0,
+      "vote_average": 7.063,
       "providers": [],
       "videos": [
         {
@@ -696,7 +585,7 @@
         "Crime",
         "Comédia"
       ],
-      "vote_average": 0,
+      "vote_average": 2.0,
       "providers": [],
       "videos": [
         {
@@ -740,7 +629,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.495,
+      "vote_average": 6.523,
       "providers": [],
       "videos": [
         {
@@ -845,7 +734,7 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 6.7,
+      "vote_average": 6.706,
       "providers": [],
       "videos": [
         {
@@ -894,7 +783,7 @@
         "Comédia",
         "Drama"
       ],
-      "vote_average": 6.139,
+      "vote_average": 6.192,
       "providers": [
         {
           "id": 8,
@@ -936,19 +825,120 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1379537"
     },
     {
+      "id": 1625106,
+      "type": "movie",
+      "title": "Permafrost",
+      "release_date": "2026-12-10",
+      "poster": "https://image.tmdb.org/t/p/w500/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+      "overview": "Um vírus mortal cai em mãos erradas, levando uma dupla de policiais que não combinam em nada a se unir para impedir um ataque durante a cerimônia do Prêmio Nobel em Estocolmo.",
+      "tagline": "",
+      "runtime": 105,
+      "genres": [
+        "Ação",
+        "Comédia"
+      ],
+      "vote_average": 6.667,
+      "providers": [
+        {
+          "id": 8,
+          "name": "Netflix",
+          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+        }
+      ],
+      "videos": [
+        {
+          "key": "jqNpRHEaqs4",
+          "name": "Permafrost 2026 Trailer Oficial Dublado",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
+      "cast": [
+        "Björn Gustafsson",
+        "Aliette Opheim",
+        "Bahador Foladi",
+        "Marie Richardson",
+        "Vera Vitali",
+        "Peter Eggers",
+        "Maria Lundqvist",
+        "Jimmy Lindström"
+      ],
+      "director": "Patrik Eklund",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+        "https://image.tmdb.org/t/p/w780/vEboPaZRDTD8wUGev1GX37Gy0Kt.jpg",
+        "https://image.tmdb.org/t/p/w780/anSChliObliNrNJqRYgP8sU7i9e.jpg",
+        "https://image.tmdb.org/t/p/w780/vuxT3TEvzfMB0PCFVt4O4A4DiDL.jpg",
+        "https://image.tmdb.org/t/p/w780/goCaw1ADAMXJOT0WB7ycDdAWQBb.jpg",
+        "https://image.tmdb.org/t/p/w780/iZEXp0y648kxQCkN9sHyWEsKTbL.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1625106"
+    },
+    {
+      "id": 1515392,
+      "type": "movie",
+      "title": "Dia Ruim",
+      "release_date": "2026-12-11",
+      "poster": "https://image.tmdb.org/t/p/w500/9o5Mqm63VXfqZBoBzMwaFO9sNPl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "overview": "Nesta comédia estrelada por Cameron Diaz, a mãe solo Joy faz de tudo para cumprir uma promessa que fez à filha ao longo de um dia horrível e totalmente caótico.",
+      "tagline": "",
+      "runtime": 103,
+      "genres": [
+        "Comédia"
+      ],
+      "vote_average": 6.6,
+      "providers": [],
+      "videos": [
+        {
+          "key": "Oab8jP8wjDU",
+          "name": "Dia Ruim | Cameron Diaz | Trailer oficial | Netflix",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Cameron Diaz",
+        "Ed O'Neill",
+        "John Higgins",
+        "Jessica Belkin",
+        "Rhenzy Feliz",
+        "Danielle Brooks",
+        "Emma Pearson",
+        "Ben Schwartz"
+      ],
+      "director": "Jake Szymanski",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+        "https://image.tmdb.org/t/p/w780/y88McjeVUJkAMOX2LuWPyFtyhQg.jpg",
+        "https://image.tmdb.org/t/p/w780/l7kRkuvXJy7ND1HuG9gQnhQySKJ.jpg",
+        "https://image.tmdb.org/t/p/w780/ydws67hu5GBYnbD3dotDgWGI5aT.jpg",
+        "https://image.tmdb.org/t/p/w780/uOzMDJN7qnvTWhqA15QWVxk3nvm.jpg",
+        "https://image.tmdb.org/t/p/w780/dkQAj7KXRvUvPDDzLa6kVEFNHrN.jpg",
+        "https://image.tmdb.org/t/p/w780/cE34bz3UlgyR17rIycn78yUGrVG.jpg",
+        "https://image.tmdb.org/t/p/w780/7ftxVwIpx9yXYs1RZigEkDG9SZs.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1515392"
+    },
+    {
       "id": 1584720,
       "type": "movie",
       "title": "Recep İvedik 8 - Bölüm 1: Veresiye",
       "release_date": "2026-12-11",
-      "poster": "https://image.tmdb.org/t/p/w500/mpdCEMQwFn9Oq5sjix5EMc4mZQf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/sxQvnQCwcU6RIMkSGOPLWe3HH4g.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
       "overview": "Sinopse não disponível.",
       "tagline": "",
-      "runtime": 88,
+      "runtime": 87,
       "genres": [
         "Comédia"
       ],
-      "vote_average": 1.0,
+      "vote_average": 4.8,
       "providers": [],
       "videos": [
         {
@@ -962,18 +952,24 @@
       ],
       "cast": [
         "Şahan Gökbakar",
-        "Nurullah Çelebi"
+        "Nurullah Çelebi",
+        "Bülent Özgen",
+        "İrfan Kangı",
+        "Sonat Tokuç",
+        "Kamil Livatyalı",
+        "Kerem Poyraz Kayaalp",
+        "Eray Türk"
       ],
       "director": "Togan Gökbakar",
       "images": [
-        "https://image.tmdb.org/t/p/w780/sxQvnQCwcU6RIMkSGOPLWe3HH4g.jpg",
-        "https://image.tmdb.org/t/p/w780/kBLlTytR1AMZNztNlK8LAfjuUR2.jpg",
-        "https://image.tmdb.org/t/p/w780/pmJmyFilPESnOxnrsx7hoHGdlix.jpg",
         "https://image.tmdb.org/t/p/w780/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
-        "https://image.tmdb.org/t/p/w780/g6XfnsR7imZU3eE8xAcdGKrrfIt.jpg",
-        "https://image.tmdb.org/t/p/w780/tFOdoR6qAbgEs9r9aEC8fvAfAuD.jpg",
         "https://image.tmdb.org/t/p/w780/jCgE4swjJW6PaZXE5XLgrmRHD69.jpg",
-        "https://image.tmdb.org/t/p/w780/qiNE04RMU8p0afJt42hQuEFPo5L.jpg"
+        "https://image.tmdb.org/t/p/w780/qiNE04RMU8p0afJt42hQuEFPo5L.jpg",
+        "https://image.tmdb.org/t/p/w780/qCf7xTTzIkIX2XHDomDkKJ1emey.jpg",
+        "https://image.tmdb.org/t/p/w780/sxQvnQCwcU6RIMkSGOPLWe3HH4g.jpg",
+        "https://image.tmdb.org/t/p/w780/pmJmyFilPESnOxnrsx7hoHGdlix.jpg",
+        "https://image.tmdb.org/t/p/w780/g6XfnsR7imZU3eE8xAcdGKrrfIt.jpg",
+        "https://image.tmdb.org/t/p/w780/tFOdoR6qAbgEs9r9aEC8fvAfAuD.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1584720"
     },
@@ -991,7 +987,7 @@
         "Ficção científica",
         "Aventura"
       ],
-      "vote_average": 5.455,
+      "vote_average": 5.1,
       "providers": [],
       "videos": [
         {
@@ -1056,7 +1052,7 @@
       "title": "Vingadores: Doutor Destino",
       "release_date": "2026-12-16",
       "poster": "https://image.tmdb.org/t/p/w500/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
       "overview": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
       "tagline": "Encare o seu destino.",
       "runtime": 150,
@@ -1065,7 +1061,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.526,
       "providers": [],
       "videos": [
         {
