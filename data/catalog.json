@@ -1,15 +1,56 @@
 {
-  "updated_at": "2026-12-13T04:26:54.876311+00:00",
+  "updated_at": "2026-12-13T21:37:37.261634+00:00",
   "region": "BR",
   "items": [
     {
+      "id": 1796104,
+      "type": "movie",
+      "title": "Omega",
+      "release_date": "2026-10-29",
+      "poster": "https://image.tmdb.org/t/p/w500/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cVXhhqmeZ9xIQTJ2PGsz8XB0BwT.jpg",
+      "overview": "Sinopse não disponível.",
+      "tagline": "",
+      "runtime": 85,
+      "genres": [
+        "Aventura",
+        "Ação"
+      ],
+      "vote_average": 5.941,
+      "providers": [],
+      "videos": [
+        {
+          "key": "81FAUDC8FvM",
+          "name": "Omega 2026 | Trailer Oficial HD",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
+      "cast": [
+        "Franzi Schissler",
+        "Shereen Walker",
+        "Justin Price",
+        "Carolina Hilderbrand",
+        "Jan Bjornsdottir",
+        "Iris Brueck"
+      ],
+      "director": "Justin Price",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/cVXhhqmeZ9xIQTJ2PGsz8XB0BwT.jpg",
+        "https://image.tmdb.org/t/p/w780/k9YVTzWy6xFTB543X3M4nSnUyYZ.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1796104"
+    },
+    {
       "id": 1562642,
       "type": "movie",
-      "title": "Soldado Fantasma",
+      "title": "O Anjo da Liberdade",
       "release_date": "2026-11-04",
-      "poster": "https://image.tmdb.org/t/p/w500/h1MUn834b2u1FDQWObUBwp5jlHJ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/oG2xaOERbYKs9RtEtOBkkDqqChb.jpg",
-      "overview": "Um engenheiro de sistemas de armas e ex-boina verde protege seus vizinhos em Wyoming contra uma corporação implacável que ameaça sua comunidade rural.",
+      "poster": "https://image.tmdb.org/t/p/w500/wQHq1gOipeDJ6GJTB3dQWVJMICN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+      "overview": "Henry \"Fitz\" Fitzgerald é um solitário de passado misterioso que vive tranquilo em sua cidade natal. Quando uma poderosa corporação estrangeira chega para tomar as terras da comunidade e lucrar alto, Fitz revela ser ex-soldado das Forças Especiais e desenvolvedor de armas. Ele se torna o que seus inimigos jamais previram: um exército de um homem só, impossível de derrotar.",
       "tagline": "",
       "runtime": 90,
       "genres": [
@@ -20,8 +61,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "5ttllB2rqkQ",
-          "name": "&quot;Soldado Fantasma&quot; | Trailer Oficial (Sony Pictures Portugal)",
+          "key": "2IBq30D37Dw",
+          "name": "GHOST SOLDIER Official Trailer (2026) Jim Caviezel",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -40,12 +81,13 @@
       ],
       "director": "William Eubank",
       "images": [
-        "https://image.tmdb.org/t/p/w780/oG2xaOERbYKs9RtEtOBkkDqqChb.jpg",
+        "https://image.tmdb.org/t/p/w780/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
         "https://image.tmdb.org/t/p/w780/nHhkgPp4kZUwlTTEZe5g3MoKl8g.jpg",
         "https://image.tmdb.org/t/p/w780/ggqvhSdAASrseKuMlzk51sbvbE8.jpg",
         "https://image.tmdb.org/t/p/w780/hXcaOKFULsr7bawjAZJirYafMPb.jpg",
-        "https://image.tmdb.org/t/p/w780/rhtE77mUo6I1LBGbtnVphRxcnQb.jpg",
-        "https://image.tmdb.org/t/p/w780/xN8v8UqG14qOFXSOgc0JrHsB1lN.jpg"
+        "https://image.tmdb.org/t/p/w780/xN8v8UqG14qOFXSOgc0JrHsB1lN.jpg",
+        "https://image.tmdb.org/t/p/w780/i1RygkRl9rOc820zlgrb7lrprcH.jpg",
+        "https://image.tmdb.org/t/p/w780/b5s4tpdqf0PVKk6m5RW7P5geJvL.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1562642"
     },
@@ -64,7 +106,7 @@
         "Terror",
         "Ação"
       ],
-      "vote_average": 7.614,
+      "vote_average": 7.622,
       "providers": [],
       "videos": [
         {
@@ -113,7 +155,7 @@
         "Comédia",
         "Thriller"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.581,
       "providers": [
         {
           "id": 8,
@@ -169,7 +211,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.503,
+      "vote_average": 6.63,
       "providers": [],
       "videos": [
         {
@@ -202,13 +244,13 @@
       "director": "David Leitch",
       "images": [
         "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+        "https://image.tmdb.org/t/p/w780/xghtLO90cQPybH85aw1C3bZ2P3.jpg",
         "https://image.tmdb.org/t/p/w780/ppewaP6oidexAwweD3P2kk94724.jpg",
         "https://image.tmdb.org/t/p/w780/vvsK4B4KMYMKfhxmujEGV836iOc.jpg",
         "https://image.tmdb.org/t/p/w780/bjkIes3i5DWeJ7zMIhG1vd79ncp.jpg",
-        "https://image.tmdb.org/t/p/w780/8PUI613HkvjL4te3M4ZRvOh9H7c.jpg",
+        "https://image.tmdb.org/t/p/w780/rRnNZaBG2Fmh5mydmfi9svxcfGI.jpg",
         "https://image.tmdb.org/t/p/w780/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
-        "https://image.tmdb.org/t/p/w780/8n8IiMO96sdB6sFfL0WyfRXsdJc.jpg",
-        "https://image.tmdb.org/t/p/w780/9n56IMl989VFUCzdJHGE7oIn3Qi.jpg"
+        "https://image.tmdb.org/t/p/w780/8n8IiMO96sdB6sFfL0WyfRXsdJc.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1437511"
     },
@@ -226,7 +268,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.5,
+      "vote_average": 7.498,
       "providers": [],
       "videos": [
         {
@@ -284,7 +326,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.628,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
@@ -403,7 +445,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.38,
+      "vote_average": 7.4,
       "providers": [
         {
           "id": 8,
@@ -469,7 +511,7 @@
         "Família",
         "Comédia"
       ],
-      "vote_average": 6.4,
+      "vote_average": 6.401,
       "providers": [],
       "videos": [
         {
@@ -572,7 +614,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.545,
+      "vote_average": 6.572,
       "providers": [],
       "videos": [
         {
@@ -664,55 +706,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1301248"
     },
     {
-      "id": 1078446,
-      "type": "movie",
-      "title": "Noite Ainda Mais Infeliz",
-      "release_date": "2026-12-03",
-      "poster": "https://image.tmdb.org/t/p/w500/e2olETeXHDasOr30feVU7JCxFJN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-      "overview": "O Papai Noel se encontra preso em um shopping, em Nova Jersey, e isolado do Polo Norte. Ele precisa fazer justiça à sua maneira contra um implacável Senhor do Crime e seus capangas, que invadem o estabelecimento.",
-      "tagline": "Você não vai querer estar na lista dele.",
-      "runtime": 110,
-      "genres": [
-        "Ação",
-        "Comédia"
-      ],
-      "vote_average": 6.8,
-      "providers": [],
-      "videos": [
-        {
-          "key": "JysxgGOqUgw",
-          "name": "Trailer Oficial Legendado",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "David Harbour",
-        "Jared Harris",
-        "Daniela Melchior",
-        "Kristen Bell",
-        "Joe Pantoliano",
-        "Maxwell Jacob Friedman",
-        "Andrew Bachelor",
-        "Maggie Robertson"
-      ],
-      "director": "Tommy Wirkola",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/hYwevWQFTbA7ZNbfTomd6bWpfBh.jpg",
-        "https://image.tmdb.org/t/p/w780/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-        "https://image.tmdb.org/t/p/w780/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
-        "https://image.tmdb.org/t/p/w780/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
-        "https://image.tmdb.org/t/p/w780/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
-        "https://image.tmdb.org/t/p/w780/xp4TtJapI1nPmvgmYr60VbEuasd.jpg",
-        "https://image.tmdb.org/t/p/w780/1lenrJNEqsCxKqhPcKOTgXRQowm.jpg",
-        "https://image.tmdb.org/t/p/w780/h5ITaYCNyxvwc5BD8KplyJEmfi.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1078446"
-    },
-    {
       "id": 1379537,
       "type": "movie",
       "title": "A Galerista",
@@ -726,7 +719,7 @@
         "Comédia",
         "Drama"
       ],
-      "vote_average": 6.159,
+      "vote_average": 6.141,
       "providers": [
         {
           "id": 8,
@@ -781,7 +774,7 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 6.714,
+      "vote_average": 6.926,
       "providers": [
         {
           "id": 8,
@@ -831,7 +824,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.438,
+      "vote_average": 6.2,
       "providers": [
         {
           "id": 8,
@@ -887,7 +880,7 @@
         "Thriller",
         "Drama"
       ],
-      "vote_average": 8.286,
+      "vote_average": 8.069,
       "providers": [
         {
           "id": 8,
@@ -941,7 +934,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 5.2,
+      "vote_average": 4.7,
       "providers": [],
       "videos": [
         {
@@ -990,7 +983,7 @@
         "Ficção científica",
         "Aventura"
       ],
-      "vote_average": 5.2,
+      "vote_average": 5.3,
       "providers": [],
       "videos": [
         {
@@ -1064,7 +1057,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.7,
+      "vote_average": 8.0,
       "providers": [],
       "videos": [
         {
