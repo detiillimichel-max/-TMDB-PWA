@@ -1,48 +1,7 @@
 {
-  "updated_at": "2026-12-13T21:37:37.261634+00:00",
+  "updated_at": "2026-12-14T14:06:23.990265+00:00",
   "region": "BR",
   "items": [
-    {
-      "id": 1796104,
-      "type": "movie",
-      "title": "Omega",
-      "release_date": "2026-10-29",
-      "poster": "https://image.tmdb.org/t/p/w500/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/cVXhhqmeZ9xIQTJ2PGsz8XB0BwT.jpg",
-      "overview": "Sinopse não disponível.",
-      "tagline": "",
-      "runtime": 85,
-      "genres": [
-        "Aventura",
-        "Ação"
-      ],
-      "vote_average": 5.941,
-      "providers": [],
-      "videos": [
-        {
-          "key": "81FAUDC8FvM",
-          "name": "Omega 2026 | Trailer Oficial HD",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
-      "cast": [
-        "Franzi Schissler",
-        "Shereen Walker",
-        "Justin Price",
-        "Carolina Hilderbrand",
-        "Jan Bjornsdottir",
-        "Iris Brueck"
-      ],
-      "director": "Justin Price",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/cVXhhqmeZ9xIQTJ2PGsz8XB0BwT.jpg",
-        "https://image.tmdb.org/t/p/w780/k9YVTzWy6xFTB543X3M4nSnUyYZ.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1796104"
-    },
     {
       "id": 1562642,
       "type": "movie",
@@ -57,7 +16,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.5,
+      "vote_average": 8.429,
       "providers": [],
       "videos": [
         {
@@ -82,9 +41,9 @@
       "director": "William Eubank",
       "images": [
         "https://image.tmdb.org/t/p/w780/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+        "https://image.tmdb.org/t/p/w780/hXcaOKFULsr7bawjAZJirYafMPb.jpg",
         "https://image.tmdb.org/t/p/w780/nHhkgPp4kZUwlTTEZe5g3MoKl8g.jpg",
         "https://image.tmdb.org/t/p/w780/ggqvhSdAASrseKuMlzk51sbvbE8.jpg",
-        "https://image.tmdb.org/t/p/w780/hXcaOKFULsr7bawjAZJirYafMPb.jpg",
         "https://image.tmdb.org/t/p/w780/xN8v8UqG14qOFXSOgc0JrHsB1lN.jpg",
         "https://image.tmdb.org/t/p/w780/i1RygkRl9rOc820zlgrb7lrprcH.jpg",
         "https://image.tmdb.org/t/p/w780/b5s4tpdqf0PVKk6m5RW7P5geJvL.jpg"
@@ -96,7 +55,7 @@
       "type": "movie",
       "title": "Godzilla Minus Zero",
       "release_date": "2026-11-05",
-      "poster": "https://image.tmdb.org/t/p/w500/ebVZ8n64rtHsSItTei4EgTKzPVu.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/s2A0cWaNVhF1K7CWPFrdTasWirH.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
       "overview": "A guerra reduziu o Japão a zero, e o Godzilla mergulhou-o no negativo. Passaram-se dois anos desde então, e o país tem enfrentado lutas agonizantes para alcançar a recuperação e, finalmente, voltar à vida normal. No momento em que a humanidade conseguiu se agarrar a uma paz conquistada com dificuldade, surge uma nova ameaça, esmagando a esperança num instante.",
       "tagline": "Não existe uma terceira vez. Tudo termina aqui.",
@@ -106,7 +65,7 @@
         "Terror",
         "Ação"
       ],
-      "vote_average": 7.622,
+      "vote_average": 7.607,
       "providers": [],
       "videos": [
         {
@@ -155,7 +114,7 @@
         "Comédia",
         "Thriller"
       ],
-      "vote_average": 7.581,
+      "vote_average": 7.6,
       "providers": [
         {
           "id": 8,
@@ -211,7 +170,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.63,
+      "vote_average": 6.644,
       "providers": [],
       "videos": [
         {
@@ -268,7 +227,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.498,
+      "vote_average": 7.497,
       "providers": [],
       "videos": [
         {
@@ -393,7 +352,7 @@
         "Fantasia",
         "Drama"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.366,
       "providers": [],
       "videos": [
         {
@@ -445,7 +404,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.386,
       "providers": [
         {
           "id": 8,
@@ -511,7 +470,7 @@
         "Família",
         "Comédia"
       ],
-      "vote_average": 6.401,
+      "vote_average": 6.428,
       "providers": [],
       "videos": [
         {
@@ -614,7 +573,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.572,
+      "vote_average": 6.557,
       "providers": [],
       "videos": [
         {
@@ -670,7 +629,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 7.0,
+      "vote_average": 6.8,
       "providers": [],
       "videos": [
         {
@@ -719,7 +678,7 @@
         "Comédia",
         "Drama"
       ],
-      "vote_average": 6.141,
+      "vote_average": 6.179,
       "providers": [
         {
           "id": 8,
@@ -741,11 +700,11 @@
         "Natalie Portman",
         "Jenna Ortega",
         "Catherine Zeta-Jones",
-        "Da'Vine Joy Randolph",
         "Zach Galifianakis",
-        "Sterling K. Brown",
         "Charli xcx",
-        "Daniel Brühl"
+        "Sterling K. Brown",
+        "Daniel Brühl",
+        "Da'Vine Joy Randolph"
       ],
       "director": "Cathy Yan",
       "images": [
@@ -774,7 +733,7 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 6.926,
+      "vote_average": 6.8,
       "providers": [
         {
           "id": 8,
@@ -824,7 +783,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.2,
+      "vote_average": 6.183,
       "providers": [
         {
           "id": 8,
@@ -880,7 +839,7 @@
         "Thriller",
         "Drama"
       ],
-      "vote_average": 8.069,
+      "vote_average": 7.995,
       "providers": [
         {
           "id": 8,
@@ -970,6 +929,52 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1584720"
     },
     {
+      "id": 1389765,
+      "type": "movie",
+      "title": "Batman: A Queda do Morcego - Parte 2",
+      "release_date": "2026-12-15",
+      "poster": "https://image.tmdb.org/t/p/w500/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+      "overview": "Sinopse não disponível.",
+      "tagline": "",
+      "runtime": 76,
+      "genres": [
+        "Animação",
+        "Ação",
+        "Aventura"
+      ],
+      "vote_average": 0,
+      "providers": [],
+      "videos": [
+        {
+          "key": "V-xtsNa5LMw",
+          "name": "BATMAN: A QUEDA DO MORCEGO - PARTE 2: A CRUZADA DO CAVALEIRO (2026) - Trailer Legendado",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
+      "cast": [
+        "Anson Mount",
+        "Michael Mando",
+        "Pablo Schreiber",
+        "Jack Griffo",
+        "Simon Templeman"
+      ],
+      "director": "Jeff Wamester",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+        "https://image.tmdb.org/t/p/w780/8T01oft16BO6VV5SEeHOOGocNXJ.jpg",
+        "https://image.tmdb.org/t/p/w780/jOvZD4VpU4Wx4XmNG2uTDNjUdDT.jpg",
+        "https://image.tmdb.org/t/p/w780/2Jcw1LQCReeSLB1TRodHqs2a0Cv.jpg",
+        "https://image.tmdb.org/t/p/w780/vi9zyqaHrMT9GsVPIRCvdZaNmSj.jpg",
+        "https://image.tmdb.org/t/p/w780/6IH9gOpnbV1T5c8vzCvs1FAwzcL.jpg",
+        "https://image.tmdb.org/t/p/w780/AwjIhUpfVb4RTdpvVPRvjNcJTgv.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1389765"
+    },
+    {
       "id": 1170608,
       "type": "movie",
       "title": "Duna: Parte Três",
@@ -983,7 +988,7 @@
         "Ficção científica",
         "Aventura"
       ],
-      "vote_average": 5.3,
+      "vote_average": 5.6,
       "providers": [],
       "videos": [
         {
@@ -1057,7 +1062,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 8.0,
+      "vote_average": 7.722,
       "providers": [],
       "videos": [
         {
@@ -1138,8 +1143,8 @@
       "director": "Joe Russo",
       "images": [
         "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-        "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
         "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
         "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
         "https://image.tmdb.org/t/p/w780/pGbP900NvKzOtLWdyH0sWmLQu1G.jpg",
         "https://image.tmdb.org/t/p/w780/g3gpP5YDbA85DsA0bt5mgGQIe5q.jpg",
