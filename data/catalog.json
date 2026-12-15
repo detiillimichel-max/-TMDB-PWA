@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:06:23.990265+00:00",
+  "updated_at": "2026-12-15T13:56:42.504039+00:00",
   "region": "BR",
   "items": [
     {
@@ -16,7 +16,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.429,
+      "vote_average": 8.347,
       "providers": [],
       "videos": [
         {
@@ -44,7 +44,6 @@
         "https://image.tmdb.org/t/p/w780/hXcaOKFULsr7bawjAZJirYafMPb.jpg",
         "https://image.tmdb.org/t/p/w780/nHhkgPp4kZUwlTTEZe5g3MoKl8g.jpg",
         "https://image.tmdb.org/t/p/w780/ggqvhSdAASrseKuMlzk51sbvbE8.jpg",
-        "https://image.tmdb.org/t/p/w780/xN8v8UqG14qOFXSOgc0JrHsB1lN.jpg",
         "https://image.tmdb.org/t/p/w780/i1RygkRl9rOc820zlgrb7lrprcH.jpg",
         "https://image.tmdb.org/t/p/w780/b5s4tpdqf0PVKk6m5RW7P5geJvL.jpg"
       ],
@@ -65,7 +64,7 @@
         "Terror",
         "Ação"
       ],
-      "vote_average": 7.607,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
@@ -170,7 +169,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.644,
+      "vote_average": 6.684,
       "providers": [],
       "videos": [
         {
@@ -207,8 +206,8 @@
         "https://image.tmdb.org/t/p/w780/ppewaP6oidexAwweD3P2kk94724.jpg",
         "https://image.tmdb.org/t/p/w780/vvsK4B4KMYMKfhxmujEGV836iOc.jpg",
         "https://image.tmdb.org/t/p/w780/bjkIes3i5DWeJ7zMIhG1vd79ncp.jpg",
-        "https://image.tmdb.org/t/p/w780/rRnNZaBG2Fmh5mydmfi9svxcfGI.jpg",
         "https://image.tmdb.org/t/p/w780/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
+        "https://image.tmdb.org/t/p/w780/8PUI613HkvjL4te3M4ZRvOh9H7c.jpg",
         "https://image.tmdb.org/t/p/w780/8n8IiMO96sdB6sFfL0WyfRXsdJc.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1437511"
@@ -285,7 +284,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.607,
       "providers": [],
       "videos": [
         {
@@ -352,7 +351,7 @@
         "Fantasia",
         "Drama"
       ],
-      "vote_average": 7.366,
+      "vote_average": 7.4,
       "providers": [],
       "videos": [
         {
@@ -404,7 +403,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.386,
+      "vote_average": 7.429,
       "providers": [
         {
           "id": 8,
@@ -470,7 +469,7 @@
         "Família",
         "Comédia"
       ],
-      "vote_average": 6.428,
+      "vote_average": 6.454,
       "providers": [],
       "videos": [
         {
@@ -573,7 +572,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.557,
+      "vote_average": 6.563,
       "providers": [],
       "videos": [
         {
@@ -629,7 +628,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.8,
+      "vote_average": 6.9,
       "providers": [],
       "videos": [
         {
@@ -678,7 +677,7 @@
         "Comédia",
         "Drama"
       ],
-      "vote_average": 6.179,
+      "vote_average": 6.172,
       "providers": [
         {
           "id": 8,
@@ -688,8 +687,8 @@
       ],
       "videos": [
         {
-          "key": "Wg1LBJ_Tvew",
-          "name": "The Gallerist | Official Trailer (Natalie Portman &amp; Jenna Ortega, 2026)",
+          "key": "hVruWIwUH0M",
+          "name": "The Gallerist - Official Trailer (2026) Natalie Portman, Zach Galifianakis, Catherine Zeta-Jones",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -724,7 +723,7 @@
       "type": "movie",
       "title": "Permafrost",
       "release_date": "2026-12-10",
-      "poster": "https://image.tmdb.org/t/p/w500/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
       "overview": "Um vírus mortal cai em mãos erradas, levando uma dupla de policiais que não combinam em nada a se unir para impedir um ataque durante a cerimônia do Prêmio Nobel em Estocolmo.",
       "tagline": "",
@@ -733,7 +732,7 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 6.8,
+      "vote_average": 6.7,
       "providers": [
         {
           "id": 8,
@@ -766,7 +765,8 @@
         "https://image.tmdb.org/t/p/w780/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
         "https://image.tmdb.org/t/p/w780/vuxT3TEvzfMB0PCFVt4O4A4DiDL.jpg",
         "https://image.tmdb.org/t/p/w780/goCaw1ADAMXJOT0WB7ycDdAWQBb.jpg",
-        "https://image.tmdb.org/t/p/w780/iZEXp0y648kxQCkN9sHyWEsKTbL.jpg"
+        "https://image.tmdb.org/t/p/w780/iZEXp0y648kxQCkN9sHyWEsKTbL.jpg",
+        "https://image.tmdb.org/t/p/w780/b6HHI1zaxX7ndvhA4wjRspq5dFy.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1625106"
     },
@@ -783,7 +783,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.183,
+      "vote_average": 6.118,
       "providers": [
         {
           "id": 8,
@@ -837,9 +837,9 @@
       "genres": [
         "Mistério",
         "Thriller",
-        "Drama"
+        "Crime"
       ],
-      "vote_average": 7.995,
+      "vote_average": 8.025,
       "providers": [
         {
           "id": 8,
@@ -893,7 +893,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 4.7,
+      "vote_average": 5.1,
       "providers": [],
       "videos": [
         {
@@ -943,7 +943,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 0,
+      "vote_average": 8.382,
       "providers": [],
       "videos": [
         {
@@ -988,7 +988,7 @@
         "Ficção científica",
         "Aventura"
       ],
-      "vote_average": 5.6,
+      "vote_average": 5.7,
       "providers": [],
       "videos": [
         {
@@ -1053,7 +1053,7 @@
       "title": "Vingadores: Doutor Destino",
       "release_date": "2026-12-16",
       "poster": "https://image.tmdb.org/t/p/w500/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
       "overview": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
       "tagline": "Encare o seu destino.",
       "runtime": 150,
@@ -1062,7 +1062,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.722,
+      "vote_average": 7.7,
       "providers": [],
       "videos": [
         {
@@ -1142,14 +1142,14 @@
       ],
       "director": "Joe Russo",
       "images": [
+        "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
         "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
         "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
         "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
         "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
         "https://image.tmdb.org/t/p/w780/pGbP900NvKzOtLWdyH0sWmLQu1G.jpg",
         "https://image.tmdb.org/t/p/w780/g3gpP5YDbA85DsA0bt5mgGQIe5q.jpg",
-        "https://image.tmdb.org/t/p/w780/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
-        "https://image.tmdb.org/t/p/w780/6KDDoTq8Vq3HuQHULzuvPiCJbMI.jpg"
+        "https://image.tmdb.org/t/p/w780/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1003596"
     }
