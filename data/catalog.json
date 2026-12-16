@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T13:56:42.504039+00:00",
+  "updated_at": "2026-12-16T08:34:32.864924+00:00",
   "region": "BR",
   "items": [
     {
@@ -16,7 +16,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.347,
+      "vote_average": 8.402,
       "providers": [],
       "videos": [
         {
@@ -64,7 +64,7 @@
         "Terror",
         "Ação"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.608,
       "providers": [],
       "videos": [
         {
@@ -113,7 +113,7 @@
         "Comédia",
         "Thriller"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.636,
       "providers": [
         {
           "id": 8,
@@ -169,7 +169,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.684,
+      "vote_average": 6.697,
       "providers": [],
       "videos": [
         {
@@ -213,63 +213,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1437511"
     },
     {
-      "id": 1567605,
-      "type": "movie",
-      "title": "Ebenezer e os Fantasmas do Natal",
-      "release_date": "2026-11-12",
-      "poster": "https://image.tmdb.org/t/p/w500/7MBeM27NNcCYUszjTNYJUycPDhV.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "overview": "Ebenezer Scrooge é um velho avarento que recebe a visita do fantasma de seu antigo sócio, Jacob Marley, e dos Espíritos do Natal Passado, Presente e Futuro. Os encontros o força a confrontar o próprio passado e a lutar por uma segunda chance de ser feliz.",
-      "tagline": "Antes de ser Scrooge, ele era Ebenézer.",
-      "runtime": 115,
-      "genres": [
-        "Fantasia",
-        "Comédia"
-      ],
-      "vote_average": 7.497,
-      "providers": [],
-      "videos": [
-        {
-          "key": "jouBFFKteGY",
-          "name": "Trailer Oficial 2 | DUB",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "x4VyyZONfPE",
-          "name": "Trailer Oficial | DUB",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Johnny Depp",
-        "Rupert Grint",
-        "Daisy Ridley",
-        "Ian McKellen",
-        "Andrea Riseborough",
-        "Sam Claflin",
-        "Tramell Tillman",
-        "Arthur Conti"
-      ],
-      "director": "Ti West",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-        "https://image.tmdb.org/t/p/w780/fdOVxyNNL95SuI8BGaN6vudEuYX.jpg",
-        "https://image.tmdb.org/t/p/w780/bF6nvHAt2jU7PnkOI4cnaUF2DZn.jpg",
-        "https://image.tmdb.org/t/p/w780/oveb9ughaDh4GkjmVHvSgFnEzlM.jpg",
-        "https://image.tmdb.org/t/p/w780/bG8uwYAq5Y9bPDaoxq2eHjopA9T.jpg",
-        "https://image.tmdb.org/t/p/w780/1xlpGn67p0rYP9tJq5W0H8NGXsL.jpg",
-        "https://image.tmdb.org/t/p/w780/vrzZM9fdevl2syF6igHAMfRAwP8.jpg",
-        "https://image.tmdb.org/t/p/w780/6VlTpWnm6DjNlK1NKFv1o4eMU33.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1567605"
-    },
-    {
       "id": 1300968,
       "type": "movie",
       "title": "Jogos Vorazes: Amanhecer na Colheita",
@@ -284,7 +227,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.607,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
@@ -336,6 +279,63 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1300968"
     },
     {
+      "id": 1286656,
+      "type": "movie",
+      "title": "Eu Sou o Rocky",
+      "release_date": "2026-11-19",
+      "poster": "https://image.tmdb.org/t/p/w500/DFmXHiHe1D18lUWsjiTvSlbV8f.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+      "overview": "Antes de Rocky se tornar uma lenda que atravessa gerações, Stallone precisou lutar para sobreviver. Na pele de um ator fracassado, ele escreve a história definitiva de um perdedor e precisa lutar pela chance de interpretar o papel de sua vida: Rocky Balboa. Conheça a trajetória por trás da criação de Rocky: Um Lutador.",
+      "tagline": "Não é sobre vencer. É sobre seguir em frente.",
+      "runtime": 129,
+      "genres": [
+        "Drama",
+        "História"
+      ],
+      "vote_average": 8.289,
+      "providers": [],
+      "videos": [
+        {
+          "key": "t5rXdvZCGJU",
+          "name": "Trailer 2 Oficial Legendado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "iJt0PU4eTcg",
+          "name": "Trailer Oficial Legendado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Anthony Ippolito",
+        "AnnaSophia Robb",
+        "P.J. Byrne",
+        "Toby Kebbell",
+        "Jay Duplass",
+        "Tracy Letts",
+        "Matt Dillon",
+        "Stephan James"
+      ],
+      "director": "Peter Farrelly",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+        "https://image.tmdb.org/t/p/w780/laAO77pP18Z5KqmkmwVbxaJBR9N.jpg",
+        "https://image.tmdb.org/t/p/w780/eTniBIP2nwVU15p3ea3432eGjzn.jpg",
+        "https://image.tmdb.org/t/p/w780/6l8QDvnaUSWwCv9QGr2NCRSIB3x.jpg",
+        "https://image.tmdb.org/t/p/w780/4sDXNwRAk2j1lh19qdLS2H4Hn6u.jpg",
+        "https://image.tmdb.org/t/p/w780/iQkFjJu8JzNRi8qvvHZs1HvF9Lr.jpg",
+        "https://image.tmdb.org/t/p/w780/qi8B7qAspRH2W2bi2DYPrKyfCj7.jpg",
+        "https://image.tmdb.org/t/p/w780/dMkkn8Yk2uRqKGlZxQb2eeJUYal.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1286656"
+    },
+    {
       "id": 656908,
       "type": "movie",
       "title": "Ramayana: O Nascimento de uma Lenda",
@@ -351,7 +351,7 @@
         "Fantasia",
         "Drama"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.368,
       "providers": [],
       "videos": [
         {
@@ -387,70 +387,49 @@
       "tmdb_url": "https://www.themoviedb.org/movie/656908"
     },
     {
-      "id": 1595124,
+      "id": 1480276,
       "type": "movie",
-      "title": "Tipo Irmãs",
-      "release_date": "2026-11-20",
-      "poster": "https://image.tmdb.org/t/p/w500/fLOzL7A81v6V0BKWXXjfeT1ehkw.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-      "overview": "Nesta comédia de ação diferente e encantadora, Lilith, a meia-irmã \"malvada\" da Cinderela, rouba a varinha da Fada Madrinha e vira do avesso a clássica história.",
-      "tagline": "Quando der meia-noite, a gente vaza.",
-      "runtime": 107,
+      "title": "คุณยายวรนาฏ",
+      "release_date": "2026-11-19",
+      "poster": "https://image.tmdb.org/t/p/w500/cM32qqkGKN9iHT0YK7zxe7ZR85Z.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hLVFiEzMDsYk6CW5kpPE1T7f4WL.jpg",
+      "overview": "Sinopse não disponível.",
+      "tagline": "",
+      "runtime": 128,
       "genres": [
-        "Animação",
-        "Família",
-        "Comédia",
-        "Aventura",
-        "Fantasia"
+        "Terror",
+        "Thriller",
+        "Mistério"
       ],
-      "vote_average": 7.429,
-      "providers": [
-        {
-          "id": 8,
-          "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-        }
-      ],
+      "vote_average": 6.0,
+      "providers": [],
       "videos": [
         {
-          "key": "FNoxYz8PW8c",
-          "name": "Tipo irmãs | Trailer oficial | Netflix",
+          "key": "jcjFmshYZ2Y",
+          "name": "ตัวอย่างสุดท้าย ‘คุณยายวรนาฏ’ | Official Trailer",
           "type": "Trailer",
-          "official": true,
+          "official": false,
           "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "DzG6eZwcrXQ",
-          "name": "Tipo Irmãs | Trailer teaser oficial | Netflix",
-          "type": "Teaser",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
+          "source": "youtube_search"
         }
       ],
       "cast": [
-        "Ali Wong",
-        "Amanda Seyfried",
-        "Stephanie Hsu",
-        "Nikki Glaser",
-        "Daniel Radcliffe",
-        "Young Mazino",
-        "Peter Dinklage",
-        "Bette Midler"
+        "ดาวิกา โฮร์เน่",
+        "ธิติยา จิระพรศิลป์",
+        "สินจัย เปล่งพานิช",
+        "วรัทยา นิลคูหา",
+        "ตฤณ เศรษฐโชค",
+        "พงศธร จงวิลาส",
+        "ภาคิน คุณาอนุวิทย์",
+        "ชญานนท์ ภาคฐิน"
       ],
-      "director": "Alyce Tzue",
+      "director": "บรรจง ปิสัญธนะกูล",
       "images": [
-        "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-        "https://image.tmdb.org/t/p/w780/5DPnxhB0rsshMFAvmBwAoJSqbmz.jpg",
-        "https://image.tmdb.org/t/p/w780/27IITQqpqXAGRWeeNtRWoPW0Xxn.jpg",
-        "https://image.tmdb.org/t/p/w780/kxHYBjGfy3clTbU8Y9rDVXrGLtI.jpg",
-        "https://image.tmdb.org/t/p/w780/xq5oGSuhktFcynbGSSUuVO325pH.jpg",
-        "https://image.tmdb.org/t/p/w780/8txRYB8a5aYHLhzOY8TOXaTNa3W.jpg",
-        "https://image.tmdb.org/t/p/w780/xMBnofCrjfx7GLa5PL9LnYFl1sj.jpg",
-        "https://image.tmdb.org/t/p/w780/7tSbvjo8HGZjm3qi70Fp2gB8SLf.jpg"
+        "https://image.tmdb.org/t/p/w780/hLVFiEzMDsYk6CW5kpPE1T7f4WL.jpg",
+        "https://image.tmdb.org/t/p/w780/9xX1vlldg2CoUWUuyHrk3mYPeHD.jpg",
+        "https://image.tmdb.org/t/p/w780/s0DXF26hOFyP4TXHih9EzHnIECg.jpg"
       ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1595124"
+      "tmdb_url": "https://www.themoviedb.org/movie/1480276"
     },
     {
       "id": 1538497,
@@ -572,7 +551,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.563,
+      "vote_average": 6.575,
       "providers": [],
       "videos": [
         {
@@ -664,61 +643,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1301248"
     },
     {
-      "id": 1379537,
-      "type": "movie",
-      "title": "A Galerista",
-      "release_date": "2026-12-04",
-      "poster": "https://image.tmdb.org/t/p/w500/1vX2Eb8v6uRRWuXokg5vCNIkl5a.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
-      "overview": "Desesperada para salvar a carreira, a oportunista dona de uma galeria faz um cadáver passar por arte na Art Basel Miami, atraindo a atenção de influencers e da polícia.",
-      "tagline": "",
-      "runtime": 89,
-      "genres": [
-        "Comédia",
-        "Drama"
-      ],
-      "vote_average": 6.172,
-      "providers": [
-        {
-          "id": 8,
-          "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-        }
-      ],
-      "videos": [
-        {
-          "key": "hVruWIwUH0M",
-          "name": "The Gallerist - Official Trailer (2026) Natalie Portman, Zach Galifianakis, Catherine Zeta-Jones",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
-      "cast": [
-        "Natalie Portman",
-        "Jenna Ortega",
-        "Catherine Zeta-Jones",
-        "Zach Galifianakis",
-        "Charli xcx",
-        "Sterling K. Brown",
-        "Daniel Brühl",
-        "Da'Vine Joy Randolph"
-      ],
-      "director": "Cathy Yan",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
-        "https://image.tmdb.org/t/p/w780/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
-        "https://image.tmdb.org/t/p/w780/5yEZiV7SggHKcn4W91ZbuqWqSmh.jpg",
-        "https://image.tmdb.org/t/p/w780/xhMYQwfSi2g21TiCcIMX9o8a1Lh.jpg",
-        "https://image.tmdb.org/t/p/w780/4dGu39VdavPOURlL1T8tNlOlLMr.jpg",
-        "https://image.tmdb.org/t/p/w780/4uDXO60HkXiDMgMgmC2zzHvOW6k.jpg",
-        "https://image.tmdb.org/t/p/w780/9124LLkc5VzlzseShFTOIn983Xd.jpg",
-        "https://image.tmdb.org/t/p/w780/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1379537"
-    },
-    {
       "id": 1625106,
       "type": "movie",
       "title": "Permafrost",
@@ -732,7 +656,7 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 6.7,
+      "vote_average": 6.684,
       "providers": [
         {
           "id": 8,
@@ -783,7 +707,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.118,
+      "vote_average": 6.08,
       "providers": [
         {
           "id": 8,
@@ -839,7 +763,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 8.025,
+      "vote_average": 7.926,
       "providers": [
         {
           "id": 8,
@@ -933,9 +857,9 @@
       "type": "movie",
       "title": "Batman: A Queda do Morcego - Parte 2",
       "release_date": "2026-12-15",
-      "poster": "https://image.tmdb.org/t/p/w500/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/XMh9LF4wouL01MKF1LMgqLAkwG.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
-      "overview": "Sinopse não disponível.",
+      "overview": "O Asilo Arkham foi destruído e seus internos estão soltos em Gotham. Batman corre para capturar seus maiores inimigos, mas é levado ao limite físico e mental em um confronto final contra uma nova ameaça: Bane.",
       "tagline": "",
       "runtime": 76,
       "genres": [
@@ -943,7 +867,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 8.382,
+      "vote_average": 8.1,
       "providers": [],
       "videos": [
         {
@@ -959,8 +883,11 @@
         "Anson Mount",
         "Michael Mando",
         "Pablo Schreiber",
-        "Jack Griffo",
-        "Simon Templeman"
+        "Bruce Boxleitner",
+        "Jessica Camacho",
+        "Darin De Paul",
+        "Alex Désert",
+        "Jason Flemyng"
       ],
       "director": "Jeff Wamester",
       "images": [
@@ -988,7 +915,7 @@
         "Ficção científica",
         "Aventura"
       ],
-      "vote_average": 5.7,
+      "vote_average": 6.77,
       "providers": [],
       "videos": [
         {
@@ -1052,7 +979,7 @@
       "type": "movie",
       "title": "Vingadores: Doutor Destino",
       "release_date": "2026-12-16",
-      "poster": "https://image.tmdb.org/t/p/w500/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/j8ThEXgdGWYg1uWdSqygOSnlIA2.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
       "overview": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
       "tagline": "Encare o seu destino.",
@@ -1062,7 +989,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.7,
+      "vote_average": 7.1,
       "providers": [],
       "videos": [
         {
@@ -1143,15 +1070,65 @@
       "director": "Joe Russo",
       "images": [
         "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-        "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
         "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
         "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
         "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
         "https://image.tmdb.org/t/p/w780/pGbP900NvKzOtLWdyH0sWmLQu1G.jpg",
         "https://image.tmdb.org/t/p/w780/g3gpP5YDbA85DsA0bt5mgGQIe5q.jpg",
-        "https://image.tmdb.org/t/p/w780/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
+        "https://image.tmdb.org/t/p/w780/Ad0C6CKwmp9mNz2iit2r9shuZTN.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1003596"
+    },
+    {
+      "id": 1381273,
+      "type": "movie",
+      "title": "Tigre de Papel",
+      "release_date": "2027-01-07",
+      "poster": "https://image.tmdb.org/t/p/w500/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+      "overview": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de negócio boa demais para ser verdade, os dois se envolvem com o perigoso mundo da máfia russa, e os laços familiares começam a se romper, com consequências que mudam suas vidas para sempre.",
+      "tagline": "",
+      "runtime": 115,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "vote_average": 7.039,
+      "providers": [],
+      "videos": [
+        {
+          "key": "ALyvcGi7lnE",
+          "name": "Teaser Trailer Legendado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Adam Driver",
+        "Miles Teller",
+        "Scarlett Johansson",
+        "Gavin Goudey",
+        "Roman Engel",
+        "Cindy Katz",
+        "Yavor Vesselinov",
+        "Victor Ptak"
+      ],
+      "director": "James Gray",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+        "https://image.tmdb.org/t/p/w780/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
+        "https://image.tmdb.org/t/p/w780/1VhgzeA0tBbd7GtAw1d2nL3UUBk.jpg",
+        "https://image.tmdb.org/t/p/w780/wg4Qr8ppCXDgCEgupW9lNsUijF7.jpg",
+        "https://image.tmdb.org/t/p/w780/6S41dEoKH2cxw20QgLxhnsQoLQF.jpg",
+        "https://image.tmdb.org/t/p/w780/ybo2PAuTI1PXSWh9IbWHhmzZ9jg.jpg",
+        "https://image.tmdb.org/t/p/w780/60o7ZQ53dmrdW7w0UuNBSXGkGYO.jpg",
+        "https://image.tmdb.org/t/p/w780/qRdxmABMZRjtJEjS5XYZox9t7Bc.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1381273"
     }
   ]
 }
