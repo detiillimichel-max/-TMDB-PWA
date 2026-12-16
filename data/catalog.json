@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:34:32.864924+00:00",
+  "updated_at": "2026-12-16T21:04:19.680454+00:00",
   "region": "BR",
   "items": [
     {
@@ -16,7 +16,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.402,
+      "vote_average": 8.363,
       "providers": [],
       "videos": [
         {
@@ -64,7 +64,7 @@
         "Terror",
         "Ação"
       ],
-      "vote_average": 7.608,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
@@ -113,7 +113,7 @@
         "Comédia",
         "Thriller"
       ],
-      "vote_average": 7.636,
+      "vote_average": 7.702,
       "providers": [
         {
           "id": 8,
@@ -169,7 +169,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.697,
+      "vote_average": 6.727,
       "providers": [],
       "videos": [
         {
@@ -227,7 +227,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.597,
       "providers": [],
       "videos": [
         {
@@ -292,7 +292,7 @@
         "Drama",
         "História"
       ],
-      "vote_average": 8.289,
+      "vote_average": 8.3,
       "providers": [],
       "videos": [
         {
@@ -401,7 +401,7 @@
         "Thriller",
         "Mistério"
       ],
-      "vote_average": 6.0,
+      "vote_average": 7.333,
       "providers": [],
       "videos": [
         {
@@ -551,7 +551,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.575,
+      "vote_average": 6.583,
       "providers": [],
       "videos": [
         {
@@ -656,7 +656,7 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 6.684,
+      "vote_average": 6.641,
       "providers": [
         {
           "id": 8,
@@ -700,14 +700,14 @@
       "title": "Dia Ruim",
       "release_date": "2026-12-11",
       "poster": "https://image.tmdb.org/t/p/w500/9o5Mqm63VXfqZBoBzMwaFO9sNPl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
       "overview": "Nesta comédia estrelada por Cameron Diaz, a mãe solo Joy faz de tudo para cumprir uma promessa que fez à filha ao longo de um dia horrível e totalmente caótico.",
       "tagline": "",
       "runtime": 103,
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.08,
+      "vote_average": 6.1,
       "providers": [
         {
           "id": 8,
@@ -737,14 +737,14 @@
       ],
       "director": "Jake Szymanski",
       "images": [
+        "https://image.tmdb.org/t/p/w780/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
         "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
         "https://image.tmdb.org/t/p/w780/y88McjeVUJkAMOX2LuWPyFtyhQg.jpg",
         "https://image.tmdb.org/t/p/w780/l7kRkuvXJy7ND1HuG9gQnhQySKJ.jpg",
         "https://image.tmdb.org/t/p/w780/ydws67hu5GBYnbD3dotDgWGI5aT.jpg",
         "https://image.tmdb.org/t/p/w780/uOzMDJN7qnvTWhqA15QWVxk3nvm.jpg",
         "https://image.tmdb.org/t/p/w780/dkQAj7KXRvUvPDDzLa6kVEFNHrN.jpg",
-        "https://image.tmdb.org/t/p/w780/cE34bz3UlgyR17rIycn78yUGrVG.jpg",
-        "https://image.tmdb.org/t/p/w780/7ftxVwIpx9yXYs1RZigEkDG9SZs.jpg"
+        "https://image.tmdb.org/t/p/w780/cE34bz3UlgyR17rIycn78yUGrVG.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1515392"
     },
@@ -763,7 +763,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.926,
+      "vote_average": 7.905,
       "providers": [
         {
           "id": 8,
@@ -867,7 +867,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 8.1,
+      "vote_average": 8.04,
       "providers": [],
       "videos": [
         {
@@ -915,7 +915,7 @@
         "Ficção científica",
         "Aventura"
       ],
-      "vote_average": 6.77,
+      "vote_average": 6.945,
       "providers": [],
       "videos": [
         {
@@ -980,16 +980,16 @@
       "title": "Vingadores: Doutor Destino",
       "release_date": "2026-12-16",
       "poster": "https://image.tmdb.org/t/p/w500/j8ThEXgdGWYg1uWdSqygOSnlIA2.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "overview": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
       "tagline": "Encare o seu destino.",
-      "runtime": 150,
+      "runtime": 149,
       "genres": [
         "Ficção científica",
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.1,
+      "vote_average": 7.107,
       "providers": [],
       "videos": [
         {
@@ -1069,9 +1069,9 @@
       ],
       "director": "Joe Russo",
       "images": [
-        "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-        "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
         "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+        "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
         "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
         "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
         "https://image.tmdb.org/t/p/w780/pGbP900NvKzOtLWdyH0sWmLQu1G.jpg",
@@ -1095,7 +1095,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.039,
+      "vote_average": 7.0,
       "providers": [],
       "videos": [
         {
