@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:53:05.417042+00:00",
+  "updated_at": "2026-12-17T13:06:06.421631+00:00",
   "region": "BR",
   "items": [
     {
@@ -64,7 +64,7 @@
         "Terror",
         "Ação"
       ],
-      "vote_average": 7.629,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
@@ -169,7 +169,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.727,
+      "vote_average": 6.731,
       "providers": [],
       "videos": [
         {
@@ -227,7 +227,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.601,
+      "vote_average": 7.595,
       "providers": [],
       "videos": [
         {
@@ -292,7 +292,7 @@
         "Drama",
         "História"
       ],
-      "vote_average": 8.254,
+      "vote_average": 8.2,
       "providers": [],
       "videos": [
         {
@@ -348,10 +348,9 @@
       "genres": [
         "Ação",
         "Aventura",
-        "Fantasia",
-        "Drama"
+        "Fantasia"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.392,
       "providers": [],
       "videos": [
         {
@@ -379,10 +378,10 @@
         "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
         "https://image.tmdb.org/t/p/w780/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
         "https://image.tmdb.org/t/p/w780/mAYpYjhsz92zD2JWhjEglIyrLV.jpg",
+        "https://image.tmdb.org/t/p/w780/kheHanb28KxJy0LgVjgmyDDVejN.jpg",
         "https://image.tmdb.org/t/p/w780/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
         "https://image.tmdb.org/t/p/w780/oYQIjM49aq1MWanjTSd0A6lHNkT.jpg",
-        "https://image.tmdb.org/t/p/w780/wE38Vvr1w577h1ndljzaEnXTKQ3.jpg",
-        "https://image.tmdb.org/t/p/w780/kJAklyTOaIu3BTxYGtlw3m1HlHo.jpg"
+        "https://image.tmdb.org/t/p/w780/wE38Vvr1w577h1ndljzaEnXTKQ3.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/656908"
     },
@@ -707,7 +706,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.093,
+      "vote_average": 6.1,
       "providers": [
         {
           "id": 8,
@@ -867,7 +866,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 8.083,
+      "vote_average": 8.1,
       "providers": [],
       "videos": [
         {
@@ -915,7 +914,7 @@
         "Ficção científica",
         "Aventura"
       ],
-      "vote_average": 7.064,
+      "vote_average": 7.1,
       "providers": [],
       "videos": [
         {
@@ -989,7 +988,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.9,
+      "vote_average": 6.786,
       "providers": [],
       "videos": [
         {
@@ -1095,7 +1094,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.0,
+      "vote_average": 7.039,
       "providers": [],
       "videos": [
         {
