@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:04:19.680454+00:00",
+  "updated_at": "2026-12-17T05:53:05.417042+00:00",
   "region": "BR",
   "items": [
     {
@@ -16,7 +16,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.363,
+      "vote_average": 8.355,
       "providers": [],
       "videos": [
         {
@@ -64,7 +64,7 @@
         "Terror",
         "Ação"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.629,
       "providers": [],
       "videos": [
         {
@@ -113,7 +113,7 @@
         "Comédia",
         "Thriller"
       ],
-      "vote_average": 7.702,
+      "vote_average": 7.75,
       "providers": [
         {
           "id": 8,
@@ -227,7 +227,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.597,
+      "vote_average": 7.601,
       "providers": [],
       "videos": [
         {
@@ -287,12 +287,12 @@
       "backdrop": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
       "overview": "Antes de Rocky se tornar uma lenda que atravessa gerações, Stallone precisou lutar para sobreviver. Na pele de um ator fracassado, ele escreve a história definitiva de um perdedor e precisa lutar pela chance de interpretar o papel de sua vida: Rocky Balboa. Conheça a trajetória por trás da criação de Rocky: Um Lutador.",
       "tagline": "Não é sobre vencer. É sobre seguir em frente.",
-      "runtime": 129,
+      "runtime": 128,
       "genres": [
         "Drama",
         "História"
       ],
-      "vote_average": 8.3,
+      "vote_average": 8.254,
       "providers": [],
       "videos": [
         {
@@ -325,13 +325,13 @@
       "director": "Peter Farrelly",
       "images": [
         "https://image.tmdb.org/t/p/w780/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-        "https://image.tmdb.org/t/p/w780/laAO77pP18Z5KqmkmwVbxaJBR9N.jpg",
-        "https://image.tmdb.org/t/p/w780/eTniBIP2nwVU15p3ea3432eGjzn.jpg",
+        "https://image.tmdb.org/t/p/w780/erG1gKA6qLcO6vsw1lcSBZDoJh6.jpg",
         "https://image.tmdb.org/t/p/w780/6l8QDvnaUSWwCv9QGr2NCRSIB3x.jpg",
         "https://image.tmdb.org/t/p/w780/4sDXNwRAk2j1lh19qdLS2H4Hn6u.jpg",
         "https://image.tmdb.org/t/p/w780/iQkFjJu8JzNRi8qvvHZs1HvF9Lr.jpg",
         "https://image.tmdb.org/t/p/w780/qi8B7qAspRH2W2bi2DYPrKyfCj7.jpg",
-        "https://image.tmdb.org/t/p/w780/dMkkn8Yk2uRqKGlZxQb2eeJUYal.jpg"
+        "https://image.tmdb.org/t/p/w780/dMkkn8Yk2uRqKGlZxQb2eeJUYal.jpg",
+        "https://image.tmdb.org/t/p/w780/oleqnn5d81MG3Oy1gfqjsbBkA9F.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1286656"
     },
@@ -351,7 +351,7 @@
         "Fantasia",
         "Drama"
       ],
-      "vote_average": 7.368,
+      "vote_average": 7.4,
       "providers": [],
       "videos": [
         {
@@ -380,9 +380,9 @@
         "https://image.tmdb.org/t/p/w780/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
         "https://image.tmdb.org/t/p/w780/mAYpYjhsz92zD2JWhjEglIyrLV.jpg",
         "https://image.tmdb.org/t/p/w780/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
+        "https://image.tmdb.org/t/p/w780/oYQIjM49aq1MWanjTSd0A6lHNkT.jpg",
         "https://image.tmdb.org/t/p/w780/wE38Vvr1w577h1ndljzaEnXTKQ3.jpg",
-        "https://image.tmdb.org/t/p/w780/kJAklyTOaIu3BTxYGtlw3m1HlHo.jpg",
-        "https://image.tmdb.org/t/p/w780/wfGbMf0e9tZhq7ZQ1uKgtWQCKOl.jpg"
+        "https://image.tmdb.org/t/p/w780/kJAklyTOaIu3BTxYGtlw3m1HlHo.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/656908"
     },
@@ -448,7 +448,7 @@
         "Família",
         "Comédia"
       ],
-      "vote_average": 6.454,
+      "vote_average": 6.463,
       "providers": [],
       "videos": [
         {
@@ -607,12 +607,12 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.9,
+      "vote_average": 6.769,
       "providers": [],
       "videos": [
         {
-          "key": "3jzz7oiz2ZY",
-          "name": "Seis Vezes Confusão | Trailer oficial | Netflix",
+          "key": "ZdeVka67V0Y",
+          "name": "The Fight Before Christmas (2026) - Official Trailer | VMI Worldwide",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -656,7 +656,7 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 6.641,
+      "vote_average": 6.714,
       "providers": [
         {
           "id": 8,
@@ -707,7 +707,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.1,
+      "vote_average": 6.093,
       "providers": [
         {
           "id": 8,
@@ -763,7 +763,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.905,
+      "vote_average": 7.9,
       "providers": [
         {
           "id": 8,
@@ -817,7 +817,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 5.1,
+      "vote_average": 5.281,
       "providers": [],
       "videos": [
         {
@@ -867,7 +867,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 8.04,
+      "vote_average": 8.083,
       "providers": [],
       "videos": [
         {
@@ -915,7 +915,7 @@
         "Ficção científica",
         "Aventura"
       ],
-      "vote_average": 6.945,
+      "vote_average": 7.064,
       "providers": [],
       "videos": [
         {
@@ -989,7 +989,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.107,
+      "vote_average": 6.9,
       "providers": [],
       "videos": [
         {
@@ -1124,9 +1124,9 @@
         "https://image.tmdb.org/t/p/w780/1VhgzeA0tBbd7GtAw1d2nL3UUBk.jpg",
         "https://image.tmdb.org/t/p/w780/wg4Qr8ppCXDgCEgupW9lNsUijF7.jpg",
         "https://image.tmdb.org/t/p/w780/6S41dEoKH2cxw20QgLxhnsQoLQF.jpg",
-        "https://image.tmdb.org/t/p/w780/ybo2PAuTI1PXSWh9IbWHhmzZ9jg.jpg",
         "https://image.tmdb.org/t/p/w780/60o7ZQ53dmrdW7w0UuNBSXGkGYO.jpg",
-        "https://image.tmdb.org/t/p/w780/qRdxmABMZRjtJEjS5XYZox9t7Bc.jpg"
+        "https://image.tmdb.org/t/p/w780/qRdxmABMZRjtJEjS5XYZox9t7Bc.jpg",
+        "https://image.tmdb.org/t/p/w780/y7Xj469HEE37V8VYJwl9ckhQ91Z.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1381273"
     }
