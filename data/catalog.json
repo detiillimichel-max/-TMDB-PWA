@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:06:06.421631+00:00",
+  "updated_at": "2026-12-17T22:05:42.066936+00:00",
   "region": "BR",
   "items": [
     {
@@ -16,7 +16,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.355,
+      "vote_average": 8.4,
       "providers": [],
       "videos": [
         {
@@ -123,8 +123,8 @@
       ],
       "videos": [
         {
-          "key": "LM4ByXufv2w",
-          "name": "Scene - Official Trailer | Suriya | Nazriya Nazim | Naslen | Sushin Shyam | Jithu Madhavan",
+          "key": "1Zydh3CSMYA",
+          "name": "Scene | Official Trailer | Suriya, Nazriya Nazim, Naslen | Netflix India",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -218,7 +218,7 @@
       "title": "Jogos Vorazes: Amanhecer na Colheita",
       "release_date": "2026-11-18",
       "poster": "https://image.tmdb.org/t/p/w500/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
       "overview": "Revisite o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
       "tagline": "O massacre mais voraz de todos os tempos!",
       "runtime": 158,
@@ -227,7 +227,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.595,
+      "vote_average": 7.586,
       "providers": [],
       "videos": [
         {
@@ -267,14 +267,14 @@
       ],
       "director": "Francis Lawrence",
       "images": [
-        "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
         "https://image.tmdb.org/t/p/w780/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
         "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
         "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
         "https://image.tmdb.org/t/p/w780/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
         "https://image.tmdb.org/t/p/w780/l1QkmF1vuYk65Y3pCNe8K5gJ0Wk.jpg",
         "https://image.tmdb.org/t/p/w780/bp0qPJpzbDvPZ0AZg0HgJkCAFOi.jpg",
-        "https://image.tmdb.org/t/p/w780/qW47xOGl0dOMRUtAS2XugBlOO1t.jpg"
+        "https://image.tmdb.org/t/p/w780/qW47xOGl0dOMRUtAS2XugBlOO1t.jpg",
+        "https://image.tmdb.org/t/p/w780/497KYpXqaxh99RPMVmsxAg76Nal.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1300968"
     },
@@ -341,7 +341,7 @@
       "title": "Ramayana: O Nascimento de uma Lenda",
       "release_date": "2026-11-19",
       "poster": "https://image.tmdb.org/t/p/w500/lV7b3n4tqwlKGUsl72r3fI7COH1.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
       "overview": "Rama é um príncipe cujo destino é marcado pelo sacrifício, enquanto Ravana é um rei imortal movido pela vingança. Uma profecia une os destinos dos dois.",
       "tagline": "A maior história da humanidade ganha vida.",
       "runtime": 195,
@@ -350,7 +350,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.392,
+      "vote_average": 7.3,
       "providers": [],
       "videos": [
         {
@@ -374,12 +374,12 @@
       ],
       "director": "Nitesh Tiwari",
       "images": [
-        "https://image.tmdb.org/t/p/w780/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
         "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
         "https://image.tmdb.org/t/p/w780/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
         "https://image.tmdb.org/t/p/w780/mAYpYjhsz92zD2JWhjEglIyrLV.jpg",
         "https://image.tmdb.org/t/p/w780/kheHanb28KxJy0LgVjgmyDDVejN.jpg",
         "https://image.tmdb.org/t/p/w780/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
+        "https://image.tmdb.org/t/p/w780/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
         "https://image.tmdb.org/t/p/w780/oYQIjM49aq1MWanjTSd0A6lHNkT.jpg",
         "https://image.tmdb.org/t/p/w780/wE38Vvr1w577h1ndljzaEnXTKQ3.jpg"
       ],
@@ -550,7 +550,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.583,
+      "vote_average": 6.6,
       "providers": [],
       "videos": [
         {
@@ -706,7 +706,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.1,
+      "vote_average": 6.102,
       "providers": [
         {
           "id": 8,
@@ -816,11 +816,11 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 5.281,
+      "vote_average": 5.3,
       "providers": [],
       "videos": [
         {
-          "key": "aVVkuahi28U",
+          "key": "NZkFn5JZjPU",
           "name": "Recep İvedik 8 Bölüm 1: Veresiye | Teaser Fragman | Disney+",
           "type": "Trailer",
           "official": false,
@@ -866,7 +866,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 8.1,
+      "vote_average": 8.136,
       "providers": [],
       "videos": [
         {
@@ -892,6 +892,7 @@
       "images": [
         "https://image.tmdb.org/t/p/w780/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
         "https://image.tmdb.org/t/p/w780/8T01oft16BO6VV5SEeHOOGocNXJ.jpg",
+        "https://image.tmdb.org/t/p/w780/w1b8GZ2MStW5wacDVV3CCEh0UnG.jpg",
         "https://image.tmdb.org/t/p/w780/jOvZD4VpU4Wx4XmNG2uTDNjUdDT.jpg",
         "https://image.tmdb.org/t/p/w780/2Jcw1LQCReeSLB1TRodHqs2a0Cv.jpg",
         "https://image.tmdb.org/t/p/w780/vi9zyqaHrMT9GsVPIRCvdZaNmSj.jpg",
@@ -905,7 +906,7 @@
       "type": "movie",
       "title": "Duna: Parte Três",
       "release_date": "2026-12-15",
-      "poster": "https://image.tmdb.org/t/p/w500/1vqK5KEGbD8ItrxHZnvuvvdBhKe.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/xKiLcWoUpbZEaeUKoLfiU9bXOf1.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "overview": "Na qualidade de Imperador, Paul Atreides debate-se com as consequências da sua ascensão ao poder, enquanto conspirações políticas e uma guerra santa que se estende por toda a galáxia ameaçam o futuro que só ele consegue prever.",
       "tagline": "A conclusão épica.",
@@ -914,7 +915,7 @@
         "Ficção científica",
         "Aventura"
       ],
-      "vote_average": 7.1,
+      "vote_average": 7.198,
       "providers": [],
       "videos": [
         {
@@ -988,7 +989,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.786,
+      "vote_average": 6.741,
       "providers": [],
       "videos": [
         {
@@ -1094,7 +1095,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.039,
+      "vote_average": 7.047,
       "providers": [],
       "videos": [
         {
