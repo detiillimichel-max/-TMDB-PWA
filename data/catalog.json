@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:46:06.667909+00:00",
+  "updated_at": "2026-12-18T21:59:34.376221+00:00",
   "region": "BR",
   "items": [
     {
@@ -16,12 +16,12 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.4,
+      "vote_average": 8.317,
       "providers": [],
       "videos": [
         {
-          "key": "KXf-SiNQhVc",
-          "name": "GHOST SOLDIER Official Trailer (2026) | Jim Caviezel Action Thriller",
+          "key": "2IBq30D37Dw",
+          "name": "GHOST SOLDIER Official Trailer (2026) Jim Caviezel",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -64,7 +64,7 @@
         "Terror",
         "Ação"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.636,
       "providers": [],
       "videos": [
         {
@@ -113,7 +113,7 @@
         "Comédia",
         "Thriller"
       ],
-      "vote_average": 7.75,
+      "vote_average": 7.755,
       "providers": [
         {
           "id": 8,
@@ -169,7 +169,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.715,
+      "vote_average": 6.682,
       "providers": [],
       "videos": [
         {
@@ -211,6 +211,63 @@
         "https://image.tmdb.org/t/p/w780/8n8IiMO96sdB6sFfL0WyfRXsdJc.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1437511"
+    },
+    {
+      "id": 1567605,
+      "type": "movie",
+      "title": "Ebenezer e os Fantasmas do Natal",
+      "release_date": "2026-11-12",
+      "poster": "https://image.tmdb.org/t/p/w500/7MBeM27NNcCYUszjTNYJUycPDhV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "overview": "Ebenezer Scrooge é um velho avarento que recebe a visita do fantasma de seu antigo sócio, Jacob Marley, e dos Espíritos do Natal Passado, Presente e Futuro. Os encontros o força a confrontar o próprio passado e a lutar por uma segunda chance de ser feliz.",
+      "tagline": "Antes de ser Scrooge, ele era Ebenézer.",
+      "runtime": 115,
+      "genres": [
+        "Fantasia",
+        "Comédia"
+      ],
+      "vote_average": 7.487,
+      "providers": [],
+      "videos": [
+        {
+          "key": "jouBFFKteGY",
+          "name": "Trailer Oficial 2 | DUB",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "x4VyyZONfPE",
+          "name": "Trailer Oficial | DUB",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Johnny Depp",
+        "Rupert Grint",
+        "Daisy Ridley",
+        "Ian McKellen",
+        "Andrea Riseborough",
+        "Sam Claflin",
+        "Tramell Tillman",
+        "Arthur Conti"
+      ],
+      "director": "Ti West",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+        "https://image.tmdb.org/t/p/w780/fdOVxyNNL95SuI8BGaN6vudEuYX.jpg",
+        "https://image.tmdb.org/t/p/w780/bF6nvHAt2jU7PnkOI4cnaUF2DZn.jpg",
+        "https://image.tmdb.org/t/p/w780/oveb9ughaDh4GkjmVHvSgFnEzlM.jpg",
+        "https://image.tmdb.org/t/p/w780/bG8uwYAq5Y9bPDaoxq2eHjopA9T.jpg",
+        "https://image.tmdb.org/t/p/w780/1xlpGn67p0rYP9tJq5W0H8NGXsL.jpg",
+        "https://image.tmdb.org/t/p/w780/vrzZM9fdevl2syF6igHAMfRAwP8.jpg",
+        "https://image.tmdb.org/t/p/w780/6VlTpWnm6DjNlK1NKFv1o4eMU33.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1567605"
     },
     {
       "id": 1300968,
@@ -292,7 +349,7 @@
         "Drama",
         "História"
       ],
-      "vote_average": 8.1,
+      "vote_average": 8.152,
       "providers": [],
       "videos": [
         {
@@ -350,7 +407,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.3,
+      "vote_average": 7.4,
       "providers": [],
       "videos": [
         {
@@ -376,12 +433,12 @@
       "images": [
         "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
         "https://image.tmdb.org/t/p/w780/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
-        "https://image.tmdb.org/t/p/w780/mAYpYjhsz92zD2JWhjEglIyrLV.jpg",
         "https://image.tmdb.org/t/p/w780/kheHanb28KxJy0LgVjgmyDDVejN.jpg",
+        "https://image.tmdb.org/t/p/w780/38tpY7awJvWRyVzmNezmFXbsKZY.jpg",
+        "https://image.tmdb.org/t/p/w780/mAYpYjhsz92zD2JWhjEglIyrLV.jpg",
         "https://image.tmdb.org/t/p/w780/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
         "https://image.tmdb.org/t/p/w780/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
-        "https://image.tmdb.org/t/p/w780/oYQIjM49aq1MWanjTSd0A6lHNkT.jpg",
-        "https://image.tmdb.org/t/p/w780/wE38Vvr1w577h1ndljzaEnXTKQ3.jpg"
+        "https://image.tmdb.org/t/p/w780/oYQIjM49aq1MWanjTSd0A6lHNkT.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/656908"
     },
@@ -447,7 +504,7 @@
         "Família",
         "Comédia"
       ],
-      "vote_average": 6.463,
+      "vote_average": 6.5,
       "providers": [],
       "videos": [
         {
@@ -550,7 +607,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.57,
+      "vote_average": 6.55,
       "providers": [],
       "videos": [
         {
@@ -642,58 +699,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1301248"
     },
     {
-      "id": 1625106,
-      "type": "movie",
-      "title": "Permafrost",
-      "release_date": "2026-12-10",
-      "poster": "https://image.tmdb.org/t/p/w500/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
-      "overview": "Um vírus mortal cai em mãos erradas, levando uma dupla de policiais que não combinam em nada a se unir para impedir um ataque durante a cerimônia do Prêmio Nobel em Estocolmo.",
-      "tagline": "",
-      "runtime": 105,
-      "genres": [
-        "Ação",
-        "Comédia"
-      ],
-      "vote_average": 6.651,
-      "providers": [
-        {
-          "id": 8,
-          "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-        }
-      ],
-      "videos": [
-        {
-          "key": "jqNpRHEaqs4",
-          "name": "Permafrost 2026 Trailer Oficial Dublado",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
-      "cast": [
-        "Björn Gustafsson",
-        "Aliette Opheim",
-        "Bahador Foladi",
-        "Marie Richardson",
-        "Vera Vitali",
-        "Peter Eggers",
-        "Maria Lundqvist",
-        "Jimmy Lindström"
-      ],
-      "director": "Patrik Eklund",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
-        "https://image.tmdb.org/t/p/w780/vuxT3TEvzfMB0PCFVt4O4A4DiDL.jpg",
-        "https://image.tmdb.org/t/p/w780/goCaw1ADAMXJOT0WB7ycDdAWQBb.jpg",
-        "https://image.tmdb.org/t/p/w780/iZEXp0y648kxQCkN9sHyWEsKTbL.jpg",
-        "https://image.tmdb.org/t/p/w780/b6HHI1zaxX7ndvhA4wjRspq5dFy.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1625106"
-    },
-    {
       "id": 1515392,
       "type": "movie",
       "title": "Dia Ruim",
@@ -706,7 +711,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.139,
+      "vote_average": 6.12,
       "providers": [
         {
           "id": 8,
@@ -762,7 +767,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.931,
+      "vote_average": 7.941,
       "providers": [
         {
           "id": 8,
@@ -816,11 +821,11 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 5.3,
+      "vote_average": 5.441,
       "providers": [],
       "videos": [
         {
-          "key": "aVVkuahi28U",
+          "key": "NZkFn5JZjPU",
           "name": "Recep İvedik 8 Bölüm 1: Veresiye | Teaser Fragman | Disney+",
           "type": "Trailer",
           "official": false,
@@ -915,7 +920,7 @@
         "Ficção científica",
         "Aventura"
       ],
-      "vote_average": 7.244,
+      "vote_average": 7.3,
       "providers": [],
       "videos": [
         {
@@ -989,7 +994,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.8,
+      "vote_average": 6.734,
       "providers": [],
       "videos": [
         {
@@ -1071,9 +1076,9 @@
       "images": [
         "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
         "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
         "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
         "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-        "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
         "https://image.tmdb.org/t/p/w780/pGbP900NvKzOtLWdyH0sWmLQu1G.jpg",
         "https://image.tmdb.org/t/p/w780/g3gpP5YDbA85DsA0bt5mgGQIe5q.jpg",
         "https://image.tmdb.org/t/p/w780/Ad0C6CKwmp9mNz2iit2r9shuZTN.jpg"
@@ -1086,7 +1091,7 @@
       "title": "Tigre de Papel",
       "release_date": "2027-01-07",
       "poster": "https://image.tmdb.org/t/p/w500/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
       "overview": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de negócio boa demais para ser verdade, os dois se envolvem com o perigoso mundo da máfia russa, e os laços familiares começam a se romper, com consequências que mudam suas vidas para sempre.",
       "tagline": "",
       "runtime": 115,
@@ -1095,7 +1100,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.1,
+      "vote_average": 7.043,
       "providers": [],
       "videos": [
         {
@@ -1119,14 +1124,14 @@
       ],
       "director": "James Gray",
       "images": [
+        "https://image.tmdb.org/t/p/w780/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
         "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
         "https://image.tmdb.org/t/p/w780/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
         "https://image.tmdb.org/t/p/w780/1VhgzeA0tBbd7GtAw1d2nL3UUBk.jpg",
         "https://image.tmdb.org/t/p/w780/wg4Qr8ppCXDgCEgupW9lNsUijF7.jpg",
         "https://image.tmdb.org/t/p/w780/6S41dEoKH2cxw20QgLxhnsQoLQF.jpg",
-        "https://image.tmdb.org/t/p/w780/60o7ZQ53dmrdW7w0UuNBSXGkGYO.jpg",
-        "https://image.tmdb.org/t/p/w780/qRdxmABMZRjtJEjS5XYZox9t7Bc.jpg",
-        "https://image.tmdb.org/t/p/w780/y7Xj469HEE37V8VYJwl9ckhQ91Z.jpg"
+        "https://image.tmdb.org/t/p/w780/pmBNI8hL7QFg7pMcvyQhcEZcfS8.jpg",
+        "https://image.tmdb.org/t/p/w780/glktIjivZTHIFz2wSeUAyYH46Qi.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1381273"
     }
