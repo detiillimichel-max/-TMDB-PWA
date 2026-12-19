@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:13:51.354681+00:00",
+  "updated_at": "2026-12-19T12:08:58.359097+00:00",
   "region": "BR",
   "items": [
     {
@@ -20,8 +20,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "2IBq30D37Dw",
-          "name": "GHOST SOLDIER Official Trailer (2026) Jim Caviezel",
+          "key": "Gb0LEwmeWq4",
+          "name": "Soldado Fantasma | Trailer Oficial (Sony Pictures Portugal)",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -45,6 +45,7 @@
         "https://image.tmdb.org/t/p/w780/nHhkgPp4kZUwlTTEZe5g3MoKl8g.jpg",
         "https://image.tmdb.org/t/p/w780/ggqvhSdAASrseKuMlzk51sbvbE8.jpg",
         "https://image.tmdb.org/t/p/w780/i1RygkRl9rOc820zlgrb7lrprcH.jpg",
+        "https://image.tmdb.org/t/p/w780/b5s4tpdqf0PVKk6m5RW7P5geJvL.jpg",
         "https://image.tmdb.org/t/p/w780/3vZeONmfVRpqR6iKiyDIRsYJjlc.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1562642"
@@ -119,7 +120,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.696,
+      "vote_average": 6.692,
       "providers": [],
       "videos": [
         {
@@ -161,6 +162,63 @@
         "https://image.tmdb.org/t/p/w780/8n8IiMO96sdB6sFfL0WyfRXsdJc.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1437511"
+    },
+    {
+      "id": 1567605,
+      "type": "movie",
+      "title": "Ebenezer e os Fantasmas do Natal",
+      "release_date": "2026-11-12",
+      "poster": "https://image.tmdb.org/t/p/w500/7MBeM27NNcCYUszjTNYJUycPDhV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "overview": "Ebenezer Scrooge é um velho avarento que recebe a visita do fantasma de seu antigo sócio, Jacob Marley, e dos Espíritos do Natal Passado, Presente e Futuro. Os encontros o força a confrontar o próprio passado e a lutar por uma segunda chance de ser feliz.",
+      "tagline": "Antes de ser Scrooge, ele era Ebenézer.",
+      "runtime": 115,
+      "genres": [
+        "Fantasia",
+        "Comédia"
+      ],
+      "vote_average": 7.484,
+      "providers": [],
+      "videos": [
+        {
+          "key": "jouBFFKteGY",
+          "name": "Trailer Oficial 2 | DUB",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "x4VyyZONfPE",
+          "name": "Trailer Oficial | DUB",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Johnny Depp",
+        "Rupert Grint",
+        "Daisy Ridley",
+        "Ian McKellen",
+        "Andrea Riseborough",
+        "Sam Claflin",
+        "Tramell Tillman",
+        "Arthur Conti"
+      ],
+      "director": "Ti West",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+        "https://image.tmdb.org/t/p/w780/fdOVxyNNL95SuI8BGaN6vudEuYX.jpg",
+        "https://image.tmdb.org/t/p/w780/bF6nvHAt2jU7PnkOI4cnaUF2DZn.jpg",
+        "https://image.tmdb.org/t/p/w780/oveb9ughaDh4GkjmVHvSgFnEzlM.jpg",
+        "https://image.tmdb.org/t/p/w780/bG8uwYAq5Y9bPDaoxq2eHjopA9T.jpg",
+        "https://image.tmdb.org/t/p/w780/1xlpGn67p0rYP9tJq5W0H8NGXsL.jpg",
+        "https://image.tmdb.org/t/p/w780/vrzZM9fdevl2syF6igHAMfRAwP8.jpg",
+        "https://image.tmdb.org/t/p/w780/6VlTpWnm6DjNlK1NKFv1o4eMU33.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1567605"
     },
     {
       "id": 1300968,
@@ -242,7 +300,7 @@
         "Drama",
         "História"
       ],
-      "vote_average": 8.1,
+      "vote_average": 8.113,
       "providers": [],
       "videos": [
         {
@@ -381,66 +439,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1480276"
     },
     {
-      "id": 1538497,
-      "type": "movie",
-      "title": "Enfeitiçadas: Bem-vindos a Hexe",
-      "release_date": "2026-11-26",
-      "poster": "https://image.tmdb.org/t/p/w500/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "overview": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser poderes mágicos, transformando suas vidas e revelando um reino mágico oculto.",
-      "tagline": "Algo está acontecendo com Billie...",
-      "runtime": 103,
-      "genres": [
-        "Animação",
-        "Aventura",
-        "Fantasia",
-        "Família",
-        "Comédia"
-      ],
-      "vote_average": 6.463,
-      "providers": [],
-      "videos": [
-        {
-          "key": "sAF5_P0PmoU",
-          "name": "Enfeitiçadas: Bem-vindos a Hexe | Trailer 2 Oficial Dublado",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "DuWWbVJ9hJk",
-          "name": "Enfeitiçadas: Bem-vindos a Hexe | Trailer Oficial Dublado",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Hailee Steinfeld",
-        "Rashida Jones",
-        "Jodie Foster",
-        "Walton Goggins",
-        "Henry Winkler",
-        "Dan Stevens",
-        "Brett Gelman",
-        "Tracey Ullman"
-      ],
-      "director": "Jason Hand",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/gZfQ5bhbxUnsaURCiIsiCHrRtmX.jpg",
-        "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-        "https://image.tmdb.org/t/p/w780/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
-        "https://image.tmdb.org/t/p/w780/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
-        "https://image.tmdb.org/t/p/w780/puDfHwpfqqfl8GRvEzUeSLwGTYm.jpg",
-        "https://image.tmdb.org/t/p/w780/nRUAjtySZPGurYv5se3R9pqDwWr.jpg",
-        "https://image.tmdb.org/t/p/w780/knWBvmuPveXqeypjMdKFsYblg7I.jpg",
-        "https://image.tmdb.org/t/p/w780/99gpEPypf5rwpJ5dRa10fgBirQS.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1538497"
-    },
-    {
       "id": 1653298,
       "type": "movie",
       "title": "ประเสริฐ",
@@ -500,7 +498,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.545,
+      "vote_average": 6.544,
       "providers": [],
       "videos": [
         {
@@ -560,8 +558,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "ZdeVka67V0Y",
-          "name": "The Fight Before Christmas (2026) - Official Trailer | VMI Worldwide",
+          "key": "FjIbr48tw1w",
+          "name": "MARSUPILAMI: CONFUSÃO A BORDO Trailer Dublado Oficial (2026)",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -607,7 +605,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.8,
+      "vote_average": 7.962,
       "providers": [],
       "videos": [
         {
@@ -663,7 +661,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.14,
+      "vote_average": 6.119,
       "providers": [
         {
           "id": 8,
@@ -719,7 +717,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.94,
+      "vote_average": 7.9,
       "providers": [
         {
           "id": 8,
@@ -749,8 +747,8 @@
       ],
       "director": "Oriol Paulo",
       "images": [
-        "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
         "https://image.tmdb.org/t/p/w780/9qAQeiTQo8EwG7kVEZEtzThUKw9.jpg",
+        "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
         "https://image.tmdb.org/t/p/w780/vNlxEwDDe3SiTIDECLvyc5LqVfl.jpg",
         "https://image.tmdb.org/t/p/w780/4DqrbOv2NFHh0J5W4y4e2FYN2sr.jpg",
         "https://image.tmdb.org/t/p/w780/9pqvmvW09UISTjNsBBTDWTJxOao.jpg",
@@ -823,7 +821,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 8.029,
+      "vote_average": 8.086,
       "providers": [],
       "videos": [
         {
@@ -872,7 +870,7 @@
         "Ficção científica",
         "Aventura"
       ],
-      "vote_average": 7.295,
+      "vote_average": 7.3,
       "providers": [],
       "videos": [
         {
@@ -940,7 +938,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
       "overview": "Um cruzeiro de luxo, uma coroa inestimável e piratas à espreita. Envolvida em mais um assalto perigoso, Neha Grover precisa enganar rivais implacáveis para sobreviver à viagem.",
       "tagline": "",
-      "runtime": 112,
+      "runtime": 113,
       "genres": [
         "Ação",
         "Drama"
@@ -977,11 +975,11 @@
       "images": [
         "https://image.tmdb.org/t/p/w780/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
         "https://image.tmdb.org/t/p/w780/sboZCmdRo0Mtq6JS3ahA4N9BUG0.jpg",
+        "https://image.tmdb.org/t/p/w780/cGUM9jt6bGW5EJX0Ce4J6h8La8D.jpg",
         "https://image.tmdb.org/t/p/w780/rFLYKMs6noj5z7NeHJsE4oHaF73.jpg",
         "https://image.tmdb.org/t/p/w780/m3qhYSBHhXbHnHcqn3sO4pHw8Rb.jpg",
         "https://image.tmdb.org/t/p/w780/50yWYJ4yRZhTzFmaMtdEpjofduk.jpg",
         "https://image.tmdb.org/t/p/w780/zlZPQlLNAgEnKQ8s7IwjoFFbgEl.jpg",
-        "https://image.tmdb.org/t/p/w780/5ixzaVJpkCkqCQX0R5kyWzCc177.jpg",
         "https://image.tmdb.org/t/p/w780/3YYXJzatFN8cb3JtO5orMy40LtZ.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1417487"
@@ -1001,7 +999,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.686,
+      "vote_average": 6.694,
       "providers": [],
       "videos": [
         {
@@ -1107,7 +1105,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.0,
+      "vote_average": 7.038,
       "providers": [],
       "videos": [
         {
