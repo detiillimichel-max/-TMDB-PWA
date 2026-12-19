@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:59:34.376221+00:00",
+  "updated_at": "2026-12-19T05:13:51.354681+00:00",
   "region": "BR",
   "items": [
     {
@@ -16,7 +16,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 8.317,
+      "vote_average": 8.3,
       "providers": [],
       "videos": [
         {
@@ -45,59 +45,9 @@
         "https://image.tmdb.org/t/p/w780/nHhkgPp4kZUwlTTEZe5g3MoKl8g.jpg",
         "https://image.tmdb.org/t/p/w780/ggqvhSdAASrseKuMlzk51sbvbE8.jpg",
         "https://image.tmdb.org/t/p/w780/i1RygkRl9rOc820zlgrb7lrprcH.jpg",
-        "https://image.tmdb.org/t/p/w780/b5s4tpdqf0PVKk6m5RW7P5geJvL.jpg"
+        "https://image.tmdb.org/t/p/w780/3vZeONmfVRpqR6iKiyDIRsYJjlc.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1562642"
-    },
-    {
-      "id": 1381071,
-      "type": "movie",
-      "title": "Godzilla Minus Zero",
-      "release_date": "2026-11-05",
-      "poster": "https://image.tmdb.org/t/p/w500/s2A0cWaNVhF1K7CWPFrdTasWirH.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
-      "overview": "A guerra reduziu o Japão a zero, e o Godzilla mergulhou-o no negativo. Passaram-se dois anos desde então, e o país tem enfrentado lutas agonizantes para alcançar a recuperação e, finalmente, voltar à vida normal. No momento em que a humanidade conseguiu se agarrar a uma paz conquistada com dificuldade, surge uma nova ameaça, esmagando a esperança num instante.",
-      "tagline": "Não existe uma terceira vez. Tudo termina aqui.",
-      "runtime": 135,
-      "genres": [
-        "Ficção científica",
-        "Terror",
-        "Ação"
-      ],
-      "vote_average": 7.636,
-      "providers": [],
-      "videos": [
-        {
-          "key": "QneeQgZnKpo",
-          "name": "Teaser Oficial",
-          "type": "Teaser",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Ryunosuke Kamiki",
-        "Minami Hamabe",
-        "Hidetaka Yoshioka",
-        "田中泯",
-        "長澤まさみ",
-        "Yuki Yamada",
-        "Kuranosuke Sasaki",
-        "Sakura Ando"
-      ],
-      "director": "Takashi Yamazaki",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
-        "https://image.tmdb.org/t/p/w780/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
-        "https://image.tmdb.org/t/p/w780/drSQQgzsgXt9NIO9I2n6Bp4lBci.jpg",
-        "https://image.tmdb.org/t/p/w780/oiL12oK3fiWCV6lA8zslI3H6zRK.jpg",
-        "https://image.tmdb.org/t/p/w780/7QRn1bNoETZcCgdvtJpBCz67Rtv.jpg",
-        "https://image.tmdb.org/t/p/w780/92SalmRlhl2nuSxNEBIRhpoUW68.jpg",
-        "https://image.tmdb.org/t/p/w780/2OQw6NMAX94Oh0N7EvrB6Y9Zwzd.jpg",
-        "https://image.tmdb.org/t/p/w780/qWZp9e4kDPFJgLFZrjGIRkDSn2S.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1381071"
     },
     {
       "id": 1402181,
@@ -169,7 +119,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.682,
+      "vote_average": 6.696,
       "providers": [],
       "videos": [
         {
@@ -213,63 +163,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1437511"
     },
     {
-      "id": 1567605,
-      "type": "movie",
-      "title": "Ebenezer e os Fantasmas do Natal",
-      "release_date": "2026-11-12",
-      "poster": "https://image.tmdb.org/t/p/w500/7MBeM27NNcCYUszjTNYJUycPDhV.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "overview": "Ebenezer Scrooge é um velho avarento que recebe a visita do fantasma de seu antigo sócio, Jacob Marley, e dos Espíritos do Natal Passado, Presente e Futuro. Os encontros o força a confrontar o próprio passado e a lutar por uma segunda chance de ser feliz.",
-      "tagline": "Antes de ser Scrooge, ele era Ebenézer.",
-      "runtime": 115,
-      "genres": [
-        "Fantasia",
-        "Comédia"
-      ],
-      "vote_average": 7.487,
-      "providers": [],
-      "videos": [
-        {
-          "key": "jouBFFKteGY",
-          "name": "Trailer Oficial 2 | DUB",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "x4VyyZONfPE",
-          "name": "Trailer Oficial | DUB",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Johnny Depp",
-        "Rupert Grint",
-        "Daisy Ridley",
-        "Ian McKellen",
-        "Andrea Riseborough",
-        "Sam Claflin",
-        "Tramell Tillman",
-        "Arthur Conti"
-      ],
-      "director": "Ti West",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-        "https://image.tmdb.org/t/p/w780/fdOVxyNNL95SuI8BGaN6vudEuYX.jpg",
-        "https://image.tmdb.org/t/p/w780/bF6nvHAt2jU7PnkOI4cnaUF2DZn.jpg",
-        "https://image.tmdb.org/t/p/w780/oveb9ughaDh4GkjmVHvSgFnEzlM.jpg",
-        "https://image.tmdb.org/t/p/w780/bG8uwYAq5Y9bPDaoxq2eHjopA9T.jpg",
-        "https://image.tmdb.org/t/p/w780/1xlpGn67p0rYP9tJq5W0H8NGXsL.jpg",
-        "https://image.tmdb.org/t/p/w780/vrzZM9fdevl2syF6igHAMfRAwP8.jpg",
-        "https://image.tmdb.org/t/p/w780/6VlTpWnm6DjNlK1NKFv1o4eMU33.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1567605"
-    },
-    {
       "id": 1300968,
       "type": "movie",
       "title": "Jogos Vorazes: Amanhecer na Colheita",
@@ -284,7 +177,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.578,
+      "vote_average": 7.576,
       "providers": [],
       "videos": [
         {
@@ -349,7 +242,7 @@
         "Drama",
         "História"
       ],
-      "vote_average": 8.152,
+      "vote_average": 8.1,
       "providers": [],
       "videos": [
         {
@@ -504,7 +397,7 @@
         "Família",
         "Comédia"
       ],
-      "vote_average": 6.5,
+      "vote_average": 6.463,
       "providers": [],
       "videos": [
         {
@@ -607,7 +500,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.55,
+      "vote_average": 6.545,
       "providers": [],
       "videos": [
         {
@@ -663,7 +556,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.769,
+      "vote_average": 6.786,
       "providers": [],
       "videos": [
         {
@@ -699,6 +592,65 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1301248"
     },
     {
+      "id": 940009,
+      "type": "movie",
+      "title": "Ray Gunn",
+      "release_date": "2026-12-03",
+      "poster": "https://image.tmdb.org/t/p/w500/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+      "overview": "Em Metropia, uma cidade gigantesca em um futuro alternativo imaginado a partir de 1939, o detetive particular Raymond Gunn envolve-se em um caso que reúne alienígenas, assassinatos e uma estrela multimídia chamada Venus Nova.",
+      "tagline": "Bem-vindo ao Futuro.",
+      "runtime": 119,
+      "genres": [
+        "Animação",
+        "Ficção científica",
+        "Crime",
+        "Mistério"
+      ],
+      "vote_average": 7.8,
+      "providers": [],
+      "videos": [
+        {
+          "key": "aRsxWnce4l4",
+          "name": "Ray Gunn | Trailer oficial 2 | Netflix",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "A9L5T8MgoDE",
+          "name": "Ray Gunn | Trailer oficial | Netflix",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Sam Rockwell",
+        "Scarlett Johansson",
+        "Tom Waits",
+        "Bobby Cannavale",
+        "Alan Tudyk",
+        "Matt Berry",
+        "Michelle Rodriguez",
+        "Michael Chernus"
+      ],
+      "director": "Brad Bird",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+        "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+        "https://image.tmdb.org/t/p/w780/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
+        "https://image.tmdb.org/t/p/w780/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
+        "https://image.tmdb.org/t/p/w780/9UGkmSocMV0YItpjnXLO2DSShfp.jpg",
+        "https://image.tmdb.org/t/p/w780/u74NowVZ1OrMbinLf8J4GyBUTLk.jpg",
+        "https://image.tmdb.org/t/p/w780/eKZ4XMdi8iRx9xNtOXoMN4DnBqE.jpg",
+        "https://image.tmdb.org/t/p/w780/11kJHW3JdoZi6hIH9R0rArRp9Wt.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/940009"
+    },
+    {
       "id": 1515392,
       "type": "movie",
       "title": "Dia Ruim",
@@ -711,7 +663,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.12,
+      "vote_average": 6.14,
       "providers": [
         {
           "id": 8,
@@ -767,7 +719,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.941,
+      "vote_average": 7.94,
       "providers": [
         {
           "id": 8,
@@ -825,7 +777,7 @@
       "providers": [],
       "videos": [
         {
-          "key": "NZkFn5JZjPU",
+          "key": "aVVkuahi28U",
           "name": "Recep İvedik 8 Bölüm 1: Veresiye | Teaser Fragman | Disney+",
           "type": "Trailer",
           "official": false,
@@ -871,7 +823,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 8.1,
+      "vote_average": 8.029,
       "providers": [],
       "videos": [
         {
@@ -920,7 +872,7 @@
         "Ficção científica",
         "Aventura"
       ],
-      "vote_average": 7.3,
+      "vote_average": 7.295,
       "providers": [],
       "videos": [
         {
@@ -980,11 +932,66 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1170608"
     },
     {
+      "id": 1417487,
+      "type": "movie",
+      "title": "Roubo pelos Mares 2",
+      "release_date": "2026-12-16",
+      "poster": "https://image.tmdb.org/t/p/w500/11zuOARMlyXJahBbRFSX93rPdMz.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+      "overview": "Um cruzeiro de luxo, uma coroa inestimável e piratas à espreita. Envolvida em mais um assalto perigoso, Neha Grover precisa enganar rivais implacáveis para sobreviver à viagem.",
+      "tagline": "",
+      "runtime": 112,
+      "genres": [
+        "Ação",
+        "Drama"
+      ],
+      "vote_average": 3.2,
+      "providers": [
+        {
+          "id": 8,
+          "name": "Netflix",
+          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+        }
+      ],
+      "videos": [
+        {
+          "key": "x7fRi2jHqv4",
+          "name": "Roubo Pelos Mares 2 l 2026 l Trailer Oficial Dublado",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Yami Gautam Dhar",
+        "Sunny Kaushal",
+        "Shreya Chaudhary",
+        "Sharad Kelkar",
+        "Indraneil Sengupta",
+        "Shruti Pandey",
+        "Mark Bennington",
+        "Dhanisha Bhavsar"
+      ],
+      "director": "Ajay Singh",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+        "https://image.tmdb.org/t/p/w780/sboZCmdRo0Mtq6JS3ahA4N9BUG0.jpg",
+        "https://image.tmdb.org/t/p/w780/rFLYKMs6noj5z7NeHJsE4oHaF73.jpg",
+        "https://image.tmdb.org/t/p/w780/m3qhYSBHhXbHnHcqn3sO4pHw8Rb.jpg",
+        "https://image.tmdb.org/t/p/w780/50yWYJ4yRZhTzFmaMtdEpjofduk.jpg",
+        "https://image.tmdb.org/t/p/w780/zlZPQlLNAgEnKQ8s7IwjoFFbgEl.jpg",
+        "https://image.tmdb.org/t/p/w780/5ixzaVJpkCkqCQX0R5kyWzCc177.jpg",
+        "https://image.tmdb.org/t/p/w780/3YYXJzatFN8cb3JtO5orMy40LtZ.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1417487"
+    },
+    {
       "id": 1003596,
       "type": "movie",
       "title": "Vingadores: Doutor Destino",
       "release_date": "2026-12-16",
-      "poster": "https://image.tmdb.org/t/p/w500/j8ThEXgdGWYg1uWdSqygOSnlIA2.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "overview": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
       "tagline": "Encare o seu destino.",
@@ -994,7 +1001,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.734,
+      "vote_average": 6.686,
       "providers": [],
       "videos": [
         {
@@ -1075,9 +1082,9 @@
       "director": "Joe Russo",
       "images": [
         "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+        "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
         "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
         "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
-        "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
         "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
         "https://image.tmdb.org/t/p/w780/pGbP900NvKzOtLWdyH0sWmLQu1G.jpg",
         "https://image.tmdb.org/t/p/w780/g3gpP5YDbA85DsA0bt5mgGQIe5q.jpg",
@@ -1100,7 +1107,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.043,
+      "vote_average": 7.0,
       "providers": [],
       "videos": [
         {
@@ -1127,11 +1134,11 @@
         "https://image.tmdb.org/t/p/w780/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
         "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
         "https://image.tmdb.org/t/p/w780/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
-        "https://image.tmdb.org/t/p/w780/1VhgzeA0tBbd7GtAw1d2nL3UUBk.jpg",
-        "https://image.tmdb.org/t/p/w780/wg4Qr8ppCXDgCEgupW9lNsUijF7.jpg",
-        "https://image.tmdb.org/t/p/w780/6S41dEoKH2cxw20QgLxhnsQoLQF.jpg",
-        "https://image.tmdb.org/t/p/w780/pmBNI8hL7QFg7pMcvyQhcEZcfS8.jpg",
-        "https://image.tmdb.org/t/p/w780/glktIjivZTHIFz2wSeUAyYH46Qi.jpg"
+        "https://image.tmdb.org/t/p/w780/il3Meg0ooSAuyp556w13XC9lLz4.jpg",
+        "https://image.tmdb.org/t/p/w780/ljTpzs15sHyLqBAd9wVm5QLb28H.jpg",
+        "https://image.tmdb.org/t/p/w780/g24rI6vWHVhQ7Y8SxTgxQAvdaIe.jpg",
+        "https://image.tmdb.org/t/p/w780/ksDd0fsASzm0MfKhwRfFM5uUGBy.jpg",
+        "https://image.tmdb.org/t/p/w780/pmBNI8hL7QFg7pMcvyQhcEZcfS8.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1381273"
     }
