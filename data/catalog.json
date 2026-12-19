@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:08:58.359097+00:00",
+  "updated_at": "2026-12-19T17:05:43.369809+00:00",
   "region": "BR",
   "items": [
     {
@@ -74,8 +74,8 @@
       ],
       "videos": [
         {
-          "key": "LM4ByXufv2w",
-          "name": "Scene - Official Trailer | Suriya | Nazriya Nazim | Naslen | Sushin Shyam | Jithu Madhavan",
+          "key": "1Zydh3CSMYA",
+          "name": "Scene | Official Trailer | Suriya, Nazriya Nazim, Naslen | Netflix India",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -177,7 +177,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.484,
+      "vote_average": 7.479,
       "providers": [],
       "videos": [
         {
@@ -235,7 +235,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.576,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
@@ -358,7 +358,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.304,
       "providers": [],
       "videos": [
         {
@@ -498,7 +498,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.544,
+      "vote_average": 6.6,
       "providers": [],
       "videos": [
         {
@@ -605,8 +605,14 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.962,
-      "providers": [],
+      "vote_average": 8.0,
+      "providers": [
+        {
+          "id": 8,
+          "name": "Netflix",
+          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+        }
+      ],
       "videos": [
         {
           "key": "aRsxWnce4l4",
@@ -641,10 +647,10 @@
         "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
         "https://image.tmdb.org/t/p/w780/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
         "https://image.tmdb.org/t/p/w780/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
-        "https://image.tmdb.org/t/p/w780/9UGkmSocMV0YItpjnXLO2DSShfp.jpg",
-        "https://image.tmdb.org/t/p/w780/u74NowVZ1OrMbinLf8J4GyBUTLk.jpg",
-        "https://image.tmdb.org/t/p/w780/eKZ4XMdi8iRx9xNtOXoMN4DnBqE.jpg",
-        "https://image.tmdb.org/t/p/w780/11kJHW3JdoZi6hIH9R0rArRp9Wt.jpg"
+        "https://image.tmdb.org/t/p/w780/yDUiFEMdDlnCPR0nA5m965wnET1.jpg",
+        "https://image.tmdb.org/t/p/w780/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
+        "https://image.tmdb.org/t/p/w780/xcqo5MSWLk7YP9lJRIfe8NMRzBw.jpg",
+        "https://image.tmdb.org/t/p/w780/u74NowVZ1OrMbinLf8J4GyBUTLk.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/940009"
     },
@@ -661,7 +667,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.119,
+      "vote_average": 6.118,
       "providers": [
         {
           "id": 8,
@@ -771,11 +777,11 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 5.441,
+      "vote_average": 5.417,
       "providers": [],
       "videos": [
         {
-          "key": "aVVkuahi28U",
+          "key": "NZkFn5JZjPU",
           "name": "Recep İvedik 8 Bölüm 1: Veresiye | Teaser Fragman | Disney+",
           "type": "Trailer",
           "official": false,
@@ -821,7 +827,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 8.086,
+      "vote_average": 8.162,
       "providers": [],
       "videos": [
         {
@@ -870,7 +876,7 @@
         "Ficção científica",
         "Aventura"
       ],
-      "vote_average": 7.3,
+      "vote_average": 7.32,
       "providers": [],
       "videos": [
         {
@@ -943,7 +949,7 @@
         "Ação",
         "Drama"
       ],
-      "vote_average": 3.2,
+      "vote_average": 2.944,
       "providers": [
         {
           "id": 8,
@@ -999,7 +1005,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.694,
+      "vote_average": 6.669,
       "providers": [],
       "videos": [
         {
@@ -1105,7 +1111,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.038,
+      "vote_average": 7.0,
       "providers": [],
       "videos": [
         {
