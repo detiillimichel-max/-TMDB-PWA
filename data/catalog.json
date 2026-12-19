@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:05:43.369809+00:00",
+  "updated_at": "2026-12-19T21:18:54.791419+00:00",
   "region": "BR",
   "items": [
     {
@@ -20,8 +20,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "Gb0LEwmeWq4",
-          "name": "Soldado Fantasma | Trailer Oficial (Sony Pictures Portugal)",
+          "key": "2IBq30D37Dw",
+          "name": "GHOST SOLDIER Official Trailer (2026) Jim Caviezel",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -74,8 +74,8 @@
       ],
       "videos": [
         {
-          "key": "1Zydh3CSMYA",
-          "name": "Scene | Official Trailer | Suriya, Nazriya Nazim, Naslen | Netflix India",
+          "key": "LM4ByXufv2w",
+          "name": "Scene - Official Trailer | Suriya | Nazriya Nazim | Naslen | Sushin Shyam | Jithu Madhavan",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -120,7 +120,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.692,
+      "vote_average": 6.686,
       "providers": [],
       "videos": [
         {
@@ -300,7 +300,7 @@
         "Drama",
         "História"
       ],
-      "vote_average": 8.113,
+      "vote_average": 8.115,
       "providers": [],
       "videos": [
         {
@@ -554,7 +554,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.786,
+      "vote_average": 6.846,
       "providers": [],
       "videos": [
         {
@@ -723,7 +723,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.9,
+      "vote_average": 7.925,
       "providers": [
         {
           "id": 8,
@@ -753,8 +753,8 @@
       ],
       "director": "Oriol Paulo",
       "images": [
-        "https://image.tmdb.org/t/p/w780/9qAQeiTQo8EwG7kVEZEtzThUKw9.jpg",
         "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+        "https://image.tmdb.org/t/p/w780/9qAQeiTQo8EwG7kVEZEtzThUKw9.jpg",
         "https://image.tmdb.org/t/p/w780/vNlxEwDDe3SiTIDECLvyc5LqVfl.jpg",
         "https://image.tmdb.org/t/p/w780/4DqrbOv2NFHh0J5W4y4e2FYN2sr.jpg",
         "https://image.tmdb.org/t/p/w780/9pqvmvW09UISTjNsBBTDWTJxOao.jpg",
@@ -777,11 +777,11 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 5.417,
+      "vote_average": 5.15,
       "providers": [],
       "videos": [
         {
-          "key": "NZkFn5JZjPU",
+          "key": "aVVkuahi28U",
           "name": "Recep İvedik 8 Bölüm 1: Veresiye | Teaser Fragman | Disney+",
           "type": "Trailer",
           "official": false,
@@ -827,7 +827,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 8.162,
+      "vote_average": 7.974,
       "providers": [],
       "videos": [
         {
@@ -949,7 +949,7 @@
         "Ação",
         "Drama"
       ],
-      "vote_average": 2.944,
+      "vote_average": 3.15,
       "providers": [
         {
           "id": 8,
