@@ -1,55 +1,7 @@
 {
-  "updated_at": "2026-12-19T21:18:54.791419+00:00",
+  "updated_at": "2026-12-20T05:01:23.373897+00:00",
   "region": "BR",
   "items": [
-    {
-      "id": 1562642,
-      "type": "movie",
-      "title": "O Anjo da Liberdade",
-      "release_date": "2026-11-04",
-      "poster": "https://image.tmdb.org/t/p/w500/wQHq1gOipeDJ6GJTB3dQWVJMICN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-      "overview": "Henry \"Fitz\" Fitzgerald é um solitário de passado misterioso que vive tranquilo em sua cidade natal. Quando uma poderosa corporação estrangeira chega para tomar as terras da comunidade e lucrar alto, Fitz revela ser ex-soldado das Forças Especiais e desenvolvedor de armas. Ele se torna o que seus inimigos jamais previram: um exército de um homem só, impossível de derrotar.",
-      "tagline": "",
-      "runtime": 90,
-      "genres": [
-        "Ação",
-        "Thriller"
-      ],
-      "vote_average": 8.3,
-      "providers": [],
-      "videos": [
-        {
-          "key": "2IBq30D37Dw",
-          "name": "GHOST SOLDIER Official Trailer (2026) Jim Caviezel",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
-      "cast": [
-        "Jim Caviezel",
-        "Cameron Gayden",
-        "Olivia Thirlby",
-        "Shea Whigham",
-        "Beau Knapp",
-        "Michael Ironside",
-        "Garret Dillahunt",
-        "Carlos Gómez"
-      ],
-      "director": "William Eubank",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-        "https://image.tmdb.org/t/p/w780/hXcaOKFULsr7bawjAZJirYafMPb.jpg",
-        "https://image.tmdb.org/t/p/w780/nHhkgPp4kZUwlTTEZe5g3MoKl8g.jpg",
-        "https://image.tmdb.org/t/p/w780/ggqvhSdAASrseKuMlzk51sbvbE8.jpg",
-        "https://image.tmdb.org/t/p/w780/i1RygkRl9rOc820zlgrb7lrprcH.jpg",
-        "https://image.tmdb.org/t/p/w780/b5s4tpdqf0PVKk6m5RW7P5geJvL.jpg",
-        "https://image.tmdb.org/t/p/w780/3vZeONmfVRpqR6iKiyDIRsYJjlc.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1562642"
-    },
     {
       "id": 1402181,
       "type": "movie",
@@ -74,8 +26,8 @@
       ],
       "videos": [
         {
-          "key": "LM4ByXufv2w",
-          "name": "Scene - Official Trailer | Suriya | Nazriya Nazim | Naslen | Sushin Shyam | Jithu Madhavan",
+          "key": "1Zydh3CSMYA",
+          "name": "Scene | Official Trailer | Suriya, Nazriya Nazim, Naslen | Netflix India",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -177,7 +129,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.479,
+      "vote_average": 7.5,
       "providers": [],
       "videos": [
         {
@@ -211,12 +163,12 @@
       "images": [
         "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
         "https://image.tmdb.org/t/p/w780/fdOVxyNNL95SuI8BGaN6vudEuYX.jpg",
-        "https://image.tmdb.org/t/p/w780/bF6nvHAt2jU7PnkOI4cnaUF2DZn.jpg",
         "https://image.tmdb.org/t/p/w780/oveb9ughaDh4GkjmVHvSgFnEzlM.jpg",
+        "https://image.tmdb.org/t/p/w780/bF6nvHAt2jU7PnkOI4cnaUF2DZn.jpg",
         "https://image.tmdb.org/t/p/w780/bG8uwYAq5Y9bPDaoxq2eHjopA9T.jpg",
         "https://image.tmdb.org/t/p/w780/1xlpGn67p0rYP9tJq5W0H8NGXsL.jpg",
-        "https://image.tmdb.org/t/p/w780/vrzZM9fdevl2syF6igHAMfRAwP8.jpg",
-        "https://image.tmdb.org/t/p/w780/6VlTpWnm6DjNlK1NKFv1o4eMU33.jpg"
+        "https://image.tmdb.org/t/p/w780/6VlTpWnm6DjNlK1NKFv1o4eMU33.jpg",
+        "https://image.tmdb.org/t/p/w780/vrzZM9fdevl2syF6igHAMfRAwP8.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1567605"
     },
@@ -226,7 +178,7 @@
       "title": "Jogos Vorazes: Amanhecer na Colheita",
       "release_date": "2026-11-18",
       "poster": "https://image.tmdb.org/t/p/w500/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
       "overview": "Revisite o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
       "tagline": "O massacre mais voraz de todos os tempos!",
       "runtime": 158,
@@ -235,7 +187,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.574,
       "providers": [],
       "videos": [
         {
@@ -275,14 +227,14 @@
       ],
       "director": "Francis Lawrence",
       "images": [
-        "https://image.tmdb.org/t/p/w780/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
         "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+        "https://image.tmdb.org/t/p/w780/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
         "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
         "https://image.tmdb.org/t/p/w780/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
         "https://image.tmdb.org/t/p/w780/l1QkmF1vuYk65Y3pCNe8K5gJ0Wk.jpg",
-        "https://image.tmdb.org/t/p/w780/bp0qPJpzbDvPZ0AZg0HgJkCAFOi.jpg",
         "https://image.tmdb.org/t/p/w780/qW47xOGl0dOMRUtAS2XugBlOO1t.jpg",
-        "https://image.tmdb.org/t/p/w780/497KYpXqaxh99RPMVmsxAg76Nal.jpg"
+        "https://image.tmdb.org/t/p/w780/497KYpXqaxh99RPMVmsxAg76Nal.jpg",
+        "https://image.tmdb.org/t/p/w780/bkIolhN89c74XKlUSp9UtlPIOnG.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1300968"
     },
@@ -300,7 +252,7 @@
         "Drama",
         "História"
       ],
-      "vote_average": 8.115,
+      "vote_average": 8.13,
       "providers": [],
       "videos": [
         {
@@ -358,7 +310,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.304,
+      "vote_average": 7.3,
       "providers": [],
       "videos": [
         {
@@ -439,6 +391,66 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1480276"
     },
     {
+      "id": 1538497,
+      "type": "movie",
+      "title": "Enfeitiçadas: Bem-vindos a Hexe",
+      "release_date": "2026-11-26",
+      "poster": "https://image.tmdb.org/t/p/w500/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "overview": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser poderes mágicos, transformando suas vidas e revelando um reino mágico oculto.",
+      "tagline": "Algo está acontecendo com Billie...",
+      "runtime": 103,
+      "genres": [
+        "Animação",
+        "Aventura",
+        "Fantasia",
+        "Família",
+        "Comédia"
+      ],
+      "vote_average": 6.484,
+      "providers": [],
+      "videos": [
+        {
+          "key": "sAF5_P0PmoU",
+          "name": "Enfeitiçadas: Bem-vindos a Hexe | Trailer 2 Oficial Dublado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "DuWWbVJ9hJk",
+          "name": "Enfeitiçadas: Bem-vindos a Hexe | Trailer Oficial Dublado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Hailee Steinfeld",
+        "Rashida Jones",
+        "Jodie Foster",
+        "Walton Goggins",
+        "Henry Winkler",
+        "Dan Stevens",
+        "Brett Gelman",
+        "Tracey Ullman"
+      ],
+      "director": "Jason Hand",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/gZfQ5bhbxUnsaURCiIsiCHrRtmX.jpg",
+        "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+        "https://image.tmdb.org/t/p/w780/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
+        "https://image.tmdb.org/t/p/w780/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
+        "https://image.tmdb.org/t/p/w780/puDfHwpfqqfl8GRvEzUeSLwGTYm.jpg",
+        "https://image.tmdb.org/t/p/w780/nRUAjtySZPGurYv5se3R9pqDwWr.jpg",
+        "https://image.tmdb.org/t/p/w780/knWBvmuPveXqeypjMdKFsYblg7I.jpg",
+        "https://image.tmdb.org/t/p/w780/99gpEPypf5rwpJ5dRa10fgBirQS.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1538497"
+    },
+    {
       "id": 1653298,
       "type": "movie",
       "title": "ประเสริฐ",
@@ -498,7 +510,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.6,
+      "vote_average": 6.535,
       "providers": [],
       "videos": [
         {
@@ -554,12 +566,12 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.846,
+      "vote_average": 6.8,
       "providers": [],
       "videos": [
         {
-          "key": "FjIbr48tw1w",
-          "name": "MARSUPILAMI: CONFUSÃO A BORDO Trailer Dublado Oficial (2026)",
+          "key": "ZdeVka67V0Y",
+          "name": "The Fight Before Christmas (2026) - Official Trailer | VMI Worldwide",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -605,7 +617,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 8.0,
+      "vote_average": 7.865,
       "providers": [
         {
           "id": 8,
@@ -667,7 +679,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.118,
+      "vote_average": 6.165,
       "providers": [
         {
           "id": 8,
@@ -723,7 +735,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.925,
+      "vote_average": 7.932,
       "providers": [
         {
           "id": 8,
@@ -777,11 +789,11 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 5.15,
+      "vote_average": 5.2,
       "providers": [],
       "videos": [
         {
-          "key": "aVVkuahi28U",
+          "key": "NZkFn5JZjPU",
           "name": "Recep İvedik 8 Bölüm 1: Veresiye | Teaser Fragman | Disney+",
           "type": "Trailer",
           "official": false,
@@ -827,7 +839,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.974,
+      "vote_average": 7.942,
       "providers": [],
       "videos": [
         {
@@ -876,7 +888,7 @@
         "Ficção científica",
         "Aventura"
       ],
-      "vote_average": 7.32,
+      "vote_average": 7.365,
       "providers": [],
       "videos": [
         {
@@ -949,7 +961,7 @@
         "Ação",
         "Drama"
       ],
-      "vote_average": 3.15,
+      "vote_average": 3.1,
       "providers": [
         {
           "id": 8,
@@ -1005,7 +1017,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.669,
+      "vote_average": 6.695,
       "providers": [],
       "videos": [
         {
@@ -1111,7 +1123,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.0,
+      "vote_average": 7.029,
       "providers": [],
       "videos": [
         {
