@@ -1,62 +1,7 @@
 {
-  "updated_at": "2026-12-20T12:17:40.200458+00:00",
+  "updated_at": "2026-12-20T21:37:17.847173+00:00",
   "region": "BR",
   "items": [
-    {
-      "id": 1402181,
-      "type": "movie",
-      "title": "Scene",
-      "release_date": "2026-11-05",
-      "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
-      "overview": "O policial aposentado Inbaraj é forçado a voltar à ativa quando um novo caso espelha uma investigação que ele encerrou anos atrás. Ao lado de uma equipe caótica e problemática, ele precisa superar os atritos internos e encarar as reviravoltas do crime em uma jornada imprevisível.",
-      "tagline": "",
-      "runtime": 149,
-      "genres": [
-        "Comédia",
-        "Thriller"
-      ],
-      "vote_average": 7.755,
-      "providers": [
-        {
-          "id": 8,
-          "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-        }
-      ],
-      "videos": [
-        {
-          "key": "LM4ByXufv2w",
-          "name": "Scene - Official Trailer | Suriya | Nazriya Nazim | Naslen | Sushin Shyam | Jithu Madhavan",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
-      "cast": [
-        "Suriya",
-        "നസ്രിയ നസീം",
-        "Naslen",
-        "Anandaraj",
-        "Suresh Mathiyalagan",
-        "Lal",
-        "Raj Priyan",
-        "Thilagavathi"
-      ],
-      "director": "Jithu Madhavan",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
-        "https://image.tmdb.org/t/p/w780/vSZYVmxI810mMdDMCfksI0ZRNVN.jpg",
-        "https://image.tmdb.org/t/p/w780/zYiUafcGC7JqK01GYbkimBYNaUR.jpg",
-        "https://image.tmdb.org/t/p/w780/qRjonpuZUVwb8rGELSN8dbdatjm.jpg",
-        "https://image.tmdb.org/t/p/w780/3Q71d5cPaMuE8JEIjbfu74PJdAI.jpg",
-        "https://image.tmdb.org/t/p/w780/xhBaF3bpEnZhf61klsWaFKkNZF.jpg",
-        "https://image.tmdb.org/t/p/w780/a1nsfMzXavGWe7zyDL4HrlQcLwO.jpg",
-        "https://image.tmdb.org/t/p/w780/9LoBoEFUcruyFADWb30jTyUwCcF.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1402181"
-    },
     {
       "id": 1437511,
       "type": "movie",
@@ -72,7 +17,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.697,
+      "vote_average": 6.683,
       "providers": [],
       "videos": [
         {
@@ -129,7 +74,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.5,
+      "vote_average": 7.484,
       "providers": [],
       "videos": [
         {
@@ -187,7 +132,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.574,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
@@ -252,7 +197,7 @@
         "Drama",
         "História"
       ],
-      "vote_average": 8.1,
+      "vote_average": 8.117,
       "providers": [],
       "videos": [
         {
@@ -310,7 +255,7 @@
         "Aventura",
         "Fantasia"
       ],
-      "vote_average": 7.3,
+      "vote_average": 7.346,
       "providers": [],
       "videos": [
         {
@@ -360,7 +305,7 @@
         "Thriller",
         "Mistério"
       ],
-      "vote_average": 7.333,
+      "vote_average": 7.3,
       "providers": [],
       "videos": [
         {
@@ -510,7 +455,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.535,
+      "vote_average": 6.515,
       "providers": [],
       "videos": [
         {
@@ -570,8 +515,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "ZdeVka67V0Y",
-          "name": "The Fight Before Christmas (2026) - Official Trailer | VMI Worldwide",
+          "key": "FjIbr48tw1w",
+          "name": "MARSUPILAMI: CONFUSÃO A BORDO Trailer Dublado Oficial (2026)",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -607,7 +552,7 @@
       "title": "Ray Gunn",
       "release_date": "2026-12-03",
       "poster": "https://image.tmdb.org/t/p/w500/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
       "overview": "Em Metropia, uma cidade gigantesca em um futuro alternativo imaginado a partir de 1939, o detetive particular Raymond Gunn envolve-se em um caso que reúne alienígenas, assassinatos e uma estrela multimídia chamada Venus Nova.",
       "tagline": "Bem-vindo ao Futuro.",
       "runtime": 119,
@@ -617,7 +562,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.9,
+      "vote_average": 7.903,
       "providers": [
         {
           "id": 8,
@@ -679,7 +624,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.168,
+      "vote_average": 6.2,
       "providers": [
         {
           "id": 8,
@@ -735,7 +680,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.932,
+      "vote_average": 7.909,
       "providers": [
         {
           "id": 8,
@@ -789,7 +734,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 5.2,
+      "vote_average": 5.048,
       "providers": [],
       "videos": [
         {
@@ -839,7 +784,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.9,
+      "vote_average": 7.967,
       "providers": [],
       "videos": [
         {
@@ -864,13 +809,13 @@
       "director": "Jeff Wamester",
       "images": [
         "https://image.tmdb.org/t/p/w780/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
-        "https://image.tmdb.org/t/p/w780/8T01oft16BO6VV5SEeHOOGocNXJ.jpg",
         "https://image.tmdb.org/t/p/w780/w1b8GZ2MStW5wacDVV3CCEh0UnG.jpg",
+        "https://image.tmdb.org/t/p/w780/lhvcZJjAfyb1cWkB7Id2Bp54hkf.jpg",
         "https://image.tmdb.org/t/p/w780/jOvZD4VpU4Wx4XmNG2uTDNjUdDT.jpg",
+        "https://image.tmdb.org/t/p/w780/8T01oft16BO6VV5SEeHOOGocNXJ.jpg",
         "https://image.tmdb.org/t/p/w780/2Jcw1LQCReeSLB1TRodHqs2a0Cv.jpg",
         "https://image.tmdb.org/t/p/w780/vi9zyqaHrMT9GsVPIRCvdZaNmSj.jpg",
-        "https://image.tmdb.org/t/p/w780/6IH9gOpnbV1T5c8vzCvs1FAwzcL.jpg",
-        "https://image.tmdb.org/t/p/w780/AwjIhUpfVb4RTdpvVPRvjNcJTgv.jpg"
+        "https://image.tmdb.org/t/p/w780/6IH9gOpnbV1T5c8vzCvs1FAwzcL.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1389765"
     },
@@ -886,9 +831,9 @@
       "runtime": 150,
       "genres": [
         "Ficção científica",
-        "Aventura"
+        "Drama"
       ],
-      "vote_average": 7.38,
+      "vote_average": 7.401,
       "providers": [],
       "videos": [
         {
@@ -940,10 +885,10 @@
         "https://image.tmdb.org/t/p/w780/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
         "https://image.tmdb.org/t/p/w780/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
         "https://image.tmdb.org/t/p/w780/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w780/fgISFNlz8ZBplHa5cNXDsPe6VYK.jpg",
         "https://image.tmdb.org/t/p/w780/bU206dN0ucfOFRK17OXabkdHKFC.jpg",
-        "https://image.tmdb.org/t/p/w780/8SyOIiJhIzqX5frbD7m3i5K6a7U.jpg",
-        "https://image.tmdb.org/t/p/w780/o6zWOH9tgalkqAx6QS3QmUeaZx1.jpg",
-        "https://image.tmdb.org/t/p/w780/jmFqk7FFgmB7BrNZFON3p2XN9PA.jpg"
+        "https://image.tmdb.org/t/p/w780/dF5NYeGwtLWWbcIY7bHVSOnPSwr.jpg",
+        "https://image.tmdb.org/t/p/w780/8SyOIiJhIzqX5frbD7m3i5K6a7U.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1170608"
     },
@@ -1008,7 +953,7 @@
       "title": "Vingadores: Doutor Destino",
       "release_date": "2026-12-16",
       "poster": "https://image.tmdb.org/t/p/w500/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
       "overview": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
       "tagline": "Encare o seu destino.",
       "runtime": 149,
@@ -1017,7 +962,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.7,
+      "vote_average": 6.695,
       "providers": [],
       "videos": [
         {
@@ -1097,16 +1042,74 @@
       ],
       "director": "Joe Russo",
       "images": [
-        "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
         "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
         "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
         "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
         "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
         "https://image.tmdb.org/t/p/w780/pGbP900NvKzOtLWdyH0sWmLQu1G.jpg",
         "https://image.tmdb.org/t/p/w780/g3gpP5YDbA85DsA0bt5mgGQIe5q.jpg",
-        "https://image.tmdb.org/t/p/w780/Ad0C6CKwmp9mNz2iit2r9shuZTN.jpg"
+        "https://image.tmdb.org/t/p/w780/6KDDoTq8Vq3HuQHULzuvPiCJbMI.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1003596"
+    },
+    {
+      "id": 1260649,
+      "type": "movie",
+      "title": "Jumanji: Mundo Real",
+      "release_date": "2027-01-07",
+      "poster": "https://image.tmdb.org/t/p/w500/AfkMmf0xkazKDgtFjN0mHcW4DYN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "overview": "Nossos heróis já escaparam das selvas de Jumanji antes, mas desta vez o jogo vem até nós. Jumanji se liberta do console, liberando o caos em nosso mundo.",
+      "tagline": "A aventura invade o mundo real em um jogo final.",
+      "runtime": 121,
+      "genres": [
+        "Aventura",
+        "Comédia",
+        "Fantasia"
+      ],
+      "vote_average": 8.0,
+      "providers": [],
+      "videos": [
+        {
+          "key": "k02hVjlAQjg",
+          "name": "Jumanji: Mundo Real | Novo Trailer | Dublado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "CYc9CXGu9BI",
+          "name": "Jumanji: Mundo Real | Trailer Oficial | Dublado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Dwayne Johnson",
+        "Kevin Hart",
+        "Jack Black",
+        "Karen Gillan",
+        "Alex Wolff",
+        "Morgan Turner",
+        "Madison Iseman",
+        "Ser'Darius Blain"
+      ],
+      "director": "Jake Kasdan",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/AjyHIOGBwekbtmkvIsdXI1KWoMf.jpg",
+        "https://image.tmdb.org/t/p/w780/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+        "https://image.tmdb.org/t/p/w780/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
+        "https://image.tmdb.org/t/p/w780/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+        "https://image.tmdb.org/t/p/w780/y959Geigvoqahys9jBEs05aPLC0.jpg",
+        "https://image.tmdb.org/t/p/w780/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg",
+        "https://image.tmdb.org/t/p/w780/sI65LrPqw0w9VYHfWfa0KoO5c1J.jpg",
+        "https://image.tmdb.org/t/p/w780/x1jlepmpLx1omhl7zZHMiA71mzw.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1260649"
     },
     {
       "id": 1381273,
@@ -1114,7 +1117,7 @@
       "title": "Tigre de Papel",
       "release_date": "2027-01-07",
       "poster": "https://image.tmdb.org/t/p/w500/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
       "overview": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de negócio boa demais para ser verdade, os dois se envolvem com o perigoso mundo da máfia russa, e os laços familiares começam a se romper, com consequências que mudam suas vidas para sempre.",
       "tagline": "",
       "runtime": 115,
@@ -1123,7 +1126,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.051,
+      "vote_average": 7.1,
       "providers": [],
       "videos": [
         {
@@ -1147,14 +1150,14 @@
       ],
       "director": "James Gray",
       "images": [
-        "https://image.tmdb.org/t/p/w780/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
         "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
         "https://image.tmdb.org/t/p/w780/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
+        "https://image.tmdb.org/t/p/w780/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
         "https://image.tmdb.org/t/p/w780/il3Meg0ooSAuyp556w13XC9lLz4.jpg",
         "https://image.tmdb.org/t/p/w780/ljTpzs15sHyLqBAd9wVm5QLb28H.jpg",
         "https://image.tmdb.org/t/p/w780/g24rI6vWHVhQ7Y8SxTgxQAvdaIe.jpg",
         "https://image.tmdb.org/t/p/w780/ksDd0fsASzm0MfKhwRfFM5uUGBy.jpg",
-        "https://image.tmdb.org/t/p/w780/pmBNI8hL7QFg7pMcvyQhcEZcfS8.jpg"
+        "https://image.tmdb.org/t/p/w780/glktIjivZTHIFz2wSeUAyYH46Qi.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1381273"
     }
