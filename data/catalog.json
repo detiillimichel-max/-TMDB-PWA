@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T05:41:31.679169+00:00",
+  "updated_at": "2026-12-21T15:23:05.499522+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.669,
+      "vote_average": 6.681,
       "providers": [],
       "videos": [
         {
@@ -74,7 +74,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.469,
+      "vote_average": 7.453,
       "providers": [],
       "videos": [
         {
@@ -197,7 +197,7 @@
         "Drama",
         "História"
       ],
-      "vote_average": 8.085,
+      "vote_average": 8.089,
       "providers": [],
       "videos": [
         {
@@ -302,7 +302,7 @@
         "Família",
         "Comédia"
       ],
-      "vote_average": 6.488,
+      "vote_average": 6.5,
       "providers": [],
       "videos": [
         {
@@ -365,8 +365,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "hxGmJA_x7c8",
-          "name": "พี่หน่วง ปะทะ มือปืน | ชวนคุยตัวอย่าง &quot;ประเสริฐ&quot; - Official Trailer | [&quot;หนัง&quot; ทอด PODCAST]",
+          "key": "Q7o7jkOlZMA",
+          "name": "ประเสริฐ - Official Trailer",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -405,7 +405,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.525,
+      "vote_average": 6.5,
       "providers": [],
       "videos": [
         {
@@ -465,8 +465,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "FjIbr48tw1w",
-          "name": "MARSUPILAMI: CONFUSÃO A BORDO Trailer Dublado Oficial (2026)",
+          "key": "ZdeVka67V0Y",
+          "name": "The Fight Before Christmas (2026) - Official Trailer | VMI Worldwide",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -512,7 +512,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.8,
+      "vote_average": 7.845,
       "providers": [
         {
           "id": 8,
@@ -574,7 +574,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.189,
+      "vote_average": 6.184,
       "providers": [
         {
           "id": 8,
@@ -630,7 +630,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.897,
+      "vote_average": 7.9,
       "providers": [
         {
           "id": 8,
@@ -734,7 +734,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.967,
+      "vote_average": 7.947,
       "providers": [],
       "videos": [
         {
@@ -783,7 +783,7 @@
         "Ficção científica",
         "Drama"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.429,
       "providers": [],
       "videos": [
         {
@@ -910,7 +910,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.73,
+      "vote_average": 7.738,
       "providers": [
         {
           "id": 8,
@@ -957,7 +957,7 @@
       "title": "Vingadores: Doutor Destino",
       "release_date": "2026-12-16",
       "poster": "https://image.tmdb.org/t/p/w500/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "overview": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
       "tagline": "Encare o seu destino.",
       "runtime": 149,
@@ -966,7 +966,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.631,
+      "vote_average": 6.7,
       "providers": [],
       "videos": [
         {
@@ -1046,13 +1046,13 @@
       ],
       "director": "Joe Russo",
       "images": [
-        "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
         "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-        "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-        "https://image.tmdb.org/t/p/w780/hCzWbUoksNNCIjrLmyyYDRnI410.jpg",
-        "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
         "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-        "https://image.tmdb.org/t/p/w780/pGbP900NvKzOtLWdyH0sWmLQu1G.jpg",
+        "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w780/hCzWbUoksNNCIjrLmyyYDRnI410.jpg",
+        "https://image.tmdb.org/t/p/w780/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
         "https://image.tmdb.org/t/p/w780/g3gpP5YDbA85DsA0bt5mgGQIe5q.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1003596"
@@ -1130,7 +1130,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.1,
+      "vote_average": 7.054,
       "providers": [],
       "videos": [
         {
