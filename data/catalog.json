@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:37:17.847173+00:00",
+  "updated_at": "2026-12-21T05:41:31.679169+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.683,
+      "vote_average": 6.669,
       "providers": [],
       "videos": [
         {
@@ -74,7 +74,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.484,
+      "vote_average": 7.469,
       "providers": [],
       "videos": [
         {
@@ -123,7 +123,7 @@
       "title": "Jogos Vorazes: Amanhecer na Colheita",
       "release_date": "2026-11-18",
       "poster": "https://image.tmdb.org/t/p/w500/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "overview": "Revisite o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
       "tagline": "O massacre mais voraz de todos os tempos!",
       "runtime": 158,
@@ -172,14 +172,14 @@
       ],
       "director": "Francis Lawrence",
       "images": [
+        "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
         "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
         "https://image.tmdb.org/t/p/w780/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
         "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
         "https://image.tmdb.org/t/p/w780/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
         "https://image.tmdb.org/t/p/w780/l1QkmF1vuYk65Y3pCNe8K5gJ0Wk.jpg",
         "https://image.tmdb.org/t/p/w780/qW47xOGl0dOMRUtAS2XugBlOO1t.jpg",
-        "https://image.tmdb.org/t/p/w780/497KYpXqaxh99RPMVmsxAg76Nal.jpg",
-        "https://image.tmdb.org/t/p/w780/bkIolhN89c74XKlUSp9UtlPIOnG.jpg"
+        "https://image.tmdb.org/t/p/w780/497KYpXqaxh99RPMVmsxAg76Nal.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1300968"
     },
@@ -197,7 +197,7 @@
         "Drama",
         "História"
       ],
-      "vote_average": 8.117,
+      "vote_average": 8.085,
       "providers": [],
       "videos": [
         {
@@ -239,56 +239,6 @@
         "https://image.tmdb.org/t/p/w780/oleqnn5d81MG3Oy1gfqjsbBkA9F.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1286656"
-    },
-    {
-      "id": 656908,
-      "type": "movie",
-      "title": "Ramayana: O Nascimento de uma Lenda",
-      "release_date": "2026-11-19",
-      "poster": "https://image.tmdb.org/t/p/w500/lV7b3n4tqwlKGUsl72r3fI7COH1.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
-      "overview": "Rama é um príncipe cujo destino é marcado pelo sacrifício, enquanto Ravana é um rei imortal movido pela vingança. Uma profecia une os destinos dos dois.",
-      "tagline": "A maior história da humanidade ganha vida.",
-      "runtime": 195,
-      "genres": [
-        "Ação",
-        "Aventura",
-        "Fantasia"
-      ],
-      "vote_average": 7.346,
-      "providers": [],
-      "videos": [
-        {
-          "key": "vW5i_zHHSkc",
-          "name": "Novo Trailer",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Ranbir Kapoor",
-        "ಯಶ್",
-        "Sai Pallavi",
-        "Ravi Dubey",
-        "अरुण गोविल",
-        "Shobana",
-        "लारा दत्ता",
-        "Rakul Preet Singh"
-      ],
-      "director": "Nitesh Tiwari",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
-        "https://image.tmdb.org/t/p/w780/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
-        "https://image.tmdb.org/t/p/w780/kheHanb28KxJy0LgVjgmyDDVejN.jpg",
-        "https://image.tmdb.org/t/p/w780/38tpY7awJvWRyVzmNezmFXbsKZY.jpg",
-        "https://image.tmdb.org/t/p/w780/mAYpYjhsz92zD2JWhjEglIyrLV.jpg",
-        "https://image.tmdb.org/t/p/w780/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
-        "https://image.tmdb.org/t/p/w780/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
-        "https://image.tmdb.org/t/p/w780/oYQIjM49aq1MWanjTSd0A6lHNkT.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/656908"
     },
     {
       "id": 1480276,
@@ -352,7 +302,7 @@
         "Família",
         "Comédia"
       ],
-      "vote_average": 6.484,
+      "vote_average": 6.488,
       "providers": [],
       "videos": [
         {
@@ -455,7 +405,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.515,
+      "vote_average": 6.525,
       "providers": [],
       "videos": [
         {
@@ -562,7 +512,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.903,
+      "vote_average": 7.8,
       "providers": [
         {
           "id": 8,
@@ -600,14 +550,14 @@
       ],
       "director": "Brad Bird",
       "images": [
-        "https://image.tmdb.org/t/p/w780/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
         "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+        "https://image.tmdb.org/t/p/w780/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
         "https://image.tmdb.org/t/p/w780/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
         "https://image.tmdb.org/t/p/w780/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
         "https://image.tmdb.org/t/p/w780/yDUiFEMdDlnCPR0nA5m965wnET1.jpg",
+        "https://image.tmdb.org/t/p/w780/gffUh2PKbBepST6eh7ZAOKpVOhC.jpg",
         "https://image.tmdb.org/t/p/w780/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
-        "https://image.tmdb.org/t/p/w780/xcqo5MSWLk7YP9lJRIfe8NMRzBw.jpg",
-        "https://image.tmdb.org/t/p/w780/u74NowVZ1OrMbinLf8J4GyBUTLk.jpg"
+        "https://image.tmdb.org/t/p/w780/xcqo5MSWLk7YP9lJRIfe8NMRzBw.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/940009"
     },
@@ -624,7 +574,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.2,
+      "vote_average": 6.189,
       "providers": [
         {
           "id": 8,
@@ -680,7 +630,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.909,
+      "vote_average": 7.897,
       "providers": [
         {
           "id": 8,
@@ -833,7 +783,7 @@
         "Ficção científica",
         "Drama"
       ],
-      "vote_average": 7.401,
+      "vote_average": 7.4,
       "providers": [],
       "videos": [
         {
@@ -906,7 +856,7 @@
         "Ação",
         "Drama"
       ],
-      "vote_average": 3.1,
+      "vote_average": 3.923,
       "providers": [
         {
           "id": 8,
@@ -948,6 +898,60 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1417487"
     },
     {
+      "id": 1559982,
+      "type": "movie",
+      "title": "Uma Pitada de Açúcar",
+      "release_date": "2026-12-16",
+      "poster": "https://image.tmdb.org/t/p/w500/42DuIn8shpyDx7DPB2G7szHJG0w.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+      "overview": "A vida de uma dona de uma padaria de Chicago dá uma reviravolta extraordinária quando uma revelação misteriosa a leva a uma jornada de redenção, forçando-a a confrontar seu passado e abraçar novas possibilidades.",
+      "tagline": "",
+      "runtime": 99,
+      "genres": [
+        "Drama"
+      ],
+      "vote_average": 7.73,
+      "providers": [
+        {
+          "id": 8,
+          "name": "Netflix",
+          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+        }
+      ],
+      "videos": [
+        {
+          "key": "MzNh8bTjHBA",
+          "name": "Uma Pitada de Açúcar | Trailer oficial | Netflix",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Taraji P. Henson",
+        "Joey Bada$$",
+        "Aunjanue Ellis-Taylor",
+        "Russell Hornsby",
+        "Tasha Smith",
+        "DeVon Franklin",
+        "Alexis Louder",
+        "Semaj Prather"
+      ],
+      "director": "Tasha Smith",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+        "https://image.tmdb.org/t/p/w780/pYTJdpmmRNyLTGRPMNfA2SZIOjj.jpg",
+        "https://image.tmdb.org/t/p/w780/wFFCbj1itSljjOaihjIMlctv17I.jpg",
+        "https://image.tmdb.org/t/p/w780/wpRe1yOuELFaheSebVRE87VcOGB.jpg",
+        "https://image.tmdb.org/t/p/w780/udsSLLWYnUclDLMo3BrEtXxfdkG.jpg",
+        "https://image.tmdb.org/t/p/w780/9AFPyKcdrkZVnTTgbs3EnBVoGKq.jpg",
+        "https://image.tmdb.org/t/p/w780/7NM08fEdbzIlWaRwACwy71bYgAt.jpg",
+        "https://image.tmdb.org/t/p/w780/5wo2yTQJJAQ2y0V5AyoqEPYDWIy.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1559982"
+    },
+    {
       "id": 1003596,
       "type": "movie",
       "title": "Vingadores: Doutor Destino",
@@ -962,7 +966,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.695,
+      "vote_average": 6.631,
       "providers": [],
       "videos": [
         {
@@ -1045,11 +1049,11 @@
         "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
         "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
         "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w780/hCzWbUoksNNCIjrLmyyYDRnI410.jpg",
         "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
         "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
         "https://image.tmdb.org/t/p/w780/pGbP900NvKzOtLWdyH0sWmLQu1G.jpg",
-        "https://image.tmdb.org/t/p/w780/g3gpP5YDbA85DsA0bt5mgGQIe5q.jpg",
-        "https://image.tmdb.org/t/p/w780/6KDDoTq8Vq3HuQHULzuvPiCJbMI.jpg"
+        "https://image.tmdb.org/t/p/w780/g3gpP5YDbA85DsA0bt5mgGQIe5q.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1003596"
     },
@@ -1068,7 +1072,7 @@
         "Comédia",
         "Fantasia"
       ],
-      "vote_average": 8.0,
+      "vote_average": 8.5,
       "providers": [],
       "videos": [
         {
