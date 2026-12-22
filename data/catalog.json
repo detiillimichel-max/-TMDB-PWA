@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T00:36:24.796585+00:00",
+  "updated_at": "2026-12-22T14:01:17.476630+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.7,
+      "vote_average": 6.708,
       "providers": [],
       "videos": [
         {
@@ -132,7 +132,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.58,
       "providers": [],
       "videos": [
         {
@@ -404,7 +404,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.514,
+      "vote_average": 6.5,
       "providers": [],
       "videos": [
         {
@@ -464,8 +464,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "3G2EfZN28pc",
-          "name": "NOITE AINDA MAIS INFELIZ | Trailer Oficial Dublado (Universal Pictures) - HD",
+          "key": "ZdeVka67V0Y",
+          "name": "The Fight Before Christmas (2026) - Official Trailer | VMI Worldwide",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -511,7 +511,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.861,
+      "vote_average": 7.9,
       "providers": [
         {
           "id": 8,
@@ -573,7 +573,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.178,
+      "vote_average": 6.2,
       "providers": [
         {
           "id": 8,
@@ -629,7 +629,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.906,
+      "vote_average": 7.883,
       "providers": [
         {
           "id": 8,
@@ -661,12 +661,12 @@
       "images": [
         "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
         "https://image.tmdb.org/t/p/w780/9qAQeiTQo8EwG7kVEZEtzThUKw9.jpg",
+        "https://image.tmdb.org/t/p/w780/umpA9MNlEzJmCC0CwgwHSRUKuCu.jpg",
+        "https://image.tmdb.org/t/p/w780/lvPP9et3QIFnqy8H2q7sN2aftLH.jpg",
+        "https://image.tmdb.org/t/p/w780/lQtoUgKsXIGeoSwVLcAK3OcnG2G.jpg",
         "https://image.tmdb.org/t/p/w780/vNlxEwDDe3SiTIDECLvyc5LqVfl.jpg",
         "https://image.tmdb.org/t/p/w780/4DqrbOv2NFHh0J5W4y4e2FYN2sr.jpg",
-        "https://image.tmdb.org/t/p/w780/9pqvmvW09UISTjNsBBTDWTJxOao.jpg",
-        "https://image.tmdb.org/t/p/w780/aAI8pqyTRnrNQY8MjhLLYR77KCy.jpg",
-        "https://image.tmdb.org/t/p/w780/9NN5QLuzI8gQD1rgttgsOoz8xfT.jpg",
-        "https://image.tmdb.org/t/p/w780/umpA9MNlEzJmCC0CwgwHSRUKuCu.jpg"
+        "https://image.tmdb.org/t/p/w780/9pqvmvW09UISTjNsBBTDWTJxOao.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1623160"
     },
@@ -783,7 +783,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.432,
+      "vote_average": 7.437,
       "providers": [],
       "videos": [
         {
@@ -824,10 +824,10 @@
         "Zendaya",
         "Jason Momoa",
         "Florence Pugh",
-        "Rebecca Ferguson",
-        "Isaach de Bankolé",
-        "Charlotte Rampling",
-        "Anya Taylor-Joy"
+        "Anya Taylor-Joy",
+        "Robert Pattinson",
+        "Dave Whitehead",
+        "Ida Brooke"
       ],
       "director": "Denis Villeneuve",
       "images": [
@@ -856,7 +856,7 @@
         "Ação",
         "Drama"
       ],
-      "vote_average": 3.923,
+      "vote_average": 4.357,
       "providers": [
         {
           "id": 8,
@@ -910,7 +910,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.84,
+      "vote_average": 7.849,
       "providers": [
         {
           "id": 8,
@@ -957,7 +957,7 @@
       "title": "Vingadores: Doutor Destino",
       "release_date": "2026-12-16",
       "poster": "https://image.tmdb.org/t/p/w500/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
       "overview": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
       "tagline": "Encare o seu destino.",
       "runtime": 149,
@@ -966,7 +966,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.639,
+      "vote_average": 6.616,
       "providers": [],
       "videos": [
         {
@@ -1047,10 +1047,10 @@
       "director": "Joe Russo",
       "images": [
         "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-        "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
         "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-        "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
         "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+        "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
         "https://image.tmdb.org/t/p/w780/hCzWbUoksNNCIjrLmyyYDRnI410.jpg",
         "https://image.tmdb.org/t/p/w780/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
         "https://image.tmdb.org/t/p/w780/g3gpP5YDbA85DsA0bt5mgGQIe5q.jpg"
@@ -1072,7 +1072,7 @@
         "Comédia",
         "Fantasia"
       ],
-      "vote_average": 8.667,
+      "vote_average": 7.5,
       "providers": [],
       "videos": [
         {
@@ -1130,7 +1130,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.1,
+      "vote_average": 7.0,
       "providers": [],
       "videos": [
         {
