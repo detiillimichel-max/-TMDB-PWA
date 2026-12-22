@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:23:05.499522+00:00",
+  "updated_at": "2026-12-22T00:36:24.796585+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.681,
+      "vote_average": 6.7,
       "providers": [],
       "videos": [
         {
@@ -74,7 +74,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.453,
+      "vote_average": 7.5,
       "providers": [],
       "videos": [
         {
@@ -177,68 +177,67 @@
         "https://image.tmdb.org/t/p/w780/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
         "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
         "https://image.tmdb.org/t/p/w780/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
-        "https://image.tmdb.org/t/p/w780/l1QkmF1vuYk65Y3pCNe8K5gJ0Wk.jpg",
+        "https://image.tmdb.org/t/p/w780/kFlgQ4yFnOGf65kjhZO9guj32zI.jpg",
         "https://image.tmdb.org/t/p/w780/qW47xOGl0dOMRUtAS2XugBlOO1t.jpg",
         "https://image.tmdb.org/t/p/w780/497KYpXqaxh99RPMVmsxAg76Nal.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1300968"
     },
     {
-      "id": 1286656,
+      "id": 1384528,
       "type": "movie",
-      "title": "Eu Sou o Rocky",
+      "title": "ஓ.ம்: ஆபரேஷன் மோல்",
       "release_date": "2026-11-19",
-      "poster": "https://image.tmdb.org/t/p/w500/DFmXHiHe1D18lUWsjiTvSlbV8f.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-      "overview": "Antes de Rocky se tornar uma lenda que atravessa gerações, Stallone precisou lutar para sobreviver. Na pele de um ator fracassado, ele escreve a história definitiva de um perdedor e precisa lutar pela chance de interpretar o papel de sua vida: Rocky Balboa. Conheça a trajetória por trás da criação de Rocky: Um Lutador.",
-      "tagline": "Não é sobre vencer. É sobre seguir em frente.",
-      "runtime": 128,
+      "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
+      "overview": "Sinopse não disponível.",
+      "tagline": "",
+      "runtime": 178,
       "genres": [
-        "Drama",
-        "História"
+        "Crime",
+        "Ação",
+        "Thriller"
       ],
-      "vote_average": 8.089,
-      "providers": [],
+      "vote_average": 7.5,
+      "providers": [
+        {
+          "id": 8,
+          "name": "Netflix",
+          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+        }
+      ],
       "videos": [
         {
-          "key": "t5rXdvZCGJU",
-          "name": "Trailer 2 Oficial Legendado",
+          "key": "Kbp_pWDyHiM",
+          "name": "OM Operation Mole (2026) Official Trailer in Hindi | OM Hindi Trailer | OM South Movie  ",
           "type": "Trailer",
-          "official": true,
+          "official": false,
           "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "iJt0PU4eTcg",
-          "name": "Trailer Oficial Legendado",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
+          "source": "youtube_search"
         }
       ],
       "cast": [
-        "Anthony Ippolito",
-        "AnnaSophia Robb",
-        "P.J. Byrne",
-        "Toby Kebbell",
-        "Jay Duplass",
-        "Tracy Letts",
-        "Matt Dillon",
-        "Stephan James"
+        "Dhanush",
+        "Mammootty",
+        "Sai Pallavi",
+        "Sreeleela",
+        "Indrans",
+        "Naseeruddin Shah",
+        "Renu Desai",
+        "Sanjay Swaroop"
       ],
-      "director": "Peter Farrelly",
+      "director": "Rajkumar Periasamy",
       "images": [
-        "https://image.tmdb.org/t/p/w780/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-        "https://image.tmdb.org/t/p/w780/erG1gKA6qLcO6vsw1lcSBZDoJh6.jpg",
-        "https://image.tmdb.org/t/p/w780/6l8QDvnaUSWwCv9QGr2NCRSIB3x.jpg",
-        "https://image.tmdb.org/t/p/w780/4sDXNwRAk2j1lh19qdLS2H4Hn6u.jpg",
-        "https://image.tmdb.org/t/p/w780/iQkFjJu8JzNRi8qvvHZs1HvF9Lr.jpg",
-        "https://image.tmdb.org/t/p/w780/qi8B7qAspRH2W2bi2DYPrKyfCj7.jpg",
-        "https://image.tmdb.org/t/p/w780/dMkkn8Yk2uRqKGlZxQb2eeJUYal.jpg",
-        "https://image.tmdb.org/t/p/w780/oleqnn5d81MG3Oy1gfqjsbBkA9F.jpg"
+        "https://image.tmdb.org/t/p/w780/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
+        "https://image.tmdb.org/t/p/w780/xMZwOd6yZB5xyT2bEuZAXbkqab7.jpg",
+        "https://image.tmdb.org/t/p/w780/9M93SUJaDBAJkXN5GfdoFSjzhSE.jpg",
+        "https://image.tmdb.org/t/p/w780/r0CliRoVddOLJ5zVT2Zd8ldbLuu.jpg",
+        "https://image.tmdb.org/t/p/w780/gJqVeWZF537IUfjHlA7apBAJBBR.jpg",
+        "https://image.tmdb.org/t/p/w780/zUTF0zPCYFoiEAhCOcROmNurluq.jpg",
+        "https://image.tmdb.org/t/p/w780/wG2KOxljS6wG5J1s6PGkIPhRLSV.jpg",
+        "https://image.tmdb.org/t/p/w780/kzOOus3MDF96CSXB3hn2GovpRjr.jpg"
       ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1286656"
+      "tmdb_url": "https://www.themoviedb.org/movie/1384528"
     },
     {
       "id": 1480276,
@@ -405,7 +404,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.5,
+      "vote_average": 6.514,
       "providers": [],
       "videos": [
         {
@@ -465,8 +464,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "ZdeVka67V0Y",
-          "name": "The Fight Before Christmas (2026) - Official Trailer | VMI Worldwide",
+          "key": "3G2EfZN28pc",
+          "name": "NOITE AINDA MAIS INFELIZ | Trailer Oficial Dublado (Universal Pictures) - HD",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -512,7 +511,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.845,
+      "vote_average": 7.861,
       "providers": [
         {
           "id": 8,
@@ -574,7 +573,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.184,
+      "vote_average": 6.178,
       "providers": [
         {
           "id": 8,
@@ -630,7 +629,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.9,
+      "vote_average": 7.906,
       "providers": [
         {
           "id": 8,
@@ -684,11 +683,11 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 5.048,
+      "vote_average": 5.136,
       "providers": [],
       "videos": [
         {
-          "key": "aVVkuahi28U",
+          "key": "NZkFn5JZjPU",
           "name": "Recep İvedik 8 Bölüm 1: Veresiye | Teaser Fragman | Disney+",
           "type": "Trailer",
           "official": false,
@@ -734,7 +733,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.947,
+      "vote_average": 7.9,
       "providers": [],
       "videos": [
         {
@@ -774,16 +773,17 @@
       "type": "movie",
       "title": "Duna: Parte Três",
       "release_date": "2026-12-15",
-      "poster": "https://image.tmdb.org/t/p/w500/xKiLcWoUpbZEaeUKoLfiU9bXOf1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/46qTJvJLtJSZ1rk3QTSOrsGrGz7.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "overview": "Na qualidade de Imperador, Paul Atreides debate-se com as consequências da sua ascensão ao poder, enquanto conspirações políticas e uma guerra santa que se estende por toda a galáxia ameaçam o futuro que só ele consegue prever.",
       "tagline": "A conclusão épica.",
       "runtime": 150,
       "genres": [
         "Ficção científica",
-        "Drama"
+        "Drama",
+        "Ação"
       ],
-      "vote_average": 7.429,
+      "vote_average": 7.432,
       "providers": [],
       "videos": [
         {
@@ -836,9 +836,9 @@
         "https://image.tmdb.org/t/p/w780/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
         "https://image.tmdb.org/t/p/w780/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
         "https://image.tmdb.org/t/p/w780/fgISFNlz8ZBplHa5cNXDsPe6VYK.jpg",
-        "https://image.tmdb.org/t/p/w780/bU206dN0ucfOFRK17OXabkdHKFC.jpg",
-        "https://image.tmdb.org/t/p/w780/dF5NYeGwtLWWbcIY7bHVSOnPSwr.jpg",
-        "https://image.tmdb.org/t/p/w780/8SyOIiJhIzqX5frbD7m3i5K6a7U.jpg"
+        "https://image.tmdb.org/t/p/w780/jmFqk7FFgmB7BrNZFON3p2XN9PA.jpg",
+        "https://image.tmdb.org/t/p/w780/w6DjFvXTXbSlG8pfGcqjBTjrSWc.jpg",
+        "https://image.tmdb.org/t/p/w780/9z70zz43UCvP7QpCt7IfexKJwuv.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1170608"
     },
@@ -910,7 +910,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.738,
+      "vote_average": 7.84,
       "providers": [
         {
           "id": 8,
@@ -966,7 +966,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.7,
+      "vote_average": 6.639,
       "providers": [],
       "videos": [
         {
@@ -1072,7 +1072,7 @@
         "Comédia",
         "Fantasia"
       ],
-      "vote_average": 8.5,
+      "vote_average": 8.667,
       "providers": [],
       "videos": [
         {
@@ -1130,7 +1130,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.054,
+      "vote_average": 7.1,
       "providers": [],
       "videos": [
         {
