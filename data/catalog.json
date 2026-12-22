@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:01:17.476630+00:00",
+  "updated_at": "2026-12-22T23:07:10.593001+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.708,
+      "vote_average": 6.7,
       "providers": [],
       "videos": [
         {
@@ -50,11 +50,11 @@
       "director": "David Leitch",
       "images": [
         "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+        "https://image.tmdb.org/t/p/w780/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
         "https://image.tmdb.org/t/p/w780/xghtLO90cQPybH85aw1C3bZ2P3.jpg",
         "https://image.tmdb.org/t/p/w780/ppewaP6oidexAwweD3P2kk94724.jpg",
         "https://image.tmdb.org/t/p/w780/vvsK4B4KMYMKfhxmujEGV836iOc.jpg",
         "https://image.tmdb.org/t/p/w780/bjkIes3i5DWeJ7zMIhG1vd79ncp.jpg",
-        "https://image.tmdb.org/t/p/w780/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
         "https://image.tmdb.org/t/p/w780/8PUI613HkvjL4te3M4ZRvOh9H7c.jpg",
         "https://image.tmdb.org/t/p/w780/8n8IiMO96sdB6sFfL0WyfRXsdJc.jpg"
       ],
@@ -74,7 +74,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.5,
+      "vote_average": 7.445,
       "providers": [],
       "videos": [
         {
@@ -132,7 +132,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.58,
+      "vote_average": 7.585,
       "providers": [],
       "videos": [
         {
@@ -301,7 +301,7 @@
         "Família",
         "Comédia"
       ],
-      "vote_average": 6.5,
+      "vote_average": 6.481,
       "providers": [],
       "videos": [
         {
@@ -364,8 +364,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "Q7o7jkOlZMA",
-          "name": "ประเสริฐ - Official Trailer",
+          "key": "hxGmJA_x7c8",
+          "name": "พี่หน่วง ปะทะ มือปืน | ชวนคุยตัวอย่าง &quot;ประเสริฐ&quot; - Official Trailer | [&quot;หนัง&quot; ทอด PODCAST]",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -404,7 +404,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.5,
+      "vote_average": 6.497,
       "providers": [],
       "videos": [
         {
@@ -464,8 +464,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "ZdeVka67V0Y",
-          "name": "The Fight Before Christmas (2026) - Official Trailer | VMI Worldwide",
+          "key": "3G2EfZN28pc",
+          "name": "NOITE AINDA MAIS INFELIZ | Trailer Oficial Dublado (Universal Pictures) - HD",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -550,13 +550,13 @@
       "director": "Brad Bird",
       "images": [
         "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
-        "https://image.tmdb.org/t/p/w780/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
         "https://image.tmdb.org/t/p/w780/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
         "https://image.tmdb.org/t/p/w780/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
         "https://image.tmdb.org/t/p/w780/yDUiFEMdDlnCPR0nA5m965wnET1.jpg",
         "https://image.tmdb.org/t/p/w780/gffUh2PKbBepST6eh7ZAOKpVOhC.jpg",
         "https://image.tmdb.org/t/p/w780/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
-        "https://image.tmdb.org/t/p/w780/xcqo5MSWLk7YP9lJRIfe8NMRzBw.jpg"
+        "https://image.tmdb.org/t/p/w780/xcqo5MSWLk7YP9lJRIfe8NMRzBw.jpg",
+        "https://image.tmdb.org/t/p/w780/u74NowVZ1OrMbinLf8J4GyBUTLk.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/940009"
     },
@@ -573,7 +573,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.2,
+      "vote_average": 6.192,
       "providers": [
         {
           "id": 8,
@@ -629,7 +629,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.883,
+      "vote_average": 7.88,
       "providers": [
         {
           "id": 8,
@@ -733,7 +733,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.9,
+      "vote_average": 7.913,
       "providers": [],
       "videos": [
         {
@@ -783,7 +783,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.437,
+      "vote_average": 7.434,
       "providers": [],
       "videos": [
         {
@@ -833,8 +833,8 @@
       "images": [
         "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
         "https://image.tmdb.org/t/p/w780/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-        "https://image.tmdb.org/t/p/w780/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
         "https://image.tmdb.org/t/p/w780/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w780/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
         "https://image.tmdb.org/t/p/w780/fgISFNlz8ZBplHa5cNXDsPe6VYK.jpg",
         "https://image.tmdb.org/t/p/w780/jmFqk7FFgmB7BrNZFON3p2XN9PA.jpg",
         "https://image.tmdb.org/t/p/w780/w6DjFvXTXbSlG8pfGcqjBTjrSWc.jpg",
@@ -910,7 +910,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.849,
+      "vote_average": 7.864,
       "providers": [
         {
           "id": 8,
@@ -957,7 +957,7 @@
       "title": "Vingadores: Doutor Destino",
       "release_date": "2026-12-16",
       "poster": "https://image.tmdb.org/t/p/w500/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "overview": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
       "tagline": "Encare o seu destino.",
       "runtime": 149,
@@ -966,7 +966,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.616,
+      "vote_average": 6.612,
       "providers": [],
       "videos": [
         {
@@ -1070,7 +1070,8 @@
       "genres": [
         "Aventura",
         "Comédia",
-        "Fantasia"
+        "Fantasia",
+        "Ação"
       ],
       "vote_average": 7.5,
       "providers": [],
@@ -1130,7 +1131,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.0,
+      "vote_average": 7.05,
       "providers": [],
       "videos": [
         {
