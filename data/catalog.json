@@ -1,65 +1,7 @@
 {
-  "updated_at": "2026-12-22T23:07:10.593001+00:00",
+  "updated_at": "2026-12-23T06:01:01.836079+00:00",
   "region": "BR",
   "items": [
-    {
-      "id": 1437511,
-      "type": "movie",
-      "title": "Como Roubar um Banco",
-      "release_date": "2026-11-12",
-      "poster": "https://image.tmdb.org/t/p/w500/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-      "overview": "Um grupo de assaltantes de banco habilidosos transmite seus ousados roubos ao vivo, sem perceber que sua crescente fama viral os colocou na mira de um veterano agente do FBI e de uma brilhante engenheira de software. Mesmo com a dupla se aproximando cada vez mais, a quadrilha ultrapassa todos os limites, arriscando tudo por aquilo em que acredita — e por seu assalto mais ambicioso até então.",
-      "tagline": "Quem rouba quem?",
-      "runtime": 122,
-      "genres": [
-        "Ação",
-        "Crime",
-        "Thriller"
-      ],
-      "vote_average": 6.7,
-      "providers": [],
-      "videos": [
-        {
-          "key": "pGVxbYtsxMQ",
-          "name": "COMO ROUBAR UM BANCO - Trailer Oficial 2 - Dublado",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "95_kJ_De0nQ",
-          "name": "Trailer Oficial Legendado",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Nicholas Hoult",
-        "Zoë Kravitz",
-        "Pete Davidson",
-        "John C. Reilly",
-        "Anna Sawai",
-        "Rhenzy Feliz",
-        "Christian Slater",
-        "Tati Gabrielle"
-      ],
-      "director": "David Leitch",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-        "https://image.tmdb.org/t/p/w780/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
-        "https://image.tmdb.org/t/p/w780/xghtLO90cQPybH85aw1C3bZ2P3.jpg",
-        "https://image.tmdb.org/t/p/w780/ppewaP6oidexAwweD3P2kk94724.jpg",
-        "https://image.tmdb.org/t/p/w780/vvsK4B4KMYMKfhxmujEGV836iOc.jpg",
-        "https://image.tmdb.org/t/p/w780/bjkIes3i5DWeJ7zMIhG1vd79ncp.jpg",
-        "https://image.tmdb.org/t/p/w780/8PUI613HkvjL4te3M4ZRvOh9H7c.jpg",
-        "https://image.tmdb.org/t/p/w780/8n8IiMO96sdB6sFfL0WyfRXsdJc.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1437511"
-    },
     {
       "id": 1567605,
       "type": "movie",
@@ -74,7 +16,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.445,
+      "vote_average": 7.5,
       "providers": [],
       "videos": [
         {
@@ -112,8 +54,8 @@
         "https://image.tmdb.org/t/p/w780/bF6nvHAt2jU7PnkOI4cnaUF2DZn.jpg",
         "https://image.tmdb.org/t/p/w780/bG8uwYAq5Y9bPDaoxq2eHjopA9T.jpg",
         "https://image.tmdb.org/t/p/w780/1xlpGn67p0rYP9tJq5W0H8NGXsL.jpg",
-        "https://image.tmdb.org/t/p/w780/6VlTpWnm6DjNlK1NKFv1o4eMU33.jpg",
-        "https://image.tmdb.org/t/p/w780/vrzZM9fdevl2syF6igHAMfRAwP8.jpg"
+        "https://image.tmdb.org/t/p/w780/mUNK3kwGSqG33VNMxV3ijJefcgd.jpg",
+        "https://image.tmdb.org/t/p/w780/6VlTpWnm6DjNlK1NKFv1o4eMU33.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1567605"
     },
@@ -132,7 +74,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.585,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
@@ -404,7 +346,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.497,
+      "vote_average": 6.491,
       "providers": [],
       "videos": [
         {
@@ -464,8 +406,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "3G2EfZN28pc",
-          "name": "NOITE AINDA MAIS INFELIZ | Trailer Oficial Dublado (Universal Pictures) - HD",
+          "key": "ZdeVka67V0Y",
+          "name": "The Fight Before Christmas (2026) - Official Trailer | VMI Worldwide",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -502,16 +444,16 @@
       "release_date": "2026-12-03",
       "poster": "https://image.tmdb.org/t/p/w500/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
-      "overview": "Em Metropia, uma cidade gigantesca em um futuro alternativo imaginado a partir de 1939, o detetive particular Raymond Gunn envolve-se em um caso que reúne alienígenas, assassinatos e uma estrela multimídia chamada Venus Nova.",
+      "overview": "Em Metropia, uma cidade retrofuturista, o detetive particular Raymond Gunn embarca em um caso envolvendo aliens, assassinato e a estrela multimídia Venus Nova.",
       "tagline": "Bem-vindo ao Futuro.",
-      "runtime": 119,
+      "runtime": 120,
       "genres": [
         "Animação",
         "Ficção científica",
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.9,
+      "vote_average": 7.86,
       "providers": [
         {
           "id": 8,
@@ -573,7 +515,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.192,
+      "vote_average": 6.189,
       "providers": [
         {
           "id": 8,
@@ -629,7 +571,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.88,
+      "vote_average": 7.863,
       "providers": [
         {
           "id": 8,
@@ -683,7 +625,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 5.136,
+      "vote_average": 5.1,
       "providers": [],
       "videos": [
         {
@@ -733,7 +675,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.913,
+      "vote_average": 7.9,
       "providers": [],
       "videos": [
         {
@@ -783,7 +725,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.434,
+      "vote_average": 7.4,
       "providers": [],
       "videos": [
         {
@@ -856,7 +798,7 @@
         "Ação",
         "Drama"
       ],
-      "vote_average": 4.357,
+      "vote_average": 4.4,
       "providers": [
         {
           "id": 8,
@@ -910,7 +852,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.864,
+      "vote_average": 7.762,
       "providers": [
         {
           "id": 8,
@@ -966,7 +908,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.612,
+      "vote_average": 6.594,
       "providers": [],
       "videos": [
         {
@@ -1058,6 +1000,66 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1003596"
     },
     {
+      "id": 1300926,
+      "type": "movie",
+      "title": "Angry Birds 3: O Filme",
+      "release_date": "2027-01-01",
+      "poster": "https://image.tmdb.org/t/p/w500/xiDH4CAZoyQTEjiCXdb5XYtLAGx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "overview": "Acompanhe Red em uma aventura inédita que se tornará a mais importante de sua vida. O pássaro mais irritado do mundo terá que lidar com a paternidade ao mesmo tempo em que faz de tudo para salvar o mundo.",
+      "tagline": "Uma grande família, uma raiva maior ainda.",
+      "runtime": 96,
+      "genres": [
+        "Aventura",
+        "Animação",
+        "Comédia",
+        "Família",
+        "Ficção científica"
+      ],
+      "vote_average": 6.2,
+      "providers": [],
+      "videos": [
+        {
+          "key": "WG1ltE2rryM",
+          "name": "Trailer Oficial 2 | DUB",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "ZKMLXwZ2q4U",
+          "name": "Trailer Oficial | DUB",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Jason Sudeikis",
+        "Josh Gad",
+        "Rachel Bloom",
+        "Emma Myers",
+        "Walker Scobell",
+        "Danny McBride",
+        "Marcello Hernández",
+        "Tim Robinson"
+      ],
+      "director": "John Rice",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+        "https://image.tmdb.org/t/p/w780/ibeTcLPCPCcTMPBAMmxSTUzoIfc.jpg",
+        "https://image.tmdb.org/t/p/w780/8JD2HLGE70CQGDCQWKx4KmJiZBx.jpg",
+        "https://image.tmdb.org/t/p/w780/51RYBYrrs93zmvEn3Rv0claH3VE.jpg",
+        "https://image.tmdb.org/t/p/w780/78kGDqqVTbgvAUX3kj3V6J9ZW0r.jpg",
+        "https://image.tmdb.org/t/p/w780/pRGIsgyRYWEdEmDRTU6uPgxLvep.jpg",
+        "https://image.tmdb.org/t/p/w780/3KYmebjWGr1hEK2Hvc2fXgnbXCU.jpg",
+        "https://image.tmdb.org/t/p/w780/2w7s3hoYLguVGNmjLLrdAyN3OFb.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1300926"
+    },
+    {
       "id": 1260649,
       "type": "movie",
       "title": "Jumanji: Mundo Real",
@@ -1073,7 +1075,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 7.5,
+      "vote_average": 7.875,
       "providers": [],
       "videos": [
         {
@@ -1131,7 +1133,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.05,
+      "vote_average": 7.1,
       "providers": [],
       "videos": [
         {
