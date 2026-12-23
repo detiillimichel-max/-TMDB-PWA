@@ -1,7 +1,65 @@
 {
-  "updated_at": "2026-12-23T13:49:49.530232+00:00",
+  "updated_at": "2026-12-23T22:56:56.924174+00:00",
   "region": "BR",
   "items": [
+    {
+      "id": 1437511,
+      "type": "movie",
+      "title": "Como Roubar um Banco",
+      "release_date": "2026-11-12",
+      "poster": "https://image.tmdb.org/t/p/w500/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "overview": "Um grupo de assaltantes de banco habilidosos transmite seus ousados roubos ao vivo, sem perceber que sua crescente fama viral os colocou na mira de um veterano agente do FBI e de uma brilhante engenheira de software. Mesmo com a dupla se aproximando cada vez mais, a quadrilha ultrapassa todos os limites, arriscando tudo por aquilo em que acredita — e por seu assalto mais ambicioso até então.",
+      "tagline": "Quem rouba quem?",
+      "runtime": 122,
+      "genres": [
+        "Ação",
+        "Crime",
+        "Thriller"
+      ],
+      "vote_average": 6.709,
+      "providers": [],
+      "videos": [
+        {
+          "key": "pGVxbYtsxMQ",
+          "name": "COMO ROUBAR UM BANCO - Trailer Oficial 2 - Dublado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "95_kJ_De0nQ",
+          "name": "Trailer Oficial Legendado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Nicholas Hoult",
+        "Zoë Kravitz",
+        "Pete Davidson",
+        "John C. Reilly",
+        "Anna Sawai",
+        "Rhenzy Feliz",
+        "Christian Slater",
+        "Tati Gabrielle"
+      ],
+      "director": "David Leitch",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+        "https://image.tmdb.org/t/p/w780/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
+        "https://image.tmdb.org/t/p/w780/xghtLO90cQPybH85aw1C3bZ2P3.jpg",
+        "https://image.tmdb.org/t/p/w780/ppewaP6oidexAwweD3P2kk94724.jpg",
+        "https://image.tmdb.org/t/p/w780/vvsK4B4KMYMKfhxmujEGV836iOc.jpg",
+        "https://image.tmdb.org/t/p/w780/bjkIes3i5DWeJ7zMIhG1vd79ncp.jpg",
+        "https://image.tmdb.org/t/p/w780/8PUI613HkvjL4te3M4ZRvOh9H7c.jpg",
+        "https://image.tmdb.org/t/p/w780/8n8IiMO96sdB6sFfL0WyfRXsdJc.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1437511"
+    },
     {
       "id": 1567605,
       "type": "movie",
@@ -74,7 +132,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.58,
       "providers": [],
       "videos": [
         {
@@ -124,62 +182,6 @@
         "https://image.tmdb.org/t/p/w780/497KYpXqaxh99RPMVmsxAg76Nal.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1300968"
-    },
-    {
-      "id": 1384528,
-      "type": "movie",
-      "title": "ஓ.ம்: ஆபரேஷன் மோல்",
-      "release_date": "2026-11-19",
-      "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
-      "overview": "Sinopse não disponível.",
-      "tagline": "",
-      "runtime": 178,
-      "genres": [
-        "Crime",
-        "Ação",
-        "Thriller"
-      ],
-      "vote_average": 7.618,
-      "providers": [
-        {
-          "id": 8,
-          "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-        }
-      ],
-      "videos": [
-        {
-          "key": "Kbp_pWDyHiM",
-          "name": "OM Operation Mole (2026) Official Trailer in Hindi | OM Hindi Trailer | OM South Movie  ",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
-      "cast": [
-        "Dhanush",
-        "Mammootty",
-        "Sai Pallavi",
-        "Sreeleela",
-        "Indrans",
-        "Naseeruddin Shah",
-        "Renu Desai",
-        "Sanjay Swaroop"
-      ],
-      "director": "Rajkumar Periasamy",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
-        "https://image.tmdb.org/t/p/w780/xMZwOd6yZB5xyT2bEuZAXbkqab7.jpg",
-        "https://image.tmdb.org/t/p/w780/9M93SUJaDBAJkXN5GfdoFSjzhSE.jpg",
-        "https://image.tmdb.org/t/p/w780/r0CliRoVddOLJ5zVT2Zd8ldbLuu.jpg",
-        "https://image.tmdb.org/t/p/w780/gJqVeWZF537IUfjHlA7apBAJBBR.jpg",
-        "https://image.tmdb.org/t/p/w780/zUTF0zPCYFoiEAhCOcROmNurluq.jpg",
-        "https://image.tmdb.org/t/p/w780/wG2KOxljS6wG5J1s6PGkIPhRLSV.jpg",
-        "https://image.tmdb.org/t/p/w780/kzOOus3MDF96CSXB3hn2GovpRjr.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1384528"
     },
     {
       "id": 1480276,
@@ -346,7 +348,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.49,
+      "vote_average": 6.509,
       "providers": [],
       "videos": [
         {
@@ -453,7 +455,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.883,
+      "vote_average": 7.864,
       "providers": [
         {
           "id": 8,
@@ -515,7 +517,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.189,
+      "vote_average": 6.18,
       "providers": [
         {
           "id": 8,
@@ -571,7 +573,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.9,
+      "vote_average": 7.859,
       "providers": [
         {
           "id": 8,
@@ -725,7 +727,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.45,
+      "vote_average": 7.5,
       "providers": [],
       "videos": [
         {
@@ -775,8 +777,8 @@
       "images": [
         "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
         "https://image.tmdb.org/t/p/w780/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-        "https://image.tmdb.org/t/p/w780/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
         "https://image.tmdb.org/t/p/w780/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w780/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
         "https://image.tmdb.org/t/p/w780/fgISFNlz8ZBplHa5cNXDsPe6VYK.jpg",
         "https://image.tmdb.org/t/p/w780/jmFqk7FFgmB7BrNZFON3p2XN9PA.jpg",
         "https://image.tmdb.org/t/p/w780/w6DjFvXTXbSlG8pfGcqjBTjrSWc.jpg",
@@ -908,7 +910,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.616,
+      "vote_average": 6.6,
       "providers": [],
       "videos": [
         {
@@ -1000,6 +1002,56 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1003596"
     },
     {
+      "id": 1381273,
+      "type": "movie",
+      "title": "Tigre de Papel",
+      "release_date": "2026-12-25",
+      "poster": "https://image.tmdb.org/t/p/w500/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+      "overview": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de negócio boa demais para ser verdade, os dois se envolvem com o perigoso mundo da máfia russa, e os laços familiares começam a se romper, com consequências que mudam suas vidas para sempre.",
+      "tagline": "",
+      "runtime": 115,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "vote_average": 7.1,
+      "providers": [],
+      "videos": [
+        {
+          "key": "ALyvcGi7lnE",
+          "name": "Teaser Trailer Legendado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Adam Driver",
+        "Miles Teller",
+        "Scarlett Johansson",
+        "Gavin Goudey",
+        "Roman Engel",
+        "Cindy Katz",
+        "Yavor Vesselinov",
+        "Victor Ptak"
+      ],
+      "director": "James Gray",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+        "https://image.tmdb.org/t/p/w780/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
+        "https://image.tmdb.org/t/p/w780/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
+        "https://image.tmdb.org/t/p/w780/il3Meg0ooSAuyp556w13XC9lLz4.jpg",
+        "https://image.tmdb.org/t/p/w780/ljTpzs15sHyLqBAd9wVm5QLb28H.jpg",
+        "https://image.tmdb.org/t/p/w780/g24rI6vWHVhQ7Y8SxTgxQAvdaIe.jpg",
+        "https://image.tmdb.org/t/p/w780/ksDd0fsASzm0MfKhwRfFM5uUGBy.jpg",
+        "https://image.tmdb.org/t/p/w780/glktIjivZTHIFz2wSeUAyYH46Qi.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1381273"
+    },
+    {
       "id": 1300926,
       "type": "movie",
       "title": "Angry Birds 3: O Filme",
@@ -1008,7 +1060,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
       "overview": "Acompanhe Red em uma aventura inédita que se tornará a mais importante de sua vida. O pássaro mais irritado do mundo terá que lidar com a paternidade ao mesmo tempo em que faz de tudo para salvar o mundo.",
       "tagline": "Uma grande família, uma raiva maior ainda.",
-      "runtime": 96,
+      "runtime": 98,
       "genres": [
         "Aventura",
         "Animação",
@@ -1065,7 +1117,7 @@
       "title": "Jumanji: Mundo Real",
       "release_date": "2027-01-07",
       "poster": "https://image.tmdb.org/t/p/w500/AfkMmf0xkazKDgtFjN0mHcW4DYN.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/a8xudyesPoFALJ7l56MY27MJivu.jpg",
       "overview": "Nossos heróis já escaparam das selvas de Jumanji antes, mas desta vez o jogo vem até nós. Jumanji se liberta do console, liberando o caos em nosso mundo.",
       "tagline": "A aventura invade o mundo real em um jogo final.",
       "runtime": 121,
@@ -1075,7 +1127,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 8.038,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
@@ -1108,65 +1160,15 @@
       "director": "Jake Kasdan",
       "images": [
         "https://image.tmdb.org/t/p/w780/AjyHIOGBwekbtmkvIsdXI1KWoMf.jpg",
+        "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg",
         "https://image.tmdb.org/t/p/w780/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
         "https://image.tmdb.org/t/p/w780/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
         "https://image.tmdb.org/t/p/w780/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
         "https://image.tmdb.org/t/p/w780/y959Geigvoqahys9jBEs05aPLC0.jpg",
         "https://image.tmdb.org/t/p/w780/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg",
-        "https://image.tmdb.org/t/p/w780/sI65LrPqw0w9VYHfWfa0KoO5c1J.jpg",
-        "https://image.tmdb.org/t/p/w780/x1jlepmpLx1omhl7zZHMiA71mzw.jpg"
+        "https://image.tmdb.org/t/p/w780/sI65LrPqw0w9VYHfWfa0KoO5c1J.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1260649"
-    },
-    {
-      "id": 1381273,
-      "type": "movie",
-      "title": "Tigre de Papel",
-      "release_date": "2027-01-07",
-      "poster": "https://image.tmdb.org/t/p/w500/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-      "overview": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de negócio boa demais para ser verdade, os dois se envolvem com o perigoso mundo da máfia russa, e os laços familiares começam a se romper, com consequências que mudam suas vidas para sempre.",
-      "tagline": "",
-      "runtime": 115,
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "vote_average": 7.086,
-      "providers": [],
-      "videos": [
-        {
-          "key": "ALyvcGi7lnE",
-          "name": "Teaser Trailer Legendado",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Adam Driver",
-        "Miles Teller",
-        "Scarlett Johansson",
-        "Gavin Goudey",
-        "Roman Engel",
-        "Cindy Katz",
-        "Yavor Vesselinov",
-        "Victor Ptak"
-      ],
-      "director": "James Gray",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-        "https://image.tmdb.org/t/p/w780/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
-        "https://image.tmdb.org/t/p/w780/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
-        "https://image.tmdb.org/t/p/w780/il3Meg0ooSAuyp556w13XC9lLz4.jpg",
-        "https://image.tmdb.org/t/p/w780/ljTpzs15sHyLqBAd9wVm5QLb28H.jpg",
-        "https://image.tmdb.org/t/p/w780/g24rI6vWHVhQ7Y8SxTgxQAvdaIe.jpg",
-        "https://image.tmdb.org/t/p/w780/ksDd0fsASzm0MfKhwRfFM5uUGBy.jpg",
-        "https://image.tmdb.org/t/p/w780/glktIjivZTHIFz2wSeUAyYH46Qi.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1381273"
     }
   ]
 }
