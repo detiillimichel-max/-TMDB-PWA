@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:53:49.238263+00:00",
+  "updated_at": "2026-12-24T22:55:52.840433+00:00",
   "region": "BR",
   "items": [
     {
@@ -16,7 +16,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.513,
+      "vote_average": 7.511,
       "providers": [],
       "videos": [
         {
@@ -74,7 +74,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.578,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
@@ -178,14 +178,14 @@
       "poster": "https://image.tmdb.org/t/p/w500/yVqtzYkxx8EDEZql4JfBUzCcejq.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
       "overview": "Oito anos após os eventos de “Era uma vez em… Hollywood”, Cliff Booth navega pelo sistema de estúdio em seu novo papel como um arrumador.",
-      "tagline": "",
-      "runtime": 141,
+      "tagline": "Sem um tostão, sem piedade... íntegro.",
+      "runtime": 143,
       "genres": [
         "Thriller",
         "Comédia",
         "Drama"
       ],
-      "vote_average": 7.45,
+      "vote_average": 7.431,
       "providers": [
         {
           "id": 8,
@@ -250,7 +250,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.507,
+      "vote_average": 6.524,
       "providers": [],
       "videos": [
         {
@@ -308,16 +308,7 @@
       ],
       "vote_average": 6.8,
       "providers": [],
-      "videos": [
-        {
-          "key": "ScPCx64PVzA",
-          "name": "Outro Fiasco de Férias 2026 Trailer Oficial Dublado",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
+      "videos": [],
       "cast": [
         "Engin Günaydın",
         "Demet Evgar",
@@ -357,7 +348,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.9,
+      "vote_average": 7.864,
       "providers": [
         {
           "id": 8,
@@ -400,9 +391,9 @@
         "https://image.tmdb.org/t/p/w780/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
         "https://image.tmdb.org/t/p/w780/yDUiFEMdDlnCPR0nA5m965wnET1.jpg",
         "https://image.tmdb.org/t/p/w780/gffUh2PKbBepST6eh7ZAOKpVOhC.jpg",
-        "https://image.tmdb.org/t/p/w780/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
         "https://image.tmdb.org/t/p/w780/xcqo5MSWLk7YP9lJRIfe8NMRzBw.jpg",
-        "https://image.tmdb.org/t/p/w780/u74NowVZ1OrMbinLf8J4GyBUTLk.jpg"
+        "https://image.tmdb.org/t/p/w780/u74NowVZ1OrMbinLf8J4GyBUTLk.jpg",
+        "https://image.tmdb.org/t/p/w780/16Ofd22lSAlOxnKPffIuJiUrBm.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/940009"
     },
@@ -419,7 +410,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.194,
+      "vote_average": 6.209,
       "providers": [
         {
           "id": 8,
@@ -475,7 +466,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.838,
+      "vote_average": 7.8,
       "providers": [
         {
           "id": 8,
@@ -531,16 +522,7 @@
       ],
       "vote_average": 5.2,
       "providers": [],
-      "videos": [
-        {
-          "key": "aVVkuahi28U",
-          "name": "Recep İvedik 8 Bölüm 1: Veresiye | Teaser Fragman | Disney+",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
+      "videos": [],
       "cast": [
         "Şahan Gökbakar",
         "Nurullah Çelebi",
@@ -579,18 +561,9 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.833,
+      "vote_average": 7.8,
       "providers": [],
-      "videos": [
-        {
-          "key": "V-xtsNa5LMw",
-          "name": "BATMAN: A QUEDA DO MORCEGO - PARTE 2: A CRUZADA DO CAVALEIRO (2026) - Trailer Legendado",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
+      "videos": [],
       "cast": [
         "Anson Mount",
         "Michael Mando",
@@ -629,7 +602,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.457,
+      "vote_average": 7.434,
       "providers": [],
       "videos": [
         {
@@ -756,7 +729,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.701,
+      "vote_average": 7.7,
       "providers": [
         {
           "id": 8,
@@ -812,7 +785,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.611,
+      "vote_average": 6.612,
       "providers": [],
       "videos": [
         {
@@ -971,7 +944,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.088,
+      "vote_average": 7.067,
       "providers": [],
       "videos": [
         {
@@ -1082,7 +1055,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 7.7,
+      "vote_average": 7.66,
       "providers": [],
       "videos": [
         {
@@ -1132,13 +1105,13 @@
       "release_date": "2027-01-21",
       "poster": "https://image.tmdb.org/t/p/w500/qAvCgWOCzBGnhHIEkaWBSxhEEEk.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-      "overview": "Uma história arrepiante sobre devoção, danação e o diabo que existe dentro de nós.",
+      "overview": "Na Inglaterra medieval do século XIII, um homem enfrenta uma transformação corporal em lobisomem, lidando com as consequências sobrenaturais e os perigos da época.",
       "tagline": "Devora Toda a Humanidade.",
       "runtime": 120,
       "genres": [
         "Terror"
       ],
-      "vote_average": 7.571,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
