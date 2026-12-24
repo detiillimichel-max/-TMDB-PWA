@@ -1,65 +1,7 @@
 {
-  "updated_at": "2026-12-24T06:05:15.505223+00:00",
+  "updated_at": "2026-12-24T13:53:49.238263+00:00",
   "region": "BR",
   "items": [
-    {
-      "id": 1437511,
-      "type": "movie",
-      "title": "Como Roubar um Banco",
-      "release_date": "2026-11-12",
-      "poster": "https://image.tmdb.org/t/p/w500/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-      "overview": "Um grupo de assaltantes de banco habilidosos transmite seus ousados roubos ao vivo, sem perceber que sua crescente fama viral os colocou na mira de um veterano agente do FBI e de uma brilhante engenheira de software. Mesmo com a dupla se aproximando cada vez mais, a quadrilha ultrapassa todos os limites, arriscando tudo por aquilo em que acredita — e por seu assalto mais ambicioso até então.",
-      "tagline": "Quem rouba quem?",
-      "runtime": 122,
-      "genres": [
-        "Ação",
-        "Crime",
-        "Thriller"
-      ],
-      "vote_average": 6.715,
-      "providers": [],
-      "videos": [
-        {
-          "key": "pGVxbYtsxMQ",
-          "name": "COMO ROUBAR UM BANCO - Trailer Oficial 2 - Dublado",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "95_kJ_De0nQ",
-          "name": "Trailer Oficial Legendado",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Nicholas Hoult",
-        "Zoë Kravitz",
-        "Pete Davidson",
-        "John C. Reilly",
-        "Anna Sawai",
-        "Rhenzy Feliz",
-        "Christian Slater",
-        "Tati Gabrielle"
-      ],
-      "director": "David Leitch",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-        "https://image.tmdb.org/t/p/w780/u38hNQbxvIicUdfrHpqa9puBnA9.jpg",
-        "https://image.tmdb.org/t/p/w780/xghtLO90cQPybH85aw1C3bZ2P3.jpg",
-        "https://image.tmdb.org/t/p/w780/ppewaP6oidexAwweD3P2kk94724.jpg",
-        "https://image.tmdb.org/t/p/w780/vvsK4B4KMYMKfhxmujEGV836iOc.jpg",
-        "https://image.tmdb.org/t/p/w780/bjkIes3i5DWeJ7zMIhG1vd79ncp.jpg",
-        "https://image.tmdb.org/t/p/w780/8PUI613HkvjL4te3M4ZRvOh9H7c.jpg",
-        "https://image.tmdb.org/t/p/w780/8n8IiMO96sdB6sFfL0WyfRXsdJc.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1437511"
-    },
     {
       "id": 1567605,
       "type": "movie",
@@ -74,7 +16,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.495,
+      "vote_average": 7.513,
       "providers": [],
       "videos": [
         {
@@ -132,7 +74,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.583,
+      "vote_average": 7.578,
       "providers": [],
       "videos": [
         {
@@ -200,7 +142,16 @@
       ],
       "vote_average": 7.3,
       "providers": [],
-      "videos": [],
+      "videos": [
+        {
+          "key": "jcjFmshYZ2Y",
+          "name": "ตัวอย่างสุดท้าย ‘คุณยายวรนาฏ’ | Official Trailer",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
       "cast": [
         "ดาวิกา โฮร์เน่",
         "ธิติยา จิระพรศิลป์",
@@ -224,7 +175,7 @@
       "type": "movie",
       "title": "As Novas Desventuras de Cliff Booth",
       "release_date": "2026-11-25",
-      "poster": "https://image.tmdb.org/t/p/w500/a4iq22ikbcICABQEvPbbABvI5Rf.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/yVqtzYkxx8EDEZql4JfBUzCcejq.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
       "overview": "Oito anos após os eventos de “Era uma vez em… Hollywood”, Cliff Booth navega pelo sistema de estúdio em seu novo papel como um arrumador.",
       "tagline": "",
@@ -234,8 +185,14 @@
         "Comédia",
         "Drama"
       ],
-      "vote_average": 7.584,
-      "providers": [],
+      "vote_average": 7.45,
+      "providers": [
+        {
+          "id": 8,
+          "name": "Netflix",
+          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+        }
+      ],
       "videos": [
         {
           "key": "uCDRRKs3Ji0",
@@ -272,70 +229,10 @@
         "https://image.tmdb.org/t/p/w780/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
         "https://image.tmdb.org/t/p/w780/9pqKz05V2l2ALgyk6JFa3tbfbCX.jpg",
         "https://image.tmdb.org/t/p/w780/id1SDdjQADpVrfg2rlK0Zjyzdkg.jpg",
-        "https://image.tmdb.org/t/p/w780/ioQN22tPEqyZLYNULo0eCpnCjBG.jpg",
-        "https://image.tmdb.org/t/p/w780/iBUJCLN4UqdhchG4N2NQDegwYoF.jpg"
+        "https://image.tmdb.org/t/p/w780/sPzMGRzJTKqrzCNXLqYK4rViqcf.jpg",
+        "https://image.tmdb.org/t/p/w780/ioQN22tPEqyZLYNULo0eCpnCjBG.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1457866"
-    },
-    {
-      "id": 1538497,
-      "type": "movie",
-      "title": "Enfeitiçadas: Bem-vindos a Hexe",
-      "release_date": "2026-11-26",
-      "poster": "https://image.tmdb.org/t/p/w500/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "overview": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser poderes mágicos, transformando suas vidas e revelando um reino mágico oculto.",
-      "tagline": "Algo está acontecendo com Billie...",
-      "runtime": 103,
-      "genres": [
-        "Animação",
-        "Aventura",
-        "Fantasia",
-        "Família",
-        "Comédia"
-      ],
-      "vote_average": 6.485,
-      "providers": [],
-      "videos": [
-        {
-          "key": "sAF5_P0PmoU",
-          "name": "Enfeitiçadas: Bem-vindos a Hexe | Trailer 2 Oficial Dublado",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "DuWWbVJ9hJk",
-          "name": "Enfeitiçadas: Bem-vindos a Hexe | Trailer Oficial Dublado",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Hailee Steinfeld",
-        "Rashida Jones",
-        "Jodie Foster",
-        "Walton Goggins",
-        "Henry Winkler",
-        "Dan Stevens",
-        "Brett Gelman",
-        "Tracey Ullman"
-      ],
-      "director": "Jason Hand",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/gZfQ5bhbxUnsaURCiIsiCHrRtmX.jpg",
-        "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-        "https://image.tmdb.org/t/p/w780/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
-        "https://image.tmdb.org/t/p/w780/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
-        "https://image.tmdb.org/t/p/w780/puDfHwpfqqfl8GRvEzUeSLwGTYm.jpg",
-        "https://image.tmdb.org/t/p/w780/nRUAjtySZPGurYv5se3R9pqDwWr.jpg",
-        "https://image.tmdb.org/t/p/w780/knWBvmuPveXqeypjMdKFsYblg7I.jpg",
-        "https://image.tmdb.org/t/p/w780/99gpEPypf5rwpJ5dRa10fgBirQS.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1538497"
     },
     {
       "id": 1137888,
@@ -411,7 +308,16 @@
       ],
       "vote_average": 6.8,
       "providers": [],
-      "videos": [],
+      "videos": [
+        {
+          "key": "ScPCx64PVzA",
+          "name": "Outro Fiasco de Férias 2026 Trailer Oficial Dublado",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
       "cast": [
         "Engin Günaydın",
         "Demet Evgar",
@@ -451,7 +357,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.868,
+      "vote_average": 7.9,
       "providers": [
         {
           "id": 8,
@@ -569,7 +475,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.857,
+      "vote_average": 7.838,
       "providers": [
         {
           "id": 8,
@@ -625,7 +531,16 @@
       ],
       "vote_average": 5.2,
       "providers": [],
-      "videos": [],
+      "videos": [
+        {
+          "key": "aVVkuahi28U",
+          "name": "Recep İvedik 8 Bölüm 1: Veresiye | Teaser Fragman | Disney+",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
       "cast": [
         "Şahan Gökbakar",
         "Nurullah Çelebi",
@@ -714,7 +629,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.5,
+      "vote_average": 7.457,
       "providers": [],
       "videos": [
         {
@@ -897,7 +812,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.6,
+      "vote_average": 6.611,
       "providers": [],
       "videos": [
         {
@@ -989,6 +904,59 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1003596"
     },
     {
+      "id": 1620334,
+      "type": "movie",
+      "title": "Dando o Troco",
+      "release_date": "2026-12-23",
+      "poster": "https://image.tmdb.org/t/p/w500/7RnXB04o8NfDJZ2ShyWuncGIpvQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
+      "overview": "Uma esposa forma uma aliança com a ex-amante do marido, transformando a vingança de ambas em uma jornada caótica e comovente rumo à amizade e à autoaceitação.",
+      "tagline": "",
+      "runtime": 97,
+      "genres": [
+        "Comédia",
+        "Thriller",
+        "Crime"
+      ],
+      "vote_average": 5.5,
+      "providers": [
+        {
+          "id": 8,
+          "name": "Netflix",
+          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+        }
+      ],
+      "videos": [
+        {
+          "key": "PgdsUrw_9f0",
+          "name": "O Troco 1999 Trailer Oficial Legendado",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
+      "cast": [
+        "Vanessa Aleksander",
+        "Izabela Kuna",
+        "Michał Żebrowski",
+        "Stanisław Linowski",
+        "Zuzanna Lit",
+        "Dawid Ptak",
+        "Zbigniew Zamachowski",
+        "Filip Gurłacz"
+      ],
+      "director": "Kalina Alabrudzińska",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
+        "https://image.tmdb.org/t/p/w780/ykoBM2aDAdtARmsXEtJasqjLK2u.jpg",
+        "https://image.tmdb.org/t/p/w780/xQy3srugDG3sN40657wodeZ5wL2.jpg",
+        "https://image.tmdb.org/t/p/w780/53RTa8afrcrUmfpuEpEHoKNnRak.jpg",
+        "https://image.tmdb.org/t/p/w780/aClHZZJn5cRctqgNxya681wbvxu.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1620334"
+    },
+    {
       "id": 1381273,
       "type": "movie",
       "title": "Tigre de Papel",
@@ -1003,7 +971,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.068,
+      "vote_average": 7.088,
       "providers": [],
       "videos": [
         {
@@ -1114,7 +1082,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.7,
       "providers": [],
       "videos": [
         {
@@ -1156,6 +1124,62 @@
         "https://image.tmdb.org/t/p/w780/sI65LrPqw0w9VYHfWfa0KoO5c1J.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1260649"
+    },
+    {
+      "id": 1421903,
+      "type": "movie",
+      "title": "Lobis-Homem",
+      "release_date": "2027-01-21",
+      "poster": "https://image.tmdb.org/t/p/w500/qAvCgWOCzBGnhHIEkaWBSxhEEEk.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+      "overview": "Uma história arrepiante sobre devoção, danação e o diabo que existe dentro de nós.",
+      "tagline": "Devora Toda a Humanidade.",
+      "runtime": 120,
+      "genres": [
+        "Terror"
+      ],
+      "vote_average": 7.571,
+      "providers": [],
+      "videos": [
+        {
+          "key": "i2GfQx6Tszc",
+          "name": "Lobis-Homem | Trailer 2 Oficial Dublado - HD",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "gKokBpsP_ug",
+          "name": "Trailer 1 Oficial Legendado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Aaron Taylor-Johnson",
+        "Lily-Rose Depp",
+        "Willem Dafoe",
+        "Vidal Arzoni",
+        "Bodhi Rae Breathnach",
+        "Ralph Ineson",
+        "Ned Dennehy",
+        "Jack Morris"
+      ],
+      "director": "Robert Eggers",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+        "https://image.tmdb.org/t/p/w780/rLoTnEUmQOuT4Kt7BiqQfhjsMUd.jpg",
+        "https://image.tmdb.org/t/p/w780/mHNkIXZsEUHrEHhn9UOJbuedE7a.jpg",
+        "https://image.tmdb.org/t/p/w780/uE8hkVemHF0pd8D0bKRPQ5xg7AC.jpg",
+        "https://image.tmdb.org/t/p/w780/76XsCUNn7ZeHW0fOqSMkcG3Dgc9.jpg",
+        "https://image.tmdb.org/t/p/w780/sasrHm7U7z037RygKADnzRozbEa.jpg",
+        "https://image.tmdb.org/t/p/w780/f7NddkD3s2HpCs7qSYIQj5Rz3pM.jpg",
+        "https://image.tmdb.org/t/p/w780/6TAvFRtSZQpM0ey3mEgTdY5ibxZ.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1421903"
     }
   ]
 }
