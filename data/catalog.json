@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:56:56.924174+00:00",
+  "updated_at": "2026-12-24T06:05:15.505223+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Crime",
         "Thriller"
       ],
-      "vote_average": 6.709,
+      "vote_average": 6.715,
       "providers": [],
       "videos": [
         {
@@ -74,7 +74,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.5,
+      "vote_average": 7.495,
       "providers": [],
       "videos": [
         {
@@ -132,7 +132,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.58,
+      "vote_average": 7.583,
       "providers": [],
       "videos": [
         {
@@ -200,16 +200,7 @@
       ],
       "vote_average": 7.3,
       "providers": [],
-      "videos": [
-        {
-          "key": "jcjFmshYZ2Y",
-          "name": "ตัวอย่างสุดท้าย ‘คุณยายวรนาฏ’ | Official Trailer",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
+      "videos": [],
       "cast": [
         "ดาวิกา โฮร์เน่",
         "ธิติยา จิระพรศิลป์",
@@ -227,6 +218,64 @@
         "https://image.tmdb.org/t/p/w780/s0DXF26hOFyP4TXHih9EzHnIECg.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1480276"
+    },
+    {
+      "id": 1457866,
+      "type": "movie",
+      "title": "As Novas Desventuras de Cliff Booth",
+      "release_date": "2026-11-25",
+      "poster": "https://image.tmdb.org/t/p/w500/a4iq22ikbcICABQEvPbbABvI5Rf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "overview": "Oito anos após os eventos de “Era uma vez em… Hollywood”, Cliff Booth navega pelo sistema de estúdio em seu novo papel como um arrumador.",
+      "tagline": "",
+      "runtime": 141,
+      "genres": [
+        "Thriller",
+        "Comédia",
+        "Drama"
+      ],
+      "vote_average": 7.584,
+      "providers": [],
+      "videos": [
+        {
+          "key": "uCDRRKs3Ji0",
+          "name": "As Novas Desventuras de Cliff Booth | Trailer oficial 2 | Netflix",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "FSffvoEZZNE",
+          "name": "Trailer Oficial",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Brad Pitt",
+        "Elizabeth Debicki",
+        "Scott Caan",
+        "Yahya Abdul-Mateen II",
+        "Carla Gugino",
+        "Peter Weller",
+        "Matt Groove",
+        "JB Tadena"
+      ],
+      "director": "David Fincher",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+        "https://image.tmdb.org/t/p/w780/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+        "https://image.tmdb.org/t/p/w780/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
+        "https://image.tmdb.org/t/p/w780/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
+        "https://image.tmdb.org/t/p/w780/9pqKz05V2l2ALgyk6JFa3tbfbCX.jpg",
+        "https://image.tmdb.org/t/p/w780/id1SDdjQADpVrfg2rlK0Zjyzdkg.jpg",
+        "https://image.tmdb.org/t/p/w780/ioQN22tPEqyZLYNULo0eCpnCjBG.jpg",
+        "https://image.tmdb.org/t/p/w780/iBUJCLN4UqdhchG4N2NQDegwYoF.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1457866"
     },
     {
       "id": 1538497,
@@ -289,50 +338,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1538497"
     },
     {
-      "id": 1653298,
-      "type": "movie",
-      "title": "ประเสริฐ",
-      "release_date": "2026-11-26",
-      "poster": "https://image.tmdb.org/t/p/w500/3fBaPL34Ny8ajcA4UESrg670hgB.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/3xuYPJ9y8lYc7W0J5x5Np1rCrmM.jpg",
-      "overview": "Sinopse não disponível.",
-      "tagline": "",
-      "runtime": 150,
-      "genres": [
-        "Ação",
-        "Drama",
-        "Crime",
-        "Comédia"
-      ],
-      "vote_average": 2.0,
-      "providers": [],
-      "videos": [
-        {
-          "key": "hxGmJA_x7c8",
-          "name": "พี่หน่วง ปะทะ มือปืน | ชวนคุยตัวอย่าง &quot;ประเสริฐ&quot; - Official Trailer | [&quot;หนัง&quot; ทอด PODCAST]",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
-      "cast": [
-        "กรรชัย กำเนิดพลอย",
-        "ศุกลวัฒน์ คณารศ",
-        "ภพธร สุนทรญาณกิจ",
-        "Chayanan Manomaisantiphap",
-        "Apichai Tragoolpadetgrai",
-        "อริย์ธัช พลตาล",
-        "นันทวุฒิ บุญรับทรัพย์",
-        "นครินทร์ จรูญวิทยา"
-      ],
-      "director": "ก้องเกียรติ โขมศิริ",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/3xuYPJ9y8lYc7W0J5x5Np1rCrmM.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1653298"
-    },
-    {
       "id": 1137888,
       "type": "movie",
       "title": "Missão Resgate de Natal",
@@ -348,7 +353,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.509,
+      "vote_average": 6.507,
       "providers": [],
       "videos": [
         {
@@ -406,16 +411,7 @@
       ],
       "vote_average": 6.8,
       "providers": [],
-      "videos": [
-        {
-          "key": "ZdeVka67V0Y",
-          "name": "The Fight Before Christmas (2026) - Official Trailer | VMI Worldwide",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
+      "videos": [],
       "cast": [
         "Engin Günaydın",
         "Demet Evgar",
@@ -455,7 +451,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.864,
+      "vote_average": 7.868,
       "providers": [
         {
           "id": 8,
@@ -517,7 +513,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.18,
+      "vote_average": 6.194,
       "providers": [
         {
           "id": 8,
@@ -573,7 +569,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.859,
+      "vote_average": 7.857,
       "providers": [
         {
           "id": 8,
@@ -627,18 +623,9 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 5.1,
+      "vote_average": 5.2,
       "providers": [],
-      "videos": [
-        {
-          "key": "NZkFn5JZjPU",
-          "name": "Recep İvedik 8 Bölüm 1: Veresiye | Teaser Fragman | Disney+",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
+      "videos": [],
       "cast": [
         "Şahan Gökbakar",
         "Nurullah Çelebi",
@@ -677,7 +664,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.9,
+      "vote_average": 7.833,
       "providers": [],
       "videos": [
         {
@@ -854,7 +841,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.688,
+      "vote_average": 7.701,
       "providers": [
         {
           "id": 8,
@@ -1016,7 +1003,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.1,
+      "vote_average": 7.068,
       "providers": [],
       "videos": [
         {
