@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:55:52.840433+00:00",
+  "updated_at": "2026-12-25T06:00:09.602054+00:00",
   "region": "BR",
   "items": [
     {
@@ -16,7 +16,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.511,
+      "vote_average": 7.506,
       "providers": [],
       "videos": [
         {
@@ -74,7 +74,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.58,
       "providers": [],
       "videos": [
         {
@@ -142,16 +142,7 @@
       ],
       "vote_average": 7.3,
       "providers": [],
-      "videos": [
-        {
-          "key": "jcjFmshYZ2Y",
-          "name": "ตัวอย่างสุดท้าย ‘คุณยายวรนาฏ’ | Official Trailer",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
+      "videos": [],
       "cast": [
         "ดาวิกา โฮร์เน่",
         "ธิติยา จิระพรศิลป์",
@@ -181,11 +172,11 @@
       "tagline": "Sem um tostão, sem piedade... íntegro.",
       "runtime": 143,
       "genres": [
-        "Thriller",
         "Comédia",
-        "Drama"
+        "Drama",
+        "Crime"
       ],
-      "vote_average": 7.431,
+      "vote_average": 7.397,
       "providers": [
         {
           "id": 8,
@@ -348,7 +339,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.864,
+      "vote_average": 7.86,
       "providers": [
         {
           "id": 8,
@@ -392,8 +383,8 @@
         "https://image.tmdb.org/t/p/w780/yDUiFEMdDlnCPR0nA5m965wnET1.jpg",
         "https://image.tmdb.org/t/p/w780/gffUh2PKbBepST6eh7ZAOKpVOhC.jpg",
         "https://image.tmdb.org/t/p/w780/xcqo5MSWLk7YP9lJRIfe8NMRzBw.jpg",
-        "https://image.tmdb.org/t/p/w780/u74NowVZ1OrMbinLf8J4GyBUTLk.jpg",
-        "https://image.tmdb.org/t/p/w780/16Ofd22lSAlOxnKPffIuJiUrBm.jpg"
+        "https://image.tmdb.org/t/p/w780/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
+        "https://image.tmdb.org/t/p/w780/u74NowVZ1OrMbinLf8J4GyBUTLk.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/940009"
     },
@@ -410,7 +401,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.209,
+      "vote_average": 6.185,
       "providers": [
         {
           "id": 8,
@@ -466,7 +457,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.8,
+      "vote_average": 7.821,
       "providers": [
         {
           "id": 8,
@@ -602,7 +593,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.434,
+      "vote_average": 7.4,
       "providers": [],
       "videos": [
         {
@@ -717,60 +708,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1417487"
     },
     {
-      "id": 1559982,
-      "type": "movie",
-      "title": "Uma Pitada de Açúcar",
-      "release_date": "2026-12-16",
-      "poster": "https://image.tmdb.org/t/p/w500/42DuIn8shpyDx7DPB2G7szHJG0w.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
-      "overview": "A vida de uma dona de uma padaria de Chicago dá uma reviravolta extraordinária quando uma revelação misteriosa a leva a uma jornada de redenção, forçando-a a confrontar seu passado e abraçar novas possibilidades.",
-      "tagline": "",
-      "runtime": 99,
-      "genres": [
-        "Drama"
-      ],
-      "vote_average": 7.7,
-      "providers": [
-        {
-          "id": 8,
-          "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-        }
-      ],
-      "videos": [
-        {
-          "key": "MzNh8bTjHBA",
-          "name": "Uma Pitada de Açúcar | Trailer oficial | Netflix",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Taraji P. Henson",
-        "Joey Bada$$",
-        "Aunjanue Ellis-Taylor",
-        "Russell Hornsby",
-        "Tasha Smith",
-        "DeVon Franklin",
-        "Alexis Louder",
-        "Semaj Prather"
-      ],
-      "director": "Tasha Smith",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
-        "https://image.tmdb.org/t/p/w780/pYTJdpmmRNyLTGRPMNfA2SZIOjj.jpg",
-        "https://image.tmdb.org/t/p/w780/wFFCbj1itSljjOaihjIMlctv17I.jpg",
-        "https://image.tmdb.org/t/p/w780/wpRe1yOuELFaheSebVRE87VcOGB.jpg",
-        "https://image.tmdb.org/t/p/w780/udsSLLWYnUclDLMo3BrEtXxfdkG.jpg",
-        "https://image.tmdb.org/t/p/w780/9AFPyKcdrkZVnTTgbs3EnBVoGKq.jpg",
-        "https://image.tmdb.org/t/p/w780/7NM08fEdbzIlWaRwACwy71bYgAt.jpg",
-        "https://image.tmdb.org/t/p/w780/5wo2yTQJJAQ2y0V5AyoqEPYDWIy.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1559982"
-    },
-    {
       "id": 1003596,
       "type": "movie",
       "title": "Vingadores: Doutor Destino",
@@ -785,7 +722,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.612,
+      "vote_average": 6.613,
       "providers": [],
       "videos": [
         {
@@ -891,7 +828,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 5.5,
+      "vote_average": 4.0,
       "providers": [
         {
           "id": 8,
@@ -899,16 +836,7 @@
           "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
         }
       ],
-      "videos": [
-        {
-          "key": "PgdsUrw_9f0",
-          "name": "O Troco 1999 Trailer Oficial Legendado",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
+      "videos": [],
       "cast": [
         "Vanessa Aleksander",
         "Izabela Kuna",
@@ -928,6 +856,55 @@
         "https://image.tmdb.org/t/p/w780/aClHZZJn5cRctqgNxya681wbvxu.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1620334"
+    },
+    {
+      "id": 1145110,
+      "type": "movie",
+      "title": "किंग",
+      "release_date": "2026-12-23",
+      "poster": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg",
+      "overview": "Sinopse não disponível.",
+      "tagline": "",
+      "runtime": 197,
+      "genres": [
+        "Ação",
+        "Thriller"
+      ],
+      "vote_average": 7.3,
+      "providers": [],
+      "videos": [
+        {
+          "key": "Q8GhNKatgD8",
+          "name": "KING Official Trailer | Shah Rukh Khan | Releasing 24 December 2026",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
+      "cast": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "अभिषेक बच्चन",
+        "रानी मुखर्जी",
+        "अनिल कपूर",
+        "Jaideep Ahlawat",
+        "Raghav Juyal"
+      ],
+      "director": "Siddharth Anand",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/tInyP783MTHruydmJMSo7mfag1U.jpg",
+        "https://image.tmdb.org/t/p/w780/rgfZlNvLS3aDN5h30X6QqYggkDx.jpg",
+        "https://image.tmdb.org/t/p/w780/7Jb2BipPiZ2wdfXlIfWYVVY4fRe.jpg",
+        "https://image.tmdb.org/t/p/w780/yTyJQ9bSl9hq2QFd9vpOtzi5H7r.jpg",
+        "https://image.tmdb.org/t/p/w780/8ryrJNAQhzlmT5zYn49FlZ5q8iD.jpg",
+        "https://image.tmdb.org/t/p/w780/fpuW1P1myNIM4uRfyfgS8JEfLbi.jpg",
+        "https://image.tmdb.org/t/p/w780/4XwP2LfaO8Nk00yXqhVeEZOixBP.jpg",
+        "https://image.tmdb.org/t/p/w780/JiyZHUJ3svc7hz8JZYvHXfp5Yy.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1145110"
     },
     {
       "id": 1381273,
@@ -996,7 +973,7 @@
         "Família",
         "Ficção científica"
       ],
-      "vote_average": 6.4,
+      "vote_average": 7.0,
       "providers": [],
       "videos": [
         {
@@ -1055,7 +1032,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 7.66,
+      "vote_average": 7.685,
       "providers": [],
       "videos": [
         {
