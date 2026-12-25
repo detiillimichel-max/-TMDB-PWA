@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:00:09.602054+00:00",
+  "updated_at": "2026-12-25T13:47:31.406528+00:00",
   "region": "BR",
   "items": [
     {
@@ -16,7 +16,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.506,
+      "vote_average": 7.521,
       "providers": [],
       "videos": [
         {
@@ -74,7 +74,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.58,
+      "vote_average": 7.583,
       "providers": [],
       "videos": [
         {
@@ -142,7 +142,16 @@
       ],
       "vote_average": 7.3,
       "providers": [],
-      "videos": [],
+      "videos": [
+        {
+          "key": "jcjFmshYZ2Y",
+          "name": "ตัวอย่างสุดท้าย ‘คุณยายวรนาฏ’ | Official Trailer",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
       "cast": [
         "ดาวิกา โฮร์เน่",
         "ธิติยา จิระพรศิลป์",
@@ -176,7 +185,7 @@
         "Drama",
         "Crime"
       ],
-      "vote_average": 7.397,
+      "vote_average": 7.417,
       "providers": [
         {
           "id": 8,
@@ -241,7 +250,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.524,
+      "vote_average": 6.507,
       "providers": [],
       "videos": [
         {
@@ -299,7 +308,16 @@
       ],
       "vote_average": 6.8,
       "providers": [],
-      "videos": [],
+      "videos": [
+        {
+          "key": "ZdeVka67V0Y",
+          "name": "The Fight Before Christmas (2026) - Official Trailer | VMI Worldwide",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
       "cast": [
         "Engin Günaydın",
         "Demet Evgar",
@@ -339,7 +357,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.86,
+      "vote_average": 7.861,
       "providers": [
         {
           "id": 8,
@@ -401,7 +419,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.185,
+      "vote_average": 6.2,
       "providers": [
         {
           "id": 8,
@@ -457,7 +475,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.821,
+      "vote_average": 7.815,
       "providers": [
         {
           "id": 8,
@@ -513,7 +531,16 @@
       ],
       "vote_average": 5.2,
       "providers": [],
-      "videos": [],
+      "videos": [
+        {
+          "key": "NZkFn5JZjPU",
+          "name": "Recep İvedik 8 Bölüm 1: Veresiye | Teaser Fragman | Disney+",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
       "cast": [
         "Şahan Gökbakar",
         "Nurullah Çelebi",
@@ -552,9 +579,18 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.8,
+      "vote_average": 7.809,
       "providers": [],
-      "videos": [],
+      "videos": [
+        {
+          "key": "V-xtsNa5LMw",
+          "name": "BATMAN: A QUEDA DO MORCEGO - PARTE 2: A CRUZADA DO CAVALEIRO (2026) - Trailer Legendado",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
       "cast": [
         "Anson Mount",
         "Michael Mando",
@@ -593,7 +629,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.44,
       "providers": [],
       "videos": [
         {
@@ -722,7 +758,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.613,
+      "vote_average": 6.6,
       "providers": [],
       "videos": [
         {
@@ -836,7 +872,16 @@
           "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
         }
       ],
-      "videos": [],
+      "videos": [
+        {
+          "key": "WmPomHPYsII",
+          "name": "Os Farofeiros 3 | Trailer Oficial",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
       "cast": [
         "Vanessa Aleksander",
         "Izabela Kuna",
@@ -871,7 +916,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 7.3,
+      "vote_average": 7.0,
       "providers": [],
       "videos": [
         {
@@ -887,11 +932,11 @@
         "Shah Rukh Khan",
         "Suhana Khan",
         "Deepika Padukone",
-        "अभिषेक बच्चन",
-        "रानी मुखर्जी",
         "अनिल कपूर",
-        "Jaideep Ahlawat",
-        "Raghav Juyal"
+        "Jackie Shroff",
+        "करीना कपूर खान",
+        "अभिषेक बच्चन",
+        "रानी मुखर्जी"
       ],
       "director": "Siddharth Anand",
       "images": [
@@ -921,7 +966,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.067,
+      "vote_average": 7.1,
       "providers": [],
       "videos": [
         {
@@ -1032,7 +1077,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 7.685,
+      "vote_average": 7.768,
       "providers": [],
       "videos": [
         {
