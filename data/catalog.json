@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:47:31.406528+00:00",
+  "updated_at": "2026-12-25T22:55:55.321199+00:00",
   "region": "BR",
   "items": [
     {
@@ -16,7 +16,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.521,
+      "vote_average": 7.532,
       "providers": [],
       "videos": [
         {
@@ -185,7 +185,7 @@
         "Drama",
         "Crime"
       ],
-      "vote_average": 7.417,
+      "vote_average": 7.404,
       "providers": [
         {
           "id": 8,
@@ -230,7 +230,7 @@
         "https://image.tmdb.org/t/p/w780/9pqKz05V2l2ALgyk6JFa3tbfbCX.jpg",
         "https://image.tmdb.org/t/p/w780/id1SDdjQADpVrfg2rlK0Zjyzdkg.jpg",
         "https://image.tmdb.org/t/p/w780/sPzMGRzJTKqrzCNXLqYK4rViqcf.jpg",
-        "https://image.tmdb.org/t/p/w780/ioQN22tPEqyZLYNULo0eCpnCjBG.jpg"
+        "https://image.tmdb.org/t/p/w780/7C5r61yp3OQT65QpAM2k41X1JKc.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1457866"
     },
@@ -250,7 +250,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.507,
+      "vote_average": 6.493,
       "providers": [],
       "videos": [
         {
@@ -310,8 +310,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "ZdeVka67V0Y",
-          "name": "The Fight Before Christmas (2026) - Official Trailer | VMI Worldwide",
+          "key": "ScPCx64PVzA",
+          "name": "Outro Fiasco de Férias 2026 Trailer Oficial Dublado",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -357,7 +357,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.861,
+      "vote_average": 7.887,
       "providers": [
         {
           "id": 8,
@@ -419,7 +419,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.2,
+      "vote_average": 6.211,
       "providers": [
         {
           "id": 8,
@@ -475,7 +475,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.815,
+      "vote_average": 7.82,
       "providers": [
         {
           "id": 8,
@@ -629,7 +629,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.44,
+      "vote_average": 7.445,
       "providers": [],
       "videos": [
         {
@@ -758,7 +758,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.6,
+      "vote_average": 6.608,
       "providers": [],
       "videos": [
         {
@@ -864,7 +864,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 4.0,
+      "vote_average": 4.667,
       "providers": [
         {
           "id": 8,
@@ -874,8 +874,8 @@
       ],
       "videos": [
         {
-          "key": "WmPomHPYsII",
-          "name": "Os Farofeiros 3 | Trailer Oficial",
+          "key": "PdeDAAwG1II",
+          "name": "Dando o Troco 2026 Trailer Oficial Dublado",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -916,7 +916,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 7.0,
+      "vote_average": 7.2,
       "providers": [],
       "videos": [
         {
@@ -938,7 +938,7 @@
         "अभिषेक बच्चन",
         "रानी मुखर्जी"
       ],
-      "director": "Siddharth Anand",
+      "director": "सिद्धार्थ आनंद",
       "images": [
         "https://image.tmdb.org/t/p/w780/tInyP783MTHruydmJMSo7mfag1U.jpg",
         "https://image.tmdb.org/t/p/w780/rgfZlNvLS3aDN5h30X6QqYggkDx.jpg",
@@ -966,7 +966,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.1,
+      "vote_average": 7.056,
       "providers": [],
       "videos": [
         {
@@ -1018,7 +1018,7 @@
         "Família",
         "Ficção científica"
       ],
-      "vote_average": 7.0,
+      "vote_average": 7.4,
       "providers": [],
       "videos": [
         {
@@ -1077,7 +1077,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 7.768,
+      "vote_average": 8.103,
       "providers": [],
       "videos": [
         {
@@ -1133,7 +1133,7 @@
       "genres": [
         "Terror"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.538,
       "providers": [],
       "videos": [
         {
@@ -1155,13 +1155,13 @@
       ],
       "cast": [
         "Aaron Taylor-Johnson",
-        "Lily-Rose Depp",
         "Willem Dafoe",
-        "Vidal Arzoni",
-        "Bodhi Rae Breathnach",
+        "Lily-Rose Depp",
         "Ralph Ineson",
         "Ned Dennehy",
-        "Jack Morris"
+        "Jack Morris",
+        "Bodhi Rae Breathnach",
+        "Hector Byker"
       ],
       "director": "Robert Eggers",
       "images": [
