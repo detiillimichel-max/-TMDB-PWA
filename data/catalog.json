@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:53:47.327637+00:00",
+  "updated_at": "2026-12-26T13:04:20.648193+00:00",
   "region": "BR",
   "items": [
     {
@@ -16,7 +16,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.532,
+      "vote_average": 7.533,
       "providers": [],
       "videos": [
         {
@@ -74,7 +74,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.583,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
@@ -140,7 +140,7 @@
         "Thriller",
         "Mistério"
       ],
-      "vote_average": 7.3,
+      "vote_average": 8.0,
       "providers": [],
       "videos": [
         {
@@ -185,7 +185,7 @@
         "Drama",
         "Crime"
       ],
-      "vote_average": 7.398,
+      "vote_average": 7.434,
       "providers": [
         {
           "id": 8,
@@ -357,7 +357,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.88,
+      "vote_average": 7.895,
       "providers": [
         {
           "id": 8,
@@ -419,7 +419,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.21,
+      "vote_average": 6.211,
       "providers": [
         {
           "id": 8,
@@ -475,7 +475,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.815,
+      "vote_average": 7.801,
       "providers": [
         {
           "id": 8,
@@ -629,7 +629,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.444,
       "providers": [],
       "videos": [
         {
@@ -689,20 +689,19 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1170608"
     },
     {
-      "id": 1417487,
+      "id": 1559982,
       "type": "movie",
-      "title": "Roubo pelos Mares 2",
+      "title": "Uma Pitada de Açúcar",
       "release_date": "2026-12-16",
-      "poster": "https://image.tmdb.org/t/p/w500/11zuOARMlyXJahBbRFSX93rPdMz.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
-      "overview": "Um cruzeiro de luxo, uma coroa inestimável e piratas à espreita. Envolvida em mais um assalto perigoso, Neha Grover precisa enganar rivais implacáveis para sobreviver à viagem.",
+      "poster": "https://image.tmdb.org/t/p/w500/42DuIn8shpyDx7DPB2G7szHJG0w.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+      "overview": "A vida de uma dona de uma padaria de Chicago dá uma reviravolta extraordinária quando uma revelação misteriosa a leva a uma jornada de redenção, forçando-a a confrontar seu passado e abraçar novas possibilidades.",
       "tagline": "",
-      "runtime": 113,
+      "runtime": 99,
       "genres": [
-        "Ação",
         "Drama"
       ],
-      "vote_average": 4.4,
+      "vote_average": 7.728,
       "providers": [
         {
           "id": 8,
@@ -712,36 +711,36 @@
       ],
       "videos": [
         {
-          "key": "x7fRi2jHqv4",
-          "name": "Roubo Pelos Mares 2 l 2026 l Trailer Oficial Dublado",
+          "key": "MzNh8bTjHBA",
+          "name": "Uma Pitada de Açúcar | Trailer oficial | Netflix",
           "type": "Trailer",
-          "official": false,
+          "official": true,
           "site": "YouTube",
           "source": "tmdb"
         }
       ],
       "cast": [
-        "Yami Gautam Dhar",
-        "Sunny Kaushal",
-        "Shreya Chaudhary",
-        "Sharad Kelkar",
-        "Indraneil Sengupta",
-        "Shruti Pandey",
-        "Mark Bennington",
-        "Dhanisha Bhavsar"
+        "Taraji P. Henson",
+        "Joey Bada$$",
+        "Aunjanue Ellis-Taylor",
+        "Russell Hornsby",
+        "Tasha Smith",
+        "DeVon Franklin",
+        "Alexis Louder",
+        "Semaj Prather"
       ],
-      "director": "Ajay Singh",
+      "director": "Tasha Smith",
       "images": [
-        "https://image.tmdb.org/t/p/w780/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
-        "https://image.tmdb.org/t/p/w780/sboZCmdRo0Mtq6JS3ahA4N9BUG0.jpg",
-        "https://image.tmdb.org/t/p/w780/cGUM9jt6bGW5EJX0Ce4J6h8La8D.jpg",
-        "https://image.tmdb.org/t/p/w780/rFLYKMs6noj5z7NeHJsE4oHaF73.jpg",
-        "https://image.tmdb.org/t/p/w780/m3qhYSBHhXbHnHcqn3sO4pHw8Rb.jpg",
-        "https://image.tmdb.org/t/p/w780/50yWYJ4yRZhTzFmaMtdEpjofduk.jpg",
-        "https://image.tmdb.org/t/p/w780/zlZPQlLNAgEnKQ8s7IwjoFFbgEl.jpg",
-        "https://image.tmdb.org/t/p/w780/3YYXJzatFN8cb3JtO5orMy40LtZ.jpg"
+        "https://image.tmdb.org/t/p/w780/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+        "https://image.tmdb.org/t/p/w780/pYTJdpmmRNyLTGRPMNfA2SZIOjj.jpg",
+        "https://image.tmdb.org/t/p/w780/wFFCbj1itSljjOaihjIMlctv17I.jpg",
+        "https://image.tmdb.org/t/p/w780/wpRe1yOuELFaheSebVRE87VcOGB.jpg",
+        "https://image.tmdb.org/t/p/w780/udsSLLWYnUclDLMo3BrEtXxfdkG.jpg",
+        "https://image.tmdb.org/t/p/w780/9AFPyKcdrkZVnTTgbs3EnBVoGKq.jpg",
+        "https://image.tmdb.org/t/p/w780/7NM08fEdbzIlWaRwACwy71bYgAt.jpg",
+        "https://image.tmdb.org/t/p/w780/5wo2yTQJJAQ2y0V5AyoqEPYDWIy.jpg"
       ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1417487"
+      "tmdb_url": "https://www.themoviedb.org/movie/1559982"
     },
     {
       "id": 1003596,
@@ -758,7 +757,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.589,
+      "vote_average": 6.591,
       "providers": [],
       "videos": [
         {
@@ -966,7 +965,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.072,
+      "vote_average": 7.067,
       "providers": [],
       "videos": [
         {
@@ -1077,7 +1076,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 7.548,
+      "vote_average": 7.638,
       "providers": [],
       "videos": [
         {
@@ -1133,7 +1132,7 @@
       "genres": [
         "Terror"
       ],
-      "vote_average": 7.9,
+      "vote_average": 7.611,
       "providers": [],
       "videos": [
         {
