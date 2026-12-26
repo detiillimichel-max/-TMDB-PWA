@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T13:04:20.648193+00:00",
+  "updated_at": "2026-12-26T21:50:23.949260+00:00",
   "region": "BR",
   "items": [
     {
@@ -16,7 +16,7 @@
         "Fantasia",
         "Comédia"
       ],
-      "vote_average": 7.533,
+      "vote_average": 7.5,
       "providers": [],
       "videos": [
         {
@@ -74,7 +74,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.594,
       "providers": [],
       "videos": [
         {
@@ -185,7 +185,7 @@
         "Drama",
         "Crime"
       ],
-      "vote_average": 7.434,
+      "vote_average": 7.422,
       "providers": [
         {
           "id": 8,
@@ -250,7 +250,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.5,
+      "vote_average": 6.464,
       "providers": [],
       "videos": [
         {
@@ -357,7 +357,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.895,
+      "vote_average": 7.882,
       "providers": [
         {
           "id": 8,
@@ -407,6 +407,47 @@
       "tmdb_url": "https://www.themoviedb.org/movie/940009"
     },
     {
+      "id": 1860352,
+      "type": "movie",
+      "title": "Jagun Jagun 2 (War of Warriors)",
+      "release_date": "2026-12-04",
+      "poster": "https://image.tmdb.org/t/p/w500/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6aDkKXC4dfyLzrtjGFhZcr174yF.jpg",
+      "overview": "Sinopse não disponível.",
+      "tagline": "",
+      "runtime": 162,
+      "genres": [
+        "Ação",
+        "Drama",
+        "História"
+      ],
+      "vote_average": 7.0,
+      "providers": [],
+      "videos": [
+        {
+          "key": "9j-NO0VFCH0",
+          "name": "Jagun Jagun 2 (War of Warriors) 2026 Official Trailer. A Netlfix Original",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
+      "cast": [
+        "Femi Adebayo",
+        "Odunlade Adekola",
+        "Yinka Quadri",
+        "Ibrahim Yekini Itele",
+        "Fathia Balogun",
+        "Bimbo Ademoye",
+        "Wale Ojo",
+        "Funke Akindele"
+      ],
+      "director": "Adebayo Tijani",
+      "images": [],
+      "tmdb_url": "https://www.themoviedb.org/movie/1860352"
+    },
+    {
       "id": 1515392,
       "type": "movie",
       "title": "Dia Ruim",
@@ -419,7 +460,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.211,
+      "vote_average": 6.2,
       "providers": [
         {
           "id": 8,
@@ -475,7 +516,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.801,
+      "vote_average": 7.798,
       "providers": [
         {
           "id": 8,
@@ -579,7 +620,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.813,
+      "vote_average": 7.742,
       "providers": [],
       "videos": [
         {
@@ -629,7 +670,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.444,
+      "vote_average": 7.44,
       "providers": [],
       "videos": [
         {
@@ -701,7 +742,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.728,
+      "vote_average": 7.771,
       "providers": [
         {
           "id": 8,
@@ -748,7 +789,7 @@
       "title": "Vingadores: Doutor Destino",
       "release_date": "2026-12-16",
       "poster": "https://image.tmdb.org/t/p/w500/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
       "overview": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
       "tagline": "Encare o seu destino.",
       "runtime": 149,
@@ -757,7 +798,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.591,
+      "vote_average": 6.6,
       "providers": [],
       "videos": [
         {
@@ -837,8 +878,8 @@
       ],
       "director": "Joe Russo",
       "images": [
-        "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
         "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
         "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
         "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
         "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
@@ -915,7 +956,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 7.0,
+      "vote_average": 6.6,
       "providers": [],
       "videos": [
         {
@@ -951,56 +992,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1145110"
     },
     {
-      "id": 1381273,
-      "type": "movie",
-      "title": "Tigre de Papel",
-      "release_date": "2026-12-25",
-      "poster": "https://image.tmdb.org/t/p/w500/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-      "overview": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de negócio boa demais para ser verdade, os dois se envolvem com o perigoso mundo da máfia russa, e os laços familiares começam a se romper, com consequências que mudam suas vidas para sempre.",
-      "tagline": "",
-      "runtime": 115,
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "vote_average": 7.067,
-      "providers": [],
-      "videos": [
-        {
-          "key": "ALyvcGi7lnE",
-          "name": "Teaser Trailer Legendado",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Adam Driver",
-        "Miles Teller",
-        "Scarlett Johansson",
-        "Gavin Goudey",
-        "Roman Engel",
-        "Cindy Katz",
-        "Yavor Vesselinov",
-        "Victor Ptak"
-      ],
-      "director": "James Gray",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-        "https://image.tmdb.org/t/p/w780/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
-        "https://image.tmdb.org/t/p/w780/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
-        "https://image.tmdb.org/t/p/w780/il3Meg0ooSAuyp556w13XC9lLz4.jpg",
-        "https://image.tmdb.org/t/p/w780/ljTpzs15sHyLqBAd9wVm5QLb28H.jpg",
-        "https://image.tmdb.org/t/p/w780/g24rI6vWHVhQ7Y8SxTgxQAvdaIe.jpg",
-        "https://image.tmdb.org/t/p/w780/ksDd0fsASzm0MfKhwRfFM5uUGBy.jpg",
-        "https://image.tmdb.org/t/p/w780/glktIjivZTHIFz2wSeUAyYH46Qi.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1381273"
-    },
-    {
       "id": 1300926,
       "type": "movie",
       "title": "Angry Birds 3: O Filme",
@@ -1017,7 +1008,7 @@
         "Família",
         "Ficção científica"
       ],
-      "vote_average": 7.5,
+      "vote_average": 7.4,
       "providers": [],
       "videos": [
         {
@@ -1076,7 +1067,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 7.638,
+      "vote_average": 7.362,
       "providers": [],
       "videos": [
         {
@@ -1132,7 +1123,7 @@
       "genres": [
         "Terror"
       ],
-      "vote_average": 7.611,
+      "vote_average": 7.8,
       "providers": [],
       "videos": [
         {
@@ -1156,11 +1147,11 @@
         "Aaron Taylor-Johnson",
         "Willem Dafoe",
         "Lily-Rose Depp",
+        "Vidal Arzoni",
         "Ralph Ineson",
         "Ned Dennehy",
         "Jack Morris",
-        "Bodhi Rae Breathnach",
-        "Hector Byker"
+        "Bodhi Rae Breathnach"
       ],
       "director": "Robert Eggers",
       "images": [
