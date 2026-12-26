@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:55:55.321199+00:00",
+  "updated_at": "2026-12-26T05:53:47.327637+00:00",
   "region": "BR",
   "items": [
     {
@@ -185,7 +185,7 @@
         "Drama",
         "Crime"
       ],
-      "vote_average": 7.404,
+      "vote_average": 7.398,
       "providers": [
         {
           "id": 8,
@@ -250,7 +250,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.493,
+      "vote_average": 6.5,
       "providers": [],
       "videos": [
         {
@@ -310,8 +310,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "ScPCx64PVzA",
-          "name": "Outro Fiasco de Férias 2026 Trailer Oficial Dublado",
+          "key": "ZdeVka67V0Y",
+          "name": "The Fight Before Christmas (2026) - Official Trailer | VMI Worldwide",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -357,7 +357,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.887,
+      "vote_average": 7.88,
       "providers": [
         {
           "id": 8,
@@ -419,7 +419,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.211,
+      "vote_average": 6.21,
       "providers": [
         {
           "id": 8,
@@ -475,7 +475,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.82,
+      "vote_average": 7.815,
       "providers": [
         {
           "id": 8,
@@ -579,7 +579,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.809,
+      "vote_average": 7.813,
       "providers": [],
       "videos": [
         {
@@ -629,7 +629,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.445,
+      "vote_average": 7.4,
       "providers": [],
       "videos": [
         {
@@ -758,7 +758,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.608,
+      "vote_average": 6.589,
       "providers": [],
       "videos": [
         {
@@ -864,7 +864,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 4.667,
+      "vote_average": 4.7,
       "providers": [
         {
           "id": 8,
@@ -874,8 +874,8 @@
       ],
       "videos": [
         {
-          "key": "PdeDAAwG1II",
-          "name": "Dando o Troco 2026 Trailer Oficial Dublado",
+          "key": "WmPomHPYsII",
+          "name": "Os Farofeiros 3 | Trailer Oficial",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -916,7 +916,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 7.2,
+      "vote_average": 7.0,
       "providers": [],
       "videos": [
         {
@@ -966,7 +966,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.056,
+      "vote_average": 7.072,
       "providers": [],
       "videos": [
         {
@@ -1018,7 +1018,7 @@
         "Família",
         "Ficção científica"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.5,
       "providers": [],
       "videos": [
         {
@@ -1077,7 +1077,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 8.103,
+      "vote_average": 7.548,
       "providers": [],
       "videos": [
         {
@@ -1133,7 +1133,7 @@
       "genres": [
         "Terror"
       ],
-      "vote_average": 7.538,
+      "vote_average": 7.9,
       "providers": [],
       "videos": [
         {
@@ -1169,10 +1169,10 @@
         "https://image.tmdb.org/t/p/w780/rLoTnEUmQOuT4Kt7BiqQfhjsMUd.jpg",
         "https://image.tmdb.org/t/p/w780/mHNkIXZsEUHrEHhn9UOJbuedE7a.jpg",
         "https://image.tmdb.org/t/p/w780/uE8hkVemHF0pd8D0bKRPQ5xg7AC.jpg",
+        "https://image.tmdb.org/t/p/w780/szbZemMDLir3C5CRWFlSe6OxYI6.jpg",
         "https://image.tmdb.org/t/p/w780/76XsCUNn7ZeHW0fOqSMkcG3Dgc9.jpg",
         "https://image.tmdb.org/t/p/w780/sasrHm7U7z037RygKADnzRozbEa.jpg",
-        "https://image.tmdb.org/t/p/w780/f7NddkD3s2HpCs7qSYIQj5Rz3pM.jpg",
-        "https://image.tmdb.org/t/p/w780/6TAvFRtSZQpM0ey3mEgTdY5ibxZ.jpg"
+        "https://image.tmdb.org/t/p/w780/f7NddkD3s2HpCs7qSYIQj5Rz3pM.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1421903"
     }
