@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:45:59.972830+00:00",
+  "updated_at": "2026-12-27T13:17:53.368288+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.597,
       "providers": [],
       "videos": [
         {
@@ -127,7 +127,7 @@
         "Comédia",
         "Crime"
       ],
-      "vote_average": 7.389,
+      "vote_average": 7.4,
       "providers": [
         {
           "id": 8,
@@ -192,7 +192,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.464,
+      "vote_average": 6.451,
       "providers": [],
       "videos": [
         {
@@ -252,8 +252,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "ScPCx64PVzA",
-          "name": "Outro Fiasco de Férias 2026 Trailer Oficial Dublado",
+          "key": "ZdeVka67V0Y",
+          "name": "The Fight Before Christmas (2026) - Official Trailer | VMI Worldwide",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -289,7 +289,7 @@
       "title": "Ray Gunn",
       "release_date": "2026-12-03",
       "poster": "https://image.tmdb.org/t/p/w500/zSy4FqG1TLGxOewR8up3nuK7E5g.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
       "overview": "Em Metropia, uma cidade retrofuturista, o detetive particular Raymond Gunn embarca em um caso envolvendo aliens, assassinato e a estrela multimídia Venus Nova.",
       "tagline": "Bem-vindo ao Futuro.",
       "runtime": 120,
@@ -299,7 +299,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.867,
+      "vote_average": 7.878,
       "providers": [
         {
           "id": 8,
@@ -337,13 +337,13 @@
       ],
       "director": "Brad Bird",
       "images": [
+        "https://image.tmdb.org/t/p/w780/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
         "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
         "https://image.tmdb.org/t/p/w780/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
         "https://image.tmdb.org/t/p/w780/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
-        "https://image.tmdb.org/t/p/w780/yDUiFEMdDlnCPR0nA5m965wnET1.jpg",
+        "https://image.tmdb.org/t/p/w780/eQ0A97er1kRkoD5tcJVp7etAaFV.jpg",
         "https://image.tmdb.org/t/p/w780/gffUh2PKbBepST6eh7ZAOKpVOhC.jpg",
         "https://image.tmdb.org/t/p/w780/xcqo5MSWLk7YP9lJRIfe8NMRzBw.jpg",
-        "https://image.tmdb.org/t/p/w780/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
         "https://image.tmdb.org/t/p/w780/u74NowVZ1OrMbinLf8J4GyBUTLk.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/940009"
@@ -402,7 +402,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.224,
+      "vote_average": 6.232,
       "providers": [
         {
           "id": 8,
@@ -458,12 +458,12 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.795,
+      "vote_average": 7.793,
       "providers": [
         {
           "id": 8,
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
         }
       ],
       "videos": [
@@ -562,7 +562,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.742,
+      "vote_average": 7.754,
       "providers": [],
       "videos": [
         {
@@ -612,7 +612,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.437,
+      "vote_average": 7.418,
       "providers": [],
       "videos": [
         {
@@ -684,12 +684,12 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.707,
+      "vote_average": 7.7,
       "providers": [
         {
           "id": 8,
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
         }
       ],
       "videos": [
@@ -740,7 +740,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.6,
+      "vote_average": 6.568,
       "providers": [],
       "videos": [
         {
@@ -851,13 +851,13 @@
         {
           "id": 8,
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
         }
       ],
       "videos": [
         {
-          "key": "WmPomHPYsII",
-          "name": "Os Farofeiros 3 | Trailer Oficial",
+          "key": "PgdsUrw_9f0",
+          "name": "O Troco 1999 Trailer Oficial Legendado",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -898,7 +898,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 5.588,
+      "vote_average": 5.8,
       "providers": [],
       "videos": [
         {
@@ -1002,7 +1002,7 @@
         "Família",
         "Ficção científica"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.1,
       "providers": [],
       "videos": [
         {
@@ -1061,7 +1061,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 7.35,
+      "vote_average": 7.147,
       "providers": [],
       "videos": [
         {
@@ -1117,7 +1117,7 @@
       "genres": [
         "Terror"
       ],
-      "vote_average": 7.833,
+      "vote_average": 7.7,
       "providers": [],
       "videos": [
         {
@@ -1150,13 +1150,13 @@
       "director": "Robert Eggers",
       "images": [
         "https://image.tmdb.org/t/p/w780/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-        "https://image.tmdb.org/t/p/w780/rLoTnEUmQOuT4Kt7BiqQfhjsMUd.jpg",
-        "https://image.tmdb.org/t/p/w780/mHNkIXZsEUHrEHhn9UOJbuedE7a.jpg",
+        "https://image.tmdb.org/t/p/w780/1FJ1T657TcQFqavlf4blZayajOr.jpg",
         "https://image.tmdb.org/t/p/w780/uE8hkVemHF0pd8D0bKRPQ5xg7AC.jpg",
         "https://image.tmdb.org/t/p/w780/szbZemMDLir3C5CRWFlSe6OxYI6.jpg",
         "https://image.tmdb.org/t/p/w780/76XsCUNn7ZeHW0fOqSMkcG3Dgc9.jpg",
         "https://image.tmdb.org/t/p/w780/sasrHm7U7z037RygKADnzRozbEa.jpg",
-        "https://image.tmdb.org/t/p/w780/f7NddkD3s2HpCs7qSYIQj5Rz3pM.jpg"
+        "https://image.tmdb.org/t/p/w780/f7NddkD3s2HpCs7qSYIQj5Rz3pM.jpg",
+        "https://image.tmdb.org/t/p/w780/rLoTnEUmQOuT4Kt7BiqQfhjsMUd.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1421903"
     }
