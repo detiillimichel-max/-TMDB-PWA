@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:17:53.368288+00:00",
+  "updated_at": "2026-12-27T22:17:12.073213+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.597,
+      "vote_average": 7.594,
       "providers": [],
       "videos": [
         {
@@ -127,12 +127,12 @@
         "Comédia",
         "Crime"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.328,
       "providers": [
         {
           "id": 8,
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
         }
       ],
       "videos": [
@@ -169,12 +169,72 @@
         "https://image.tmdb.org/t/p/w780/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
         "https://image.tmdb.org/t/p/w780/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
         "https://image.tmdb.org/t/p/w780/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
-        "https://image.tmdb.org/t/p/w780/id1SDdjQADpVrfg2rlK0Zjyzdkg.jpg",
         "https://image.tmdb.org/t/p/w780/sPzMGRzJTKqrzCNXLqYK4rViqcf.jpg",
         "https://image.tmdb.org/t/p/w780/7C5r61yp3OQT65QpAM2k41X1JKc.jpg",
-        "https://image.tmdb.org/t/p/w780/9QEqWKGY1a3nnLwHe9Z1N4JF4gW.jpg"
+        "https://image.tmdb.org/t/p/w780/9QEqWKGY1a3nnLwHe9Z1N4JF4gW.jpg",
+        "https://image.tmdb.org/t/p/w780/ioQN22tPEqyZLYNULo0eCpnCjBG.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1457866"
+    },
+    {
+      "id": 1538497,
+      "type": "movie",
+      "title": "Enfeitiçadas: Bem-vindos a Hexe",
+      "release_date": "2026-11-26",
+      "poster": "https://image.tmdb.org/t/p/w500/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "overview": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser poderes mágicos, transformando suas vidas e revelando um reino mágico oculto.",
+      "tagline": "Algo está acontecendo com Billie...",
+      "runtime": 103,
+      "genres": [
+        "Animação",
+        "Aventura",
+        "Fantasia",
+        "Família",
+        "Comédia"
+      ],
+      "vote_average": 6.485,
+      "providers": [],
+      "videos": [
+        {
+          "key": "sAF5_P0PmoU",
+          "name": "Enfeitiçadas: Bem-vindos a Hexe | Trailer 2 Oficial Dublado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "DuWWbVJ9hJk",
+          "name": "Enfeitiçadas: Bem-vindos a Hexe | Trailer Oficial Dublado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Hailee Steinfeld",
+        "Rashida Jones",
+        "Jodie Foster",
+        "Walton Goggins",
+        "Henry Winkler",
+        "Dan Stevens",
+        "Brett Gelman",
+        "Tracey Ullman"
+      ],
+      "director": "Jason Hand",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/gZfQ5bhbxUnsaURCiIsiCHrRtmX.jpg",
+        "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+        "https://image.tmdb.org/t/p/w780/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
+        "https://image.tmdb.org/t/p/w780/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
+        "https://image.tmdb.org/t/p/w780/puDfHwpfqqfl8GRvEzUeSLwGTYm.jpg",
+        "https://image.tmdb.org/t/p/w780/nRUAjtySZPGurYv5se3R9pqDwWr.jpg",
+        "https://image.tmdb.org/t/p/w780/knWBvmuPveXqeypjMdKFsYblg7I.jpg",
+        "https://image.tmdb.org/t/p/w780/99gpEPypf5rwpJ5dRa10fgBirQS.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1538497"
     },
     {
       "id": 1137888,
@@ -192,7 +252,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.451,
+      "vote_average": 6.439,
       "providers": [],
       "videos": [
         {
@@ -299,12 +359,12 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.878,
+      "vote_average": 7.879,
       "providers": [
         {
           "id": 8,
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
         }
       ],
       "videos": [
@@ -349,47 +409,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/940009"
     },
     {
-      "id": 1860352,
-      "type": "movie",
-      "title": "Jagun Jagun 2 (War of Warriors)",
-      "release_date": "2026-12-04",
-      "poster": "https://image.tmdb.org/t/p/w500/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/6aDkKXC4dfyLzrtjGFhZcr174yF.jpg",
-      "overview": "Sinopse não disponível.",
-      "tagline": "",
-      "runtime": 162,
-      "genres": [
-        "Ação",
-        "Drama",
-        "História"
-      ],
-      "vote_average": 7.0,
-      "providers": [],
-      "videos": [
-        {
-          "key": "9j-NO0VFCH0",
-          "name": "Jagun Jagun 2 (War of Warriors) 2026 Official Trailer. A Netlfix Original",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
-      "cast": [
-        "Femi Adebayo",
-        "Odunlade Adekola",
-        "Yinka Quadri",
-        "Ibrahim Yekini Itele",
-        "Fathia Balogun",
-        "Bimbo Ademoye",
-        "Wale Ojo",
-        "Funke Akindele"
-      ],
-      "director": "Adebayo Tijani",
-      "images": [],
-      "tmdb_url": "https://www.themoviedb.org/movie/1860352"
-    },
-    {
       "id": 1515392,
       "type": "movie",
       "title": "Dia Ruim",
@@ -402,12 +421,12 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.232,
+      "vote_average": 6.241,
       "providers": [
         {
           "id": 8,
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
         }
       ],
       "videos": [
@@ -458,7 +477,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.793,
+      "vote_average": 7.767,
       "providers": [
         {
           "id": 8,
@@ -548,56 +567,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1584720"
     },
     {
-      "id": 1389765,
-      "type": "movie",
-      "title": "Batman: A Queda do Morcego - Parte 2",
-      "release_date": "2026-12-15",
-      "poster": "https://image.tmdb.org/t/p/w500/XMh9LF4wouL01MKF1LMgqLAkwG.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
-      "overview": "O Asilo Arkham foi destruído e seus internos estão soltos em Gotham. Batman corre para capturar seus maiores inimigos, mas é levado ao limite físico e mental em um confronto final contra uma nova ameaça: Bane.",
-      "tagline": "",
-      "runtime": 76,
-      "genres": [
-        "Animação",
-        "Ação",
-        "Aventura"
-      ],
-      "vote_average": 7.754,
-      "providers": [],
-      "videos": [
-        {
-          "key": "V-xtsNa5LMw",
-          "name": "BATMAN: A QUEDA DO MORCEGO - PARTE 2: A CRUZADA DO CAVALEIRO (2026) - Trailer Legendado",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
-      "cast": [
-        "Anson Mount",
-        "Michael Mando",
-        "Pablo Schreiber",
-        "Bruce Boxleitner",
-        "Jessica Camacho",
-        "Darin De Paul",
-        "Alex Désert",
-        "Jason Flemyng"
-      ],
-      "director": "Jeff Wamester",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
-        "https://image.tmdb.org/t/p/w780/w1b8GZ2MStW5wacDVV3CCEh0UnG.jpg",
-        "https://image.tmdb.org/t/p/w780/lhvcZJjAfyb1cWkB7Id2Bp54hkf.jpg",
-        "https://image.tmdb.org/t/p/w780/jOvZD4VpU4Wx4XmNG2uTDNjUdDT.jpg",
-        "https://image.tmdb.org/t/p/w780/8T01oft16BO6VV5SEeHOOGocNXJ.jpg",
-        "https://image.tmdb.org/t/p/w780/2Jcw1LQCReeSLB1TRodHqs2a0Cv.jpg",
-        "https://image.tmdb.org/t/p/w780/vi9zyqaHrMT9GsVPIRCvdZaNmSj.jpg",
-        "https://image.tmdb.org/t/p/w780/6IH9gOpnbV1T5c8vzCvs1FAwzcL.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1389765"
-    },
-    {
       "id": 1170608,
       "type": "movie",
       "title": "Duna: Parte Três",
@@ -612,7 +581,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.418,
+      "vote_average": 7.428,
       "providers": [],
       "videos": [
         {
@@ -684,7 +653,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.7,
+      "vote_average": 7.655,
       "providers": [
         {
           "id": 8,
@@ -731,7 +700,7 @@
       "title": "Vingadores: Doutor Destino",
       "release_date": "2026-12-16",
       "poster": "https://image.tmdb.org/t/p/w500/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "overview": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
       "tagline": "Encare o seu destino.",
       "runtime": 149,
@@ -740,7 +709,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.568,
+      "vote_average": 6.551,
       "providers": [],
       "videos": [
         {
@@ -846,7 +815,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 5.0,
+      "vote_average": 4.833,
       "providers": [
         {
           "id": 8,
@@ -898,18 +867,9 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 5.8,
+      "vote_average": 5.921,
       "providers": [],
-      "videos": [
-        {
-          "key": "Q8GhNKatgD8",
-          "name": "KING Official Trailer | Shah Rukh Khan | Releasing 24 December 2026",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
+      "videos": [],
       "cast": [
         "Shah Rukh Khan",
         "Suhana Khan",
@@ -939,7 +899,7 @@
       "title": "Missão Cruzada 2",
       "release_date": "2026-12-25",
       "poster": "https://image.tmdb.org/t/p/w500/kT3ntrq5aQib0T8MxSLAgvEHimA.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg",
       "overview": "Bem quando a vida volta ao normal, um ex-agente que virou dono de casa e sua esposa detetive recebem uma missão secreta: recuperar um tesouro perdido da dinastia Joseon.",
       "tagline": "",
       "runtime": 113,
@@ -947,12 +907,12 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 7.2,
+      "vote_average": 6.462,
       "providers": [
         {
           "id": 8,
           "name": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
         }
       ],
       "videos": [
@@ -977,13 +937,63 @@
       ],
       "director": "이명훈",
       "images": [
-        "https://image.tmdb.org/t/p/w780/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
         "https://image.tmdb.org/t/p/w780/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg",
         "https://image.tmdb.org/t/p/w780/A2Qk2wE0RgMlabRMtyYAERZLLGp.jpg",
+        "https://image.tmdb.org/t/p/w780/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
         "https://image.tmdb.org/t/p/w780/dRm1IdcTFwxcLjGk00TGDiACNFY.jpg",
         "https://image.tmdb.org/t/p/w780/9heAttTgKtrvf35ZXdjtCWPmRTc.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1579433"
+    },
+    {
+      "id": 1381273,
+      "type": "movie",
+      "title": "Tigre de Papel",
+      "release_date": "2026-12-25",
+      "poster": "https://image.tmdb.org/t/p/w500/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+      "overview": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de negócio boa demais para ser verdade, os dois se envolvem com o perigoso mundo da máfia russa, e os laços familiares começam a se romper, com consequências que mudam suas vidas para sempre.",
+      "tagline": "",
+      "runtime": 115,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "vote_average": 7.068,
+      "providers": [],
+      "videos": [
+        {
+          "key": "ALyvcGi7lnE",
+          "name": "Teaser Trailer Legendado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Adam Driver",
+        "Miles Teller",
+        "Scarlett Johansson",
+        "Gavin Goudey",
+        "Roman Engel",
+        "Cindy Katz",
+        "Yavor Vesselinov",
+        "Victor Ptak"
+      ],
+      "director": "James Gray",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+        "https://image.tmdb.org/t/p/w780/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
+        "https://image.tmdb.org/t/p/w780/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
+        "https://image.tmdb.org/t/p/w780/il3Meg0ooSAuyp556w13XC9lLz4.jpg",
+        "https://image.tmdb.org/t/p/w780/ljTpzs15sHyLqBAd9wVm5QLb28H.jpg",
+        "https://image.tmdb.org/t/p/w780/g24rI6vWHVhQ7Y8SxTgxQAvdaIe.jpg",
+        "https://image.tmdb.org/t/p/w780/ksDd0fsASzm0MfKhwRfFM5uUGBy.jpg",
+        "https://image.tmdb.org/t/p/w780/glktIjivZTHIFz2wSeUAyYH46Qi.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1381273"
     },
     {
       "id": 1300926,
@@ -1002,7 +1012,7 @@
         "Família",
         "Ficção científica"
       ],
-      "vote_average": 7.1,
+      "vote_average": 6.9,
       "providers": [],
       "videos": [
         {
@@ -1061,7 +1071,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 7.147,
+      "vote_average": 7.081,
       "providers": [],
       "videos": [
         {
@@ -1117,7 +1127,7 @@
       "genres": [
         "Terror"
       ],
-      "vote_average": 7.7,
+      "vote_average": 7.548,
       "providers": [],
       "videos": [
         {
