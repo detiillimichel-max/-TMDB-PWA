@@ -1,64 +1,7 @@
 {
-  "updated_at": "2026-12-26T21:50:23.949260+00:00",
+  "updated_at": "2026-12-27T05:45:59.972830+00:00",
   "region": "BR",
   "items": [
-    {
-      "id": 1567605,
-      "type": "movie",
-      "title": "Ebenezer e os Fantasmas do Natal",
-      "release_date": "2026-11-12",
-      "poster": "https://image.tmdb.org/t/p/w500/7MBeM27NNcCYUszjTNYJUycPDhV.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "overview": "Ebenezer Scrooge é um velho avarento que recebe a visita do fantasma de seu antigo sócio, Jacob Marley, e dos Espíritos do Natal Passado, Presente e Futuro. Os encontros o força a confrontar o próprio passado e a lutar por uma segunda chance de ser feliz.",
-      "tagline": "Antes de ser Scrooge, ele era Ebenézer.",
-      "runtime": 115,
-      "genres": [
-        "Fantasia",
-        "Comédia"
-      ],
-      "vote_average": 7.5,
-      "providers": [],
-      "videos": [
-        {
-          "key": "jouBFFKteGY",
-          "name": "Trailer Oficial 2 | DUB",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "x4VyyZONfPE",
-          "name": "Trailer Oficial | DUB",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Johnny Depp",
-        "Rupert Grint",
-        "Daisy Ridley",
-        "Ian McKellen",
-        "Andrea Riseborough",
-        "Sam Claflin",
-        "Tramell Tillman",
-        "Arthur Conti"
-      ],
-      "director": "Ti West",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-        "https://image.tmdb.org/t/p/w780/fdOVxyNNL95SuI8BGaN6vudEuYX.jpg",
-        "https://image.tmdb.org/t/p/w780/oveb9ughaDh4GkjmVHvSgFnEzlM.jpg",
-        "https://image.tmdb.org/t/p/w780/bF6nvHAt2jU7PnkOI4cnaUF2DZn.jpg",
-        "https://image.tmdb.org/t/p/w780/bG8uwYAq5Y9bPDaoxq2eHjopA9T.jpg",
-        "https://image.tmdb.org/t/p/w780/1xlpGn67p0rYP9tJq5W0H8NGXsL.jpg",
-        "https://image.tmdb.org/t/p/w780/mUNK3kwGSqG33VNMxV3ijJefcgd.jpg",
-        "https://image.tmdb.org/t/p/w780/6VlTpWnm6DjNlK1NKFv1o4eMU33.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1567605"
-    },
     {
       "id": 1300968,
       "type": "movie",
@@ -74,7 +17,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.594,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
@@ -182,10 +125,9 @@
       "runtime": 143,
       "genres": [
         "Comédia",
-        "Drama",
         "Crime"
       ],
-      "vote_average": 7.422,
+      "vote_average": 7.389,
       "providers": [
         {
           "id": 8,
@@ -227,10 +169,10 @@
         "https://image.tmdb.org/t/p/w780/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
         "https://image.tmdb.org/t/p/w780/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
         "https://image.tmdb.org/t/p/w780/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
-        "https://image.tmdb.org/t/p/w780/9pqKz05V2l2ALgyk6JFa3tbfbCX.jpg",
         "https://image.tmdb.org/t/p/w780/id1SDdjQADpVrfg2rlK0Zjyzdkg.jpg",
         "https://image.tmdb.org/t/p/w780/sPzMGRzJTKqrzCNXLqYK4rViqcf.jpg",
-        "https://image.tmdb.org/t/p/w780/7C5r61yp3OQT65QpAM2k41X1JKc.jpg"
+        "https://image.tmdb.org/t/p/w780/7C5r61yp3OQT65QpAM2k41X1JKc.jpg",
+        "https://image.tmdb.org/t/p/w780/9QEqWKGY1a3nnLwHe9Z1N4JF4gW.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1457866"
     },
@@ -310,8 +252,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "ZdeVka67V0Y",
-          "name": "The Fight Before Christmas (2026) - Official Trailer | VMI Worldwide",
+          "key": "ScPCx64PVzA",
+          "name": "Outro Fiasco de Férias 2026 Trailer Oficial Dublado",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -357,7 +299,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.882,
+      "vote_average": 7.867,
       "providers": [
         {
           "id": 8,
@@ -460,7 +402,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.2,
+      "vote_average": 6.224,
       "providers": [
         {
           "id": 8,
@@ -516,7 +458,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.798,
+      "vote_average": 7.795,
       "providers": [
         {
           "id": 8,
@@ -570,7 +512,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 5.2,
+      "vote_average": 5.217,
       "providers": [],
       "videos": [
         {
@@ -670,7 +612,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.44,
+      "vote_average": 7.437,
       "providers": [],
       "videos": [
         {
@@ -742,7 +684,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.771,
+      "vote_average": 7.707,
       "providers": [
         {
           "id": 8,
@@ -904,7 +846,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 4.7,
+      "vote_average": 5.0,
       "providers": [
         {
           "id": 8,
@@ -956,7 +898,7 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 6.6,
+      "vote_average": 5.588,
       "providers": [],
       "videos": [
         {
@@ -990,6 +932,58 @@
         "https://image.tmdb.org/t/p/w780/JiyZHUJ3svc7hz8JZYvHXfp5Yy.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1145110"
+    },
+    {
+      "id": 1579433,
+      "type": "movie",
+      "title": "Missão Cruzada 2",
+      "release_date": "2026-12-25",
+      "poster": "https://image.tmdb.org/t/p/w500/kT3ntrq5aQib0T8MxSLAgvEHimA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
+      "overview": "Bem quando a vida volta ao normal, um ex-agente que virou dono de casa e sua esposa detetive recebem uma missão secreta: recuperar um tesouro perdido da dinastia Joseon.",
+      "tagline": "",
+      "runtime": 113,
+      "genres": [
+        "Ação",
+        "Comédia"
+      ],
+      "vote_average": 7.2,
+      "providers": [
+        {
+          "id": 8,
+          "name": "Netflix",
+          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+        }
+      ],
+      "videos": [
+        {
+          "key": "ASYnTTkv2Qc",
+          "name": "Missão Cruzada 2 | Trailer oficial | Netflix",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "황정민",
+        "염정아",
+        "정만식",
+        "윤경호",
+        "임성재",
+        "차인표",
+        "김국희",
+        "차래형"
+      ],
+      "director": "이명훈",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
+        "https://image.tmdb.org/t/p/w780/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg",
+        "https://image.tmdb.org/t/p/w780/A2Qk2wE0RgMlabRMtyYAERZLLGp.jpg",
+        "https://image.tmdb.org/t/p/w780/dRm1IdcTFwxcLjGk00TGDiACNFY.jpg",
+        "https://image.tmdb.org/t/p/w780/9heAttTgKtrvf35ZXdjtCWPmRTc.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1579433"
     },
     {
       "id": 1300926,
@@ -1067,7 +1061,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 7.362,
+      "vote_average": 7.35,
       "providers": [],
       "videos": [
         {
@@ -1123,7 +1117,7 @@
       "genres": [
         "Terror"
       ],
-      "vote_average": 7.8,
+      "vote_average": 7.833,
       "providers": [],
       "videos": [
         {
