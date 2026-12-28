@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:17:12.073213+00:00",
+  "updated_at": "2026-12-28T06:34:42.523905+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.594,
+      "vote_average": 7.598,
       "providers": [],
       "videos": [
         {
@@ -127,7 +127,7 @@
         "Comédia",
         "Crime"
       ],
-      "vote_average": 7.328,
+      "vote_average": 7.322,
       "providers": [
         {
           "id": 8,
@@ -193,7 +193,7 @@
         "Família",
         "Comédia"
       ],
-      "vote_average": 6.485,
+      "vote_average": 6.482,
       "providers": [],
       "videos": [
         {
@@ -252,7 +252,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.439,
+      "vote_average": 6.4,
       "providers": [],
       "videos": [
         {
@@ -359,7 +359,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.879,
+      "vote_average": 7.9,
       "providers": [
         {
           "id": 8,
@@ -421,7 +421,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.241,
+      "vote_average": 6.245,
       "providers": [
         {
           "id": 8,
@@ -477,7 +477,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.767,
+      "vote_average": 7.782,
       "providers": [
         {
           "id": 8,
@@ -531,7 +531,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 5.217,
+      "vote_average": 5.2,
       "providers": [],
       "videos": [
         {
@@ -581,7 +581,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.428,
+      "vote_average": 7.419,
       "providers": [],
       "videos": [
         {
@@ -709,7 +709,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.551,
+      "vote_average": 6.554,
       "providers": [],
       "videos": [
         {
@@ -789,8 +789,8 @@
       ],
       "director": "Joe Russo",
       "images": [
-        "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
         "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+        "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
         "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
         "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
         "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
@@ -815,7 +815,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 4.833,
+      "vote_average": 4.577,
       "providers": [
         {
           "id": 8,
@@ -867,9 +867,18 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 5.921,
+      "vote_average": 5.9,
       "providers": [],
-      "videos": [],
+      "videos": [
+        {
+          "key": "Q8GhNKatgD8",
+          "name": "KING Official Trailer | Shah Rukh Khan | Releasing 24 December 2026",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
       "cast": [
         "Shah Rukh Khan",
         "Suhana Khan",
@@ -907,7 +916,7 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 6.462,
+      "vote_average": 6.9,
       "providers": [
         {
           "id": 8,
@@ -960,7 +969,7 @@
         "Drama",
         "Thriller"
       ],
-      "vote_average": 7.068,
+      "vote_average": 7.072,
       "providers": [],
       "videos": [
         {
@@ -1071,7 +1080,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 7.081,
+      "vote_average": 6.942,
       "providers": [],
       "videos": [
         {
@@ -1127,7 +1136,7 @@
       "genres": [
         "Terror"
       ],
-      "vote_average": 7.548,
+      "vote_average": 7.544,
       "providers": [],
       "videos": [
         {
