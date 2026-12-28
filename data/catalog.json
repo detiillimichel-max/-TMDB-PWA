@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T06:34:42.523905+00:00",
+  "updated_at": "2026-12-28T22:28:43.372591+00:00",
   "region": "BR",
   "items": [
     {
@@ -7,7 +7,7 @@
       "type": "movie",
       "title": "Jogos Vorazes: Amanhecer na Colheita",
       "release_date": "2026-11-18",
-      "poster": "https://image.tmdb.org/t/p/w500/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/azTuocvPieJKRjtK2Igr6KVlHSf.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "overview": "Revisite o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
       "tagline": "O massacre mais voraz de todos os tempos!",
@@ -17,7 +17,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.598,
+      "vote_average": 7.591,
       "providers": [],
       "videos": [
         {
@@ -62,9 +62,9 @@
         "https://image.tmdb.org/t/p/w780/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
         "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
         "https://image.tmdb.org/t/p/w780/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
-        "https://image.tmdb.org/t/p/w780/kFlgQ4yFnOGf65kjhZO9guj32zI.jpg",
-        "https://image.tmdb.org/t/p/w780/qW47xOGl0dOMRUtAS2XugBlOO1t.jpg",
-        "https://image.tmdb.org/t/p/w780/497KYpXqaxh99RPMVmsxAg76Nal.jpg"
+        "https://image.tmdb.org/t/p/w780/6nhIBKWA0utSqCjpOpDMC2jh2Kn.jpg",
+        "https://image.tmdb.org/t/p/w780/497KYpXqaxh99RPMVmsxAg76Nal.jpg",
+        "https://image.tmdb.org/t/p/w780/bkIolhN89c74XKlUSp9UtlPIOnG.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1300968"
     },
@@ -114,6 +114,61 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1480276"
     },
     {
+      "id": 1322273,
+      "type": "movie",
+      "title": "ఆకాశం లో ఒక తార",
+      "release_date": "2026-11-20",
+      "poster": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
+      "overview": "Sinopse não disponível.",
+      "tagline": "",
+      "runtime": 159,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "vote_average": 8.0,
+      "providers": [
+        {
+          "id": 8,
+          "name": "Netflix",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+        }
+      ],
+      "videos": [
+        {
+          "key": "Htpi1NTywPQ",
+          "name": "Aakasamlo Oka Tara | Official Trailer | Dulquer Salmaan | Satvika | Shruti Haasan | Netflix India",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
+      "cast": [
+        "Dulquer Salmaan",
+        "Satvika Veeravalli",
+        "Shruti Haasan",
+        "Ruhani Sharma",
+        "Swasika",
+        "మురళీ శర్మ",
+        "Gautham Vasudev Menon",
+        "Nassar"
+      ],
+      "director": "Pavan Sadineni",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
+        "https://image.tmdb.org/t/p/w780/a6u8Q88S9iktsy1kvg6Xx4zXsUG.jpg",
+        "https://image.tmdb.org/t/p/w780/lww0K9cSiO2PjWjw1XYQGRKAqie.jpg",
+        "https://image.tmdb.org/t/p/w780/9GGexMLZa06CJ4ZqQhDCKYhjhSA.jpg",
+        "https://image.tmdb.org/t/p/w780/lf616T7nIdAW5SCJCsySB1napfU.jpg",
+        "https://image.tmdb.org/t/p/w780/cr88V6SMEH2idW0K6INRXXtpI77.jpg",
+        "https://image.tmdb.org/t/p/w780/d78mHAWrTH9nMy6QRtwp3gSxML0.jpg",
+        "https://image.tmdb.org/t/p/w780/5QAod0h9bwV6j9uMlUKWo2X90n6.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1322273"
+    },
+    {
       "id": 1457866,
       "type": "movie",
       "title": "As Novas Desventuras de Cliff Booth",
@@ -127,7 +182,7 @@
         "Comédia",
         "Crime"
       ],
-      "vote_average": 7.322,
+      "vote_average": 7.4,
       "providers": [
         {
           "id": 8,
@@ -166,75 +221,15 @@
       "director": "David Fincher",
       "images": [
         "https://image.tmdb.org/t/p/w780/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+        "https://image.tmdb.org/t/p/w780/iBUJCLN4UqdhchG4N2NQDegwYoF.jpg",
         "https://image.tmdb.org/t/p/w780/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
         "https://image.tmdb.org/t/p/w780/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
         "https://image.tmdb.org/t/p/w780/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
         "https://image.tmdb.org/t/p/w780/sPzMGRzJTKqrzCNXLqYK4rViqcf.jpg",
-        "https://image.tmdb.org/t/p/w780/7C5r61yp3OQT65QpAM2k41X1JKc.jpg",
-        "https://image.tmdb.org/t/p/w780/9QEqWKGY1a3nnLwHe9Z1N4JF4gW.jpg",
+        "https://image.tmdb.org/t/p/w780/9pqKz05V2l2ALgyk6JFa3tbfbCX.jpg",
         "https://image.tmdb.org/t/p/w780/ioQN22tPEqyZLYNULo0eCpnCjBG.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1457866"
-    },
-    {
-      "id": 1538497,
-      "type": "movie",
-      "title": "Enfeitiçadas: Bem-vindos a Hexe",
-      "release_date": "2026-11-26",
-      "poster": "https://image.tmdb.org/t/p/w500/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "overview": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser poderes mágicos, transformando suas vidas e revelando um reino mágico oculto.",
-      "tagline": "Algo está acontecendo com Billie...",
-      "runtime": 103,
-      "genres": [
-        "Animação",
-        "Aventura",
-        "Fantasia",
-        "Família",
-        "Comédia"
-      ],
-      "vote_average": 6.482,
-      "providers": [],
-      "videos": [
-        {
-          "key": "sAF5_P0PmoU",
-          "name": "Enfeitiçadas: Bem-vindos a Hexe | Trailer 2 Oficial Dublado",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "DuWWbVJ9hJk",
-          "name": "Enfeitiçadas: Bem-vindos a Hexe | Trailer Oficial Dublado",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Hailee Steinfeld",
-        "Rashida Jones",
-        "Jodie Foster",
-        "Walton Goggins",
-        "Henry Winkler",
-        "Dan Stevens",
-        "Brett Gelman",
-        "Tracey Ullman"
-      ],
-      "director": "Jason Hand",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/gZfQ5bhbxUnsaURCiIsiCHrRtmX.jpg",
-        "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-        "https://image.tmdb.org/t/p/w780/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
-        "https://image.tmdb.org/t/p/w780/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
-        "https://image.tmdb.org/t/p/w780/puDfHwpfqqfl8GRvEzUeSLwGTYm.jpg",
-        "https://image.tmdb.org/t/p/w780/nRUAjtySZPGurYv5se3R9pqDwWr.jpg",
-        "https://image.tmdb.org/t/p/w780/knWBvmuPveXqeypjMdKFsYblg7I.jpg",
-        "https://image.tmdb.org/t/p/w780/99gpEPypf5rwpJ5dRa10fgBirQS.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1538497"
     },
     {
       "id": 1137888,
@@ -252,7 +247,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.4,
+      "vote_average": 6.421,
       "providers": [],
       "videos": [
         {
@@ -312,8 +307,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "ZdeVka67V0Y",
-          "name": "The Fight Before Christmas (2026) - Official Trailer | VMI Worldwide",
+          "key": "ScPCx64PVzA",
+          "name": "Outro Fiasco de Férias 2026 Trailer Oficial Dublado",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -359,7 +354,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.9,
+      "vote_average": 7.866,
       "providers": [
         {
           "id": 8,
@@ -421,7 +416,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.245,
+      "vote_average": 6.303,
       "providers": [
         {
           "id": 8,
@@ -477,7 +472,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.782,
+      "vote_average": 7.778,
       "providers": [
         {
           "id": 8,
@@ -535,7 +530,7 @@
       "providers": [],
       "videos": [
         {
-          "key": "NZkFn5JZjPU",
+          "key": "aVVkuahi28U",
           "name": "Recep İvedik 8 Bölüm 1: Veresiye | Teaser Fragman | Disney+",
           "type": "Trailer",
           "official": false,
@@ -581,7 +576,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.419,
+      "vote_average": 7.427,
       "providers": [],
       "videos": [
         {
@@ -653,7 +648,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.655,
+      "vote_average": 7.652,
       "providers": [
         {
           "id": 8,
@@ -709,7 +704,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.554,
+      "vote_average": 6.53,
       "providers": [],
       "videos": [
         {
@@ -815,7 +810,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 4.577,
+      "vote_average": 4.964,
       "providers": [
         {
           "id": 8,
@@ -825,8 +820,8 @@
       ],
       "videos": [
         {
-          "key": "PgdsUrw_9f0",
-          "name": "O Troco 1999 Trailer Oficial Legendado",
+          "key": "PdeDAAwG1II",
+          "name": "Dando o Troco 2026 Trailer Oficial Dublado",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -916,7 +911,7 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 6.9,
+      "vote_average": 7.25,
       "providers": [
         {
           "id": 8,
@@ -950,59 +945,60 @@
         "https://image.tmdb.org/t/p/w780/A2Qk2wE0RgMlabRMtyYAERZLLGp.jpg",
         "https://image.tmdb.org/t/p/w780/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
         "https://image.tmdb.org/t/p/w780/dRm1IdcTFwxcLjGk00TGDiACNFY.jpg",
-        "https://image.tmdb.org/t/p/w780/9heAttTgKtrvf35ZXdjtCWPmRTc.jpg"
+        "https://image.tmdb.org/t/p/w780/9heAttTgKtrvf35ZXdjtCWPmRTc.jpg",
+        "https://image.tmdb.org/t/p/w780/6wuO3cTKz2jweUlgr6s86v80cck.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1579433"
     },
     {
-      "id": 1381273,
+      "id": 1318314,
       "type": "movie",
-      "title": "Tigre de Papel",
+      "title": "இரண்டு வானம்",
       "release_date": "2026-12-25",
-      "poster": "https://image.tmdb.org/t/p/w500/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-      "overview": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de negócio boa demais para ser verdade, os dois se envolvem com o perigoso mundo da máfia russa, e os laços familiares começam a se romper, com consequências que mudam suas vidas para sempre.",
+      "poster": "https://image.tmdb.org/t/p/w500/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9dhHV72WZUeYnYn59KNL0ocuXSA.jpg",
+      "overview": "Sinopse não disponível.",
       "tagline": "",
-      "runtime": 115,
+      "runtime": 159,
       "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
+        "Fantasia",
+        "Romance",
+        "Drama"
       ],
-      "vote_average": 7.072,
+      "vote_average": 10.0,
       "providers": [],
       "videos": [
         {
-          "key": "ALyvcGi7lnE",
-          "name": "Teaser Trailer Legendado",
+          "key": "-C-sYAzGt2I",
+          "name": "இரண்டு வானம்: Mundasupatti இயக்குநரோட புது படம்! | Irandu Vaanam Trailer Tamil",
           "type": "Trailer",
-          "official": true,
+          "official": false,
           "site": "YouTube",
-          "source": "tmdb"
+          "source": "youtube_search"
         }
       ],
       "cast": [
-        "Adam Driver",
-        "Miles Teller",
-        "Scarlett Johansson",
-        "Gavin Goudey",
-        "Roman Engel",
-        "Cindy Katz",
-        "Yavor Vesselinov",
-        "Victor Ptak"
+        "Vishnu Vishal",
+        "Mamitha Baiju",
+        "Munishkanth",
+        "Vetri",
+        "Yazar Arafath",
+        "Kaali Venkat",
+        "Haritha Mutharasan",
+        "Gayathri Krishnan"
       ],
-      "director": "James Gray",
+      "director": "Ram Kumar",
       "images": [
-        "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-        "https://image.tmdb.org/t/p/w780/w1Sudg2NKOO8hSiSa2IehObEHGt.jpg",
-        "https://image.tmdb.org/t/p/w780/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
-        "https://image.tmdb.org/t/p/w780/il3Meg0ooSAuyp556w13XC9lLz4.jpg",
-        "https://image.tmdb.org/t/p/w780/ljTpzs15sHyLqBAd9wVm5QLb28H.jpg",
-        "https://image.tmdb.org/t/p/w780/g24rI6vWHVhQ7Y8SxTgxQAvdaIe.jpg",
-        "https://image.tmdb.org/t/p/w780/ksDd0fsASzm0MfKhwRfFM5uUGBy.jpg",
-        "https://image.tmdb.org/t/p/w780/glktIjivZTHIFz2wSeUAyYH46Qi.jpg"
+        "https://image.tmdb.org/t/p/w780/9dhHV72WZUeYnYn59KNL0ocuXSA.jpg",
+        "https://image.tmdb.org/t/p/w780/Auyo7QrmLhxcSKdDgzUeVJFsTHb.jpg",
+        "https://image.tmdb.org/t/p/w780/nk8aBmkVxE4ALlmM7uvh7GjNMAb.jpg",
+        "https://image.tmdb.org/t/p/w780/lZ5cWWxnrMCHyFvioMbynoUb4u1.jpg",
+        "https://image.tmdb.org/t/p/w780/37rR0aKSh4Hh4dKmXFxlnUZ7dL4.jpg",
+        "https://image.tmdb.org/t/p/w780/hr0N6ce18nYY4TGjirYehHq3ANB.jpg",
+        "https://image.tmdb.org/t/p/w780/1G4Dgn2oYYeYaPQ6E9q9lLNVxFi.jpg",
+        "https://image.tmdb.org/t/p/w780/e6IUTN7wH8CyrChYNpSzmHy8lZR.jpg"
       ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1381273"
+      "tmdb_url": "https://www.themoviedb.org/movie/1318314"
     },
     {
       "id": 1300926,
@@ -1021,7 +1017,7 @@
         "Família",
         "Ficção científica"
       ],
-      "vote_average": 6.9,
+      "vote_average": 6.769,
       "providers": [],
       "videos": [
         {
@@ -1080,7 +1076,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 6.942,
+      "vote_average": 6.809,
       "providers": [],
       "videos": [
         {
@@ -1129,14 +1125,14 @@
       "title": "Lobis-Homem",
       "release_date": "2027-01-21",
       "poster": "https://image.tmdb.org/t/p/w500/qAvCgWOCzBGnhHIEkaWBSxhEEEk.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1FJ1T657TcQFqavlf4blZayajOr.jpg",
       "overview": "Na Inglaterra medieval do século XIII, um homem enfrenta uma transformação corporal em lobisomem, lidando com as consequências sobrenaturais e os perigos da época.",
       "tagline": "Devora Toda a Humanidade.",
       "runtime": 120,
       "genres": [
         "Terror"
       ],
-      "vote_average": 7.544,
+      "vote_average": 7.5,
       "providers": [],
       "videos": [
         {
