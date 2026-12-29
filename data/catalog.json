@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T22:28:43.372591+00:00",
+  "updated_at": "2026-12-29T07:07:58.453687+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.591,
+      "vote_average": 7.595,
       "providers": [],
       "videos": [
         {
@@ -127,7 +127,7 @@
         "Drama",
         "Romance"
       ],
-      "vote_average": 8.0,
+      "vote_average": 8.154,
       "providers": [
         {
           "id": 8,
@@ -182,7 +182,7 @@
         "Comédia",
         "Crime"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.338,
       "providers": [
         {
           "id": 8,
@@ -247,7 +247,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.421,
+      "vote_average": 6.414,
       "providers": [],
       "videos": [
         {
@@ -307,8 +307,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "ScPCx64PVzA",
-          "name": "Outro Fiasco de Férias 2026 Trailer Oficial Dublado",
+          "key": "ZdeVka67V0Y",
+          "name": "The Fight Before Christmas (2026) - Official Trailer | VMI Worldwide",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -354,7 +354,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.866,
+      "vote_average": 7.869,
       "providers": [
         {
           "id": 8,
@@ -416,7 +416,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.303,
+      "vote_average": 6.318,
       "providers": [
         {
           "id": 8,
@@ -472,7 +472,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.778,
+      "vote_average": 7.761,
       "providers": [
         {
           "id": 8,
@@ -576,7 +576,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.427,
+      "vote_average": 7.416,
       "providers": [],
       "videos": [
         {
@@ -648,7 +648,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.652,
+      "vote_average": 7.646,
       "providers": [
         {
           "id": 8,
@@ -810,7 +810,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 4.964,
+      "vote_average": 5.033,
       "providers": [
         {
           "id": 8,
@@ -866,8 +866,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "Q8GhNKatgD8",
-          "name": "KING Official Trailer | Shah Rukh Khan | Releasing 24 December 2026",
+          "key": "zayh4bwf9gk",
+          "name": "KING- official trailer | Shah Rukh Khan | Siddharth Anand | New Movie trailer | trailer 2026",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -911,7 +911,7 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 7.25,
+      "vote_average": 7.2,
       "providers": [
         {
           "id": 8,
@@ -969,8 +969,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "-C-sYAzGt2I",
-          "name": "இரண்டு வானம்: Mundasupatti இயக்குநரோட புது படம்! | Irandu Vaanam Trailer Tamil",
+          "key": "E5OYH8WKeOM",
+          "name": "இரண்டு வானம் Trailer | Vishnu Vishal, Mamitha Baiju | Ram Kumar",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -1017,7 +1017,7 @@
         "Família",
         "Ficção científica"
       ],
-      "vote_average": 6.769,
+      "vote_average": 7.0,
       "providers": [],
       "videos": [
         {
@@ -1076,7 +1076,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 6.809,
+      "vote_average": 6.859,
       "providers": [],
       "videos": [
         {
@@ -1132,7 +1132,7 @@
       "genres": [
         "Terror"
       ],
-      "vote_average": 7.5,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
@@ -1164,8 +1164,8 @@
       ],
       "director": "Robert Eggers",
       "images": [
-        "https://image.tmdb.org/t/p/w780/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
         "https://image.tmdb.org/t/p/w780/1FJ1T657TcQFqavlf4blZayajOr.jpg",
+        "https://image.tmdb.org/t/p/w780/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
         "https://image.tmdb.org/t/p/w780/uE8hkVemHF0pd8D0bKRPQ5xg7AC.jpg",
         "https://image.tmdb.org/t/p/w780/szbZemMDLir3C5CRWFlSe6OxYI6.jpg",
         "https://image.tmdb.org/t/p/w780/76XsCUNn7ZeHW0fOqSMkcG3Dgc9.jpg",
