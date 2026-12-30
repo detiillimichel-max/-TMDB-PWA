@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:28:45.191942+00:00",
+  "updated_at": "2026-12-30T19:32:31.126941+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.59,
+      "vote_average": 7.572,
       "providers": [],
       "videos": [
         {
@@ -58,10 +58,10 @@
       "director": "Francis Lawrence",
       "images": [
         "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-        "https://image.tmdb.org/t/p/w780/tiSGcP36GfjqEcyAO9nY4xJvlB1.jpg",
+        "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
         "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
         "https://image.tmdb.org/t/p/w780/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
-        "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+        "https://image.tmdb.org/t/p/w780/tiSGcP36GfjqEcyAO9nY4xJvlB1.jpg",
         "https://image.tmdb.org/t/p/w780/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
         "https://image.tmdb.org/t/p/w780/3c1S61NmmhlMJJuleIj6soVupM.jpg",
         "https://image.tmdb.org/t/p/w780/6nhIBKWA0utSqCjpOpDMC2jh2Kn.jpg"
@@ -74,7 +74,7 @@
       "title": "คุณยายวรนาฏ",
       "release_date": "2026-11-19",
       "poster": "https://image.tmdb.org/t/p/w500/cM32qqkGKN9iHT0YK7zxe7ZR85Z.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/hLVFiEzMDsYk6CW5kpPE1T7f4WL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uXQLt59CtUOBUI2Sqti74eiv14i.jpg",
       "overview": "Sinopse não disponível.",
       "tagline": "",
       "runtime": 128,
@@ -107,6 +107,7 @@
       ],
       "director": "บรรจง ปิสัญธนะกูล",
       "images": [
+        "https://image.tmdb.org/t/p/w780/uXQLt59CtUOBUI2Sqti74eiv14i.jpg",
         "https://image.tmdb.org/t/p/w780/hLVFiEzMDsYk6CW5kpPE1T7f4WL.jpg",
         "https://image.tmdb.org/t/p/w780/9xX1vlldg2CoUWUuyHrk3mYPeHD.jpg",
         "https://image.tmdb.org/t/p/w780/s0DXF26hOFyP4TXHih9EzHnIECg.jpg"
@@ -127,7 +128,7 @@
         "Drama",
         "Romance"
       ],
-      "vote_average": 8.1,
+      "vote_average": 8.167,
       "providers": [
         {
           "id": 8,
@@ -182,7 +183,7 @@
         "Comédia",
         "Crime"
       ],
-      "vote_average": 7.296,
+      "vote_average": 7.288,
       "providers": [
         {
           "id": 8,
@@ -240,12 +241,12 @@
       "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
       "overview": "Henry, filho de Greg e Pam Focker, enfrenta o caos familiar ao decidir se casar com uma mulher de personalidade forte que parece ser totalmente incompatível com ele.",
       "tagline": "O círculo de confiança acaba de ficar maior.",
-      "runtime": 106,
+      "runtime": 105,
       "genres": [
         "Comédia",
         "Romance"
       ],
-      "vote_average": 6.862,
+      "vote_average": 6.8,
       "providers": [],
       "videos": [
         {
@@ -411,7 +412,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.856,
+      "vote_average": 7.858,
       "providers": [
         {
           "id": 8,
@@ -475,7 +476,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.786,
+      "vote_average": 7.778,
       "providers": [
         {
           "id": 8,
@@ -579,7 +580,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.406,
+      "vote_average": 7.4,
       "providers": [],
       "videos": [
         {
@@ -628,9 +629,9 @@
       "director": "Denis Villeneuve",
       "images": [
         "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-        "https://image.tmdb.org/t/p/w780/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
         "https://image.tmdb.org/t/p/w780/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
         "https://image.tmdb.org/t/p/w780/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w780/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
         "https://image.tmdb.org/t/p/w780/fgISFNlz8ZBplHa5cNXDsPe6VYK.jpg",
         "https://image.tmdb.org/t/p/w780/jmFqk7FFgmB7BrNZFON3p2XN9PA.jpg",
         "https://image.tmdb.org/t/p/w780/w6DjFvXTXbSlG8pfGcqjBTjrSWc.jpg",
@@ -651,7 +652,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.656,
+      "vote_average": 7.64,
       "providers": [
         {
           "id": 8,
@@ -707,7 +708,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.529,
+      "vote_average": 6.5,
       "providers": [],
       "videos": [
         {
@@ -870,8 +871,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "xX6JIsoOnlo",
-          "name": "KING Official Trailer 2026 | Shah Rukh Khan | Siddharth Anand | Red Chillies Entertainment",
+          "key": "vm6WxzE8k8o",
+          "name": "KING | official Hindi trailer | shah rukh khan | Siddharth Anand | in cinemas 24.12.2026 #king #srk ",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -884,9 +885,9 @@
         "Deepika Padukone",
         "अनिल कपूर",
         "Jackie Shroff",
-        "करीना कपूर खान",
         "अभिषेक बच्चन",
-        "रानी मुखर्जी"
+        "रानी मुखर्जी",
+        "Jaideep Ahlawat"
       ],
       "director": "सिद्धार्थ आनंद",
       "images": [
@@ -915,7 +916,7 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.1,
       "providers": [
         {
           "id": 8,
@@ -960,7 +961,7 @@
       "type": "movie",
       "title": "இரண்டு வானம்",
       "release_date": "2026-12-25",
-      "poster": "https://image.tmdb.org/t/p/w500/wynDbbqrioIlKAPUdx3Is76n7Sv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3ltwyyeJIOW5TLSONFis2e7756F.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/nk8aBmkVxE4ALlmM7uvh7GjNMAb.jpg",
       "overview": "Sinopse não disponível.",
       "tagline": "",
@@ -970,12 +971,12 @@
         "Drama",
         "Ficção científica"
       ],
-      "vote_average": 10.0,
+      "vote_average": 9.8,
       "providers": [],
       "videos": [
         {
-          "key": "fD_apDlAzA8",
-          "name": "Rendu Aakashalu Movie Official Trailer | Vishnu Vishal, Mamitha Baiju",
+          "key": "LQLmDJn-IUk",
+          "name": "Irandu Vaanam (2026) Official Trailer Hindi | Irandu Vaanam Movie Trailer | Irandu Vaanam Trailer",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -988,9 +989,9 @@
         "Munishkanth",
         "Vetri",
         "Yazar Arafath",
+        "Nanjiyamma",
         "Kaali Venkat",
-        "Haritha Mutharasan",
-        "Gayathri Krishnan"
+        "Haritha Mutharasan"
       ],
       "director": "Ram Kumar",
       "images": [
@@ -1022,7 +1023,7 @@
         "Família",
         "Ficção científica"
       ],
-      "vote_average": 6.906,
+      "vote_average": 6.853,
       "providers": [],
       "videos": [
         {
@@ -1081,7 +1082,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 6.866,
+      "vote_average": 6.9,
       "providers": [],
       "videos": [
         {
@@ -1137,7 +1138,7 @@
       "genres": [
         "Terror"
       ],
-      "vote_average": 7.615,
+      "vote_average": 7.679,
       "providers": [],
       "videos": [
         {
@@ -1163,8 +1164,8 @@
         "Lily-Rose Depp",
         "Vidal Arzoni",
         "Ralph Ineson",
-        "Ned Dennehy",
         "Jack Morris",
+        "Ned Dennehy",
         "Bodhi Rae Breathnach"
       ],
       "director": "Robert Eggers",
@@ -1172,11 +1173,11 @@
         "https://image.tmdb.org/t/p/w780/1FJ1T657TcQFqavlf4blZayajOr.jpg",
         "https://image.tmdb.org/t/p/w780/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
         "https://image.tmdb.org/t/p/w780/uE8hkVemHF0pd8D0bKRPQ5xg7AC.jpg",
-        "https://image.tmdb.org/t/p/w780/szbZemMDLir3C5CRWFlSe6OxYI6.jpg",
         "https://image.tmdb.org/t/p/w780/76XsCUNn7ZeHW0fOqSMkcG3Dgc9.jpg",
         "https://image.tmdb.org/t/p/w780/sasrHm7U7z037RygKADnzRozbEa.jpg",
         "https://image.tmdb.org/t/p/w780/f7NddkD3s2HpCs7qSYIQj5Rz3pM.jpg",
-        "https://image.tmdb.org/t/p/w780/rLoTnEUmQOuT4Kt7BiqQfhjsMUd.jpg"
+        "https://image.tmdb.org/t/p/w780/rLoTnEUmQOuT4Kt7BiqQfhjsMUd.jpg",
+        "https://image.tmdb.org/t/p/w780/6TAvFRtSZQpM0ey3mEgTdY5ibxZ.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1421903"
     }
