@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:57:59.354208+00:00",
+  "updated_at": "2026-12-30T06:28:45.191942+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.59,
       "providers": [],
       "videos": [
         {
@@ -58,13 +58,13 @@
       "director": "Francis Lawrence",
       "images": [
         "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+        "https://image.tmdb.org/t/p/w780/tiSGcP36GfjqEcyAO9nY4xJvlB1.jpg",
         "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
         "https://image.tmdb.org/t/p/w780/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
         "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
         "https://image.tmdb.org/t/p/w780/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
-        "https://image.tmdb.org/t/p/w780/6nhIBKWA0utSqCjpOpDMC2jh2Kn.jpg",
-        "https://image.tmdb.org/t/p/w780/ms0GpS3JvNKnXN0Pl4Vq6fsDW2Y.jpg",
-        "https://image.tmdb.org/t/p/w780/497KYpXqaxh99RPMVmsxAg76Nal.jpg"
+        "https://image.tmdb.org/t/p/w780/3c1S61NmmhlMJJuleIj6soVupM.jpg",
+        "https://image.tmdb.org/t/p/w780/6nhIBKWA0utSqCjpOpDMC2jh2Kn.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1300968"
     },
@@ -127,7 +127,7 @@
         "Drama",
         "Romance"
       ],
-      "vote_average": 8.2,
+      "vote_average": 8.1,
       "providers": [
         {
           "id": 8,
@@ -182,7 +182,7 @@
         "Comédia",
         "Crime"
       ],
-      "vote_average": 7.315,
+      "vote_average": 7.296,
       "providers": [
         {
           "id": 8,
@@ -225,43 +225,40 @@
         "https://image.tmdb.org/t/p/w780/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
         "https://image.tmdb.org/t/p/w780/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
         "https://image.tmdb.org/t/p/w780/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
+        "https://image.tmdb.org/t/p/w780/sPzMGRzJTKqrzCNXLqYK4rViqcf.jpg",
         "https://image.tmdb.org/t/p/w780/9pqKz05V2l2ALgyk6JFa3tbfbCX.jpg",
-        "https://image.tmdb.org/t/p/w780/ioQN22tPEqyZLYNULo0eCpnCjBG.jpg",
-        "https://image.tmdb.org/t/p/w780/brgVazfXiyKvcgjpAbscZqoIFQj.jpg"
+        "https://image.tmdb.org/t/p/w780/ioQN22tPEqyZLYNULo0eCpnCjBG.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1457866"
     },
     {
-      "id": 1538497,
+      "id": 1400336,
       "type": "movie",
-      "title": "Enfeitiçadas: Bem-vindos a Hexe",
+      "title": "Entrando Numa Grande Fria",
       "release_date": "2026-11-26",
-      "poster": "https://image.tmdb.org/t/p/w500/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "overview": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser poderes mágicos, transformando suas vidas e revelando um reino mágico oculto.",
-      "tagline": "Algo está acontecendo com Billie...",
-      "runtime": 103,
+      "poster": "https://image.tmdb.org/t/p/w500/aoJYSUEBOS1MYEf4nqjsH0K3PWB.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "overview": "Henry, filho de Greg e Pam Focker, enfrenta o caos familiar ao decidir se casar com uma mulher de personalidade forte que parece ser totalmente incompatível com ele.",
+      "tagline": "O círculo de confiança acaba de ficar maior.",
+      "runtime": 106,
       "genres": [
-        "Animação",
-        "Aventura",
-        "Fantasia",
-        "Família",
-        "Comédia"
+        "Comédia",
+        "Romance"
       ],
-      "vote_average": 6.5,
+      "vote_average": 6.862,
       "providers": [],
       "videos": [
         {
-          "key": "sAF5_P0PmoU",
-          "name": "Enfeitiçadas: Bem-vindos a Hexe | Trailer 2 Oficial Dublado",
+          "key": "5AJ3rJH-3gI",
+          "name": "Trailer Oficial Dublado",
           "type": "Trailer",
           "official": true,
           "site": "YouTube",
           "source": "tmdb"
         },
         {
-          "key": "DuWWbVJ9hJk",
-          "name": "Enfeitiçadas: Bem-vindos a Hexe | Trailer Oficial Dublado",
+          "key": "QXKcb7lJTXA",
+          "name": "Trailer Oficial",
           "type": "Trailer",
           "official": true,
           "site": "YouTube",
@@ -269,27 +266,27 @@
         }
       ],
       "cast": [
-        "Hailee Steinfeld",
-        "Rashida Jones",
-        "Jodie Foster",
-        "Walton Goggins",
-        "Henry Winkler",
-        "Dan Stevens",
-        "Brett Gelman",
-        "Tracey Ullman"
+        "Ben Stiller",
+        "Ariana Grande",
+        "Robert De Niro",
+        "Skyler Gisondo",
+        "Teri Polo",
+        "Beanie Feldstein",
+        "Eduardo Franco",
+        "Owen Wilson"
       ],
-      "director": "Jason Hand",
+      "director": "John Hamburg",
       "images": [
-        "https://image.tmdb.org/t/p/w780/gZfQ5bhbxUnsaURCiIsiCHrRtmX.jpg",
-        "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-        "https://image.tmdb.org/t/p/w780/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
-        "https://image.tmdb.org/t/p/w780/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
-        "https://image.tmdb.org/t/p/w780/puDfHwpfqqfl8GRvEzUeSLwGTYm.jpg",
-        "https://image.tmdb.org/t/p/w780/nRUAjtySZPGurYv5se3R9pqDwWr.jpg",
-        "https://image.tmdb.org/t/p/w780/knWBvmuPveXqeypjMdKFsYblg7I.jpg",
-        "https://image.tmdb.org/t/p/w780/99gpEPypf5rwpJ5dRa10fgBirQS.jpg"
+        "https://image.tmdb.org/t/p/w780/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+        "https://image.tmdb.org/t/p/w780/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
+        "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+        "https://image.tmdb.org/t/p/w780/5eXAgqztpwmihfUlnr4020c1FuV.jpg",
+        "https://image.tmdb.org/t/p/w780/foO20yXWk8vMrfznwohz681KuL3.jpg",
+        "https://image.tmdb.org/t/p/w780/2GcuUwnuH89cAca6dqOKVeg5jUa.jpg",
+        "https://image.tmdb.org/t/p/w780/bI01RBeDoCDuPGSHH6Q1c56camY.jpg",
+        "https://image.tmdb.org/t/p/w780/1OdANTOrBTZMydlxfubbB1WEprl.jpg"
       ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1538497"
+      "tmdb_url": "https://www.themoviedb.org/movie/1400336"
     },
     {
       "id": 1137888,
@@ -414,7 +411,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.861,
+      "vote_average": 7.856,
       "providers": [
         {
           "id": 8,
@@ -478,7 +475,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.773,
+      "vote_average": 7.786,
       "providers": [
         {
           "id": 8,
@@ -582,7 +579,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.415,
+      "vote_average": 7.406,
       "providers": [],
       "videos": [
         {
@@ -654,7 +651,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.652,
+      "vote_average": 7.656,
       "providers": [
         {
           "id": 8,
@@ -701,7 +698,7 @@
       "title": "Vingadores: Doutor Destino",
       "release_date": "2026-12-16",
       "poster": "https://image.tmdb.org/t/p/w500/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
       "overview": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
       "tagline": "Encare o seu destino.",
       "runtime": 149,
@@ -710,7 +707,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.5,
+      "vote_average": 6.529,
       "providers": [],
       "videos": [
         {
@@ -807,7 +804,7 @@
       "title": "Dando o Troco",
       "release_date": "2026-12-23",
       "poster": "https://image.tmdb.org/t/p/w500/7RnXB04o8NfDJZ2ShyWuncGIpvQ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cKXBKO9H18tOB7L4WBnj29gH0tO.jpg",
       "overview": "Uma esposa forma uma aliança com a ex-amante do marido, transformando a vingança de ambas em uma jornada caótica e comovente rumo à amizade e à autoaceitação.",
       "tagline": "",
       "runtime": 97,
@@ -816,7 +813,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 5.147,
+      "vote_average": 5.4,
       "providers": [
         {
           "id": 8,
@@ -846,8 +843,9 @@
       ],
       "director": "Kalina Alabrudzińska",
       "images": [
-        "https://image.tmdb.org/t/p/w780/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
+        "https://image.tmdb.org/t/p/w780/cKXBKO9H18tOB7L4WBnj29gH0tO.jpg",
         "https://image.tmdb.org/t/p/w780/ykoBM2aDAdtARmsXEtJasqjLK2u.jpg",
+        "https://image.tmdb.org/t/p/w780/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
         "https://image.tmdb.org/t/p/w780/xQy3srugDG3sN40657wodeZ5wL2.jpg",
         "https://image.tmdb.org/t/p/w780/53RTa8afrcrUmfpuEpEHoKNnRak.jpg",
         "https://image.tmdb.org/t/p/w780/aClHZZJn5cRctqgNxya681wbvxu.jpg"
@@ -868,12 +866,12 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 5.738,
+      "vote_average": 5.7,
       "providers": [],
       "videos": [
         {
-          "key": "dIhf7NURIsE",
-          "name": "KING - Official Trailer",
+          "key": "xX6JIsoOnlo",
+          "name": "KING Official Trailer 2026 | Shah Rukh Khan | Siddharth Anand | Red Chillies Entertainment",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -917,7 +915,7 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 7.2,
+      "vote_average": 7.4,
       "providers": [
         {
           "id": 8,
@@ -962,7 +960,7 @@
       "type": "movie",
       "title": "இரண்டு வானம்",
       "release_date": "2026-12-25",
-      "poster": "https://image.tmdb.org/t/p/w500/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/wynDbbqrioIlKAPUdx3Is76n7Sv.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/nk8aBmkVxE4ALlmM7uvh7GjNMAb.jpg",
       "overview": "Sinopse não disponível.",
       "tagline": "",
@@ -976,8 +974,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "E5OYH8WKeOM",
-          "name": "இரண்டு வானம் Trailer | Vishnu Vishal, Mamitha Baiju | Ram Kumar",
+          "key": "fD_apDlAzA8",
+          "name": "Rendu Aakashalu Movie Official Trailer | Vishnu Vishal, Mamitha Baiju",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -1024,7 +1022,7 @@
         "Família",
         "Ficção científica"
       ],
-      "vote_average": 7.1,
+      "vote_average": 6.906,
       "providers": [],
       "videos": [
         {
@@ -1083,7 +1081,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 6.813,
+      "vote_average": 6.866,
       "providers": [],
       "videos": [
         {
@@ -1139,7 +1137,7 @@
       "genres": [
         "Terror"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.615,
       "providers": [],
       "videos": [
         {
