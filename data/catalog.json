@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:32:31.126941+00:00",
+  "updated_at": "2026-12-31T06:22:50.563044+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.572,
+      "vote_average": 7.586,
       "providers": [],
       "videos": [
         {
@@ -58,13 +58,13 @@
       "director": "Francis Lawrence",
       "images": [
         "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-        "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
         "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
-        "https://image.tmdb.org/t/p/w780/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
         "https://image.tmdb.org/t/p/w780/tiSGcP36GfjqEcyAO9nY4xJvlB1.jpg",
+        "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+        "https://image.tmdb.org/t/p/w780/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
         "https://image.tmdb.org/t/p/w780/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
-        "https://image.tmdb.org/t/p/w780/3c1S61NmmhlMJJuleIj6soVupM.jpg",
-        "https://image.tmdb.org/t/p/w780/6nhIBKWA0utSqCjpOpDMC2jh2Kn.jpg"
+        "https://image.tmdb.org/t/p/w780/6nhIBKWA0utSqCjpOpDMC2jh2Kn.jpg",
+        "https://image.tmdb.org/t/p/w780/8F2zI3KRfPZY4tMYWG16VBLZRJK.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1300968"
     },
@@ -128,7 +128,7 @@
         "Drama",
         "Romance"
       ],
-      "vote_average": 8.167,
+      "vote_average": 8.194,
       "providers": [
         {
           "id": 8,
@@ -183,7 +183,7 @@
         "Comédia",
         "Crime"
       ],
-      "vote_average": 7.288,
+      "vote_average": 7.235,
       "providers": [
         {
           "id": 8,
@@ -278,9 +278,9 @@
       ],
       "director": "John Hamburg",
       "images": [
+        "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
         "https://image.tmdb.org/t/p/w780/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
         "https://image.tmdb.org/t/p/w780/1zcCFBcqEQtAtXDh6EoBPy16RLR.jpg",
-        "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
         "https://image.tmdb.org/t/p/w780/5eXAgqztpwmihfUlnr4020c1FuV.jpg",
         "https://image.tmdb.org/t/p/w780/foO20yXWk8vMrfznwohz681KuL3.jpg",
         "https://image.tmdb.org/t/p/w780/2GcuUwnuH89cAca6dqOKVeg5jUa.jpg",
@@ -305,7 +305,7 @@
         "Ação",
         "Fantasia"
       ],
-      "vote_average": 6.4,
+      "vote_average": 6.415,
       "providers": [],
       "videos": [
         {
@@ -361,7 +361,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.8,
+      "vote_average": 6.786,
       "providers": [],
       "videos": [
         {
@@ -412,7 +412,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.858,
+      "vote_average": 7.843,
       "providers": [
         {
           "id": 8,
@@ -476,7 +476,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.778,
+      "vote_average": 7.776,
       "providers": [
         {
           "id": 8,
@@ -534,7 +534,7 @@
       "providers": [],
       "videos": [
         {
-          "key": "aVVkuahi28U",
+          "key": "NZkFn5JZjPU",
           "name": "Recep İvedik 8 Bölüm 1: Veresiye | Teaser Fragman | Disney+",
           "type": "Trailer",
           "official": false,
@@ -580,7 +580,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.406,
       "providers": [],
       "videos": [
         {
@@ -652,7 +652,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.64,
+      "vote_average": 7.621,
       "providers": [
         {
           "id": 8,
@@ -708,7 +708,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.5,
+      "vote_average": 6.51,
       "providers": [],
       "videos": [
         {
@@ -871,8 +871,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "vm6WxzE8k8o",
-          "name": "KING | official Hindi trailer | shah rukh khan | Siddharth Anand | in cinemas 24.12.2026 #king #srk ",
+          "key": "dMDsRDieBOE",
+          "name": "KING - Official Trailer No.2 | Shah Rukh Khan | Deepika Padukone | SidharthAnand | On 24.12.26 #srk",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -916,7 +916,7 @@
         "Ação",
         "Comédia"
       ],
-      "vote_average": 7.1,
+      "vote_average": 6.885,
       "providers": [
         {
           "id": 8,
@@ -962,7 +962,7 @@
       "title": "இரண்டு வானம்",
       "release_date": "2026-12-25",
       "poster": "https://image.tmdb.org/t/p/w500/3ltwyyeJIOW5TLSONFis2e7756F.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/nk8aBmkVxE4ALlmM7uvh7GjNMAb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/e6IUTN7wH8CyrChYNpSzmHy8lZR.jpg",
       "overview": "Sinopse não disponível.",
       "tagline": "",
       "runtime": 159,
@@ -971,12 +971,12 @@
         "Drama",
         "Ficção científica"
       ],
-      "vote_average": 9.8,
+      "vote_average": 9.7,
       "providers": [],
       "videos": [
         {
-          "key": "LQLmDJn-IUk",
-          "name": "Irandu Vaanam (2026) Official Trailer Hindi | Irandu Vaanam Movie Trailer | Irandu Vaanam Trailer",
+          "key": "-C-sYAzGt2I",
+          "name": "இரண்டு வானம்: Mundasupatti இயக்குநரோட புது படம்! | Irandu Vaanam Trailer Tamil",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -984,8 +984,8 @@
         }
       ],
       "cast": [
-        "Vishnu Vishal",
         "Mamitha Baiju",
+        "Vishnu Vishal",
         "Munishkanth",
         "Vetri",
         "Yazar Arafath",
@@ -995,14 +995,14 @@
       ],
       "director": "Ram Kumar",
       "images": [
+        "https://image.tmdb.org/t/p/w780/e6IUTN7wH8CyrChYNpSzmHy8lZR.jpg",
+        "https://image.tmdb.org/t/p/w780/qgkJzJSSAxCnta3Sc4fs5rZoGXK.jpg",
+        "https://image.tmdb.org/t/p/w780/6cXV9b5EMdu1tMBxmu1LuZTyaFK.jpg",
         "https://image.tmdb.org/t/p/w780/nk8aBmkVxE4ALlmM7uvh7GjNMAb.jpg",
         "https://image.tmdb.org/t/p/w780/9dhHV72WZUeYnYn59KNL0ocuXSA.jpg",
         "https://image.tmdb.org/t/p/w780/Auyo7QrmLhxcSKdDgzUeVJFsTHb.jpg",
-        "https://image.tmdb.org/t/p/w780/e6IUTN7wH8CyrChYNpSzmHy8lZR.jpg",
-        "https://image.tmdb.org/t/p/w780/qgkJzJSSAxCnta3Sc4fs5rZoGXK.jpg",
         "https://image.tmdb.org/t/p/w780/lZ5cWWxnrMCHyFvioMbynoUb4u1.jpg",
-        "https://image.tmdb.org/t/p/w780/37rR0aKSh4Hh4dKmXFxlnUZ7dL4.jpg",
-        "https://image.tmdb.org/t/p/w780/1G4Dgn2oYYeYaPQ6E9q9lLNVxFi.jpg"
+        "https://image.tmdb.org/t/p/w780/37rR0aKSh4Hh4dKmXFxlnUZ7dL4.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1318314"
     },
@@ -1023,7 +1023,7 @@
         "Família",
         "Ficção científica"
       ],
-      "vote_average": 6.853,
+      "vote_average": 6.9,
       "providers": [],
       "videos": [
         {
@@ -1082,7 +1082,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 6.9,
+      "vote_average": 6.927,
       "providers": [],
       "videos": [
         {
@@ -1138,7 +1138,7 @@
       "genres": [
         "Terror"
       ],
-      "vote_average": 7.679,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
