@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:22:50.563044+00:00",
+  "updated_at": "2026-12-31T19:51:15.657140+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.586,
+      "vote_average": 7.594,
       "providers": [],
       "videos": [
         {
@@ -63,8 +63,8 @@
         "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
         "https://image.tmdb.org/t/p/w780/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
         "https://image.tmdb.org/t/p/w780/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg",
-        "https://image.tmdb.org/t/p/w780/6nhIBKWA0utSqCjpOpDMC2jh2Kn.jpg",
-        "https://image.tmdb.org/t/p/w780/8F2zI3KRfPZY4tMYWG16VBLZRJK.jpg"
+        "https://image.tmdb.org/t/p/w780/lKgB1CLXZTL39hc0CcXYzqE824d.jpg",
+        "https://image.tmdb.org/t/p/w780/6nhIBKWA0utSqCjpOpDMC2jh2Kn.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1300968"
     },
@@ -128,7 +128,7 @@
         "Drama",
         "Romance"
       ],
-      "vote_average": 8.194,
+      "vote_average": 8.2,
       "providers": [
         {
           "id": 8,
@@ -183,7 +183,7 @@
         "Comédia",
         "Crime"
       ],
-      "vote_average": 7.235,
+      "vote_average": 7.244,
       "providers": [
         {
           "id": 8,
@@ -238,7 +238,7 @@
       "title": "Entrando Numa Grande Fria",
       "release_date": "2026-11-26",
       "poster": "https://image.tmdb.org/t/p/w500/aoJYSUEBOS1MYEf4nqjsH0K3PWB.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
       "overview": "Henry, filho de Greg e Pam Focker, enfrenta o caos familiar ao decidir se casar com uma mulher de personalidade forte que parece ser totalmente incompatível com ele.",
       "tagline": "O círculo de confiança acaba de ficar maior.",
       "runtime": 105,
@@ -246,7 +246,7 @@
         "Comédia",
         "Romance"
       ],
-      "vote_average": 6.8,
+      "vote_average": 6.751,
       "providers": [],
       "videos": [
         {
@@ -288,65 +288,6 @@
         "https://image.tmdb.org/t/p/w780/1OdANTOrBTZMydlxfubbB1WEprl.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1400336"
-    },
-    {
-      "id": 1137888,
-      "type": "movie",
-      "title": "Missão Resgate de Natal",
-      "release_date": "2026-12-02",
-      "poster": "https://image.tmdb.org/t/p/w500/qOpCG3suOQrqPFPjdKvJnG9N6La.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-      "overview": "Quando o icônico saco vermelho do Papai Noel é roubado por uma elfa rebelde e rancorosa, o Natal corre perigo. Com a maior noite do ano batendo à porta, o Papai Noel pede a ajuda de um ladrão que ele encontra na sua \"Lista de Malcriados\" e que rapidamente reúne uma equipe de bandidos habilidosos para realizar o assalto mais inusitado de suas vidas, com uma ajudinha dos elfos e renas, é claro.",
-      "tagline": "Malcriado, esse é o bonzinho.",
-      "runtime": 114,
-      "genres": [
-        "Família",
-        "Comédia",
-        "Ação",
-        "Fantasia"
-      ],
-      "vote_average": 6.415,
-      "providers": [],
-      "videos": [
-        {
-          "key": "ueMeGOgZUiU",
-          "name": "Trailer Oficial",
-          "type": "Trailer",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        },
-        {
-          "key": "glaaqM6SoRQ",
-          "name": "Teaser Oficial",
-          "type": "Teaser",
-          "official": true,
-          "site": "YouTube",
-          "source": "tmdb"
-        }
-      ],
-      "cast": [
-        "Alan Michael Ritchson",
-        "Arnold Schwarzenegger",
-        "Awkwafina",
-        "Michael Cyril Creighton",
-        "Liza Koshy",
-        "Kyle Mooney",
-        "Berkeley James",
-        "Jesmille Darbouze"
-      ],
-      "director": "Adam Shankman",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-        "https://image.tmdb.org/t/p/w780/oxYK7kX7Vq9BaheUIJVHlap2Vfb.jpg",
-        "https://image.tmdb.org/t/p/w780/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
-        "https://image.tmdb.org/t/p/w780/1YB8jAjC1EaYmmvc1aXB2BSYYih.jpg",
-        "https://image.tmdb.org/t/p/w780/gMqRqfm4ajCIbzSvwoy4IiDg2Ch.jpg",
-        "https://image.tmdb.org/t/p/w780/pi8c5iEPamGFaZSnxaMSVSLhMlr.jpg",
-        "https://image.tmdb.org/t/p/w780/jbgOz7SDQnxbM59ELuG9CRZI0Dr.jpg",
-        "https://image.tmdb.org/t/p/w780/qxNJhCQyScw24Ddg2TMBGF80yex.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1137888"
     },
     {
       "id": 1301248,
@@ -412,7 +353,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.843,
+      "vote_average": 7.811,
       "providers": [
         {
           "id": 8,
@@ -476,7 +417,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.776,
+      "vote_average": 7.766,
       "providers": [
         {
           "id": 8,
@@ -580,7 +521,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.406,
+      "vote_average": 7.404,
       "providers": [],
       "videos": [
         {
@@ -628,8 +569,8 @@
       ],
       "director": "Denis Villeneuve",
       "images": [
-        "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
         "https://image.tmdb.org/t/p/w780/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
         "https://image.tmdb.org/t/p/w780/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
         "https://image.tmdb.org/t/p/w780/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
         "https://image.tmdb.org/t/p/w780/fgISFNlz8ZBplHa5cNXDsPe6VYK.jpg",
@@ -638,6 +579,29 @@
         "https://image.tmdb.org/t/p/w780/9z70zz43UCvP7QpCt7IfexKJwuv.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1170608"
+    },
+    {
+      "id": 1883281,
+      "type": "movie",
+      "title": "Harry Potter e a Pedra Filosofal: Lareira de Natal",
+      "release_date": "2026-12-15",
+      "poster": "https://image.tmdb.org/t/p/w500/2TUD3azMHnSPj6c7rmUqEpIkwTB.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/yYzqOMrkCj3vqtPiPavmUldt5Sn.jpg",
+      "overview": "Aqueça-se junto à lareira da Grifinória, com um design sonoro que fará você se sentir como se estivesse lá.",
+      "tagline": "",
+      "runtime": 60,
+      "genres": [],
+      "vote_average": 0,
+      "providers": [],
+      "videos": [],
+      "cast": [],
+      "director": "",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/yYzqOMrkCj3vqtPiPavmUldt5Sn.jpg",
+        "https://image.tmdb.org/t/p/w780/ms02JXzNaJyefETQWWoYX4LkFF2.jpg",
+        "https://image.tmdb.org/t/p/w780/wtU8p5Gw0KVvsDV9cxWMpHz2ATw.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1883281"
     },
     {
       "id": 1559982,
@@ -652,7 +616,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.621,
+      "vote_average": 7.64,
       "providers": [
         {
           "id": 8,
@@ -708,7 +672,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.51,
+      "vote_average": 6.491,
       "providers": [],
       "videos": [
         {
@@ -814,7 +778,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 5.4,
+      "vote_average": 5.632,
       "providers": [
         {
           "id": 8,
@@ -867,12 +831,12 @@
         "Ação",
         "Thriller"
       ],
-      "vote_average": 5.7,
+      "vote_average": 6.0,
       "providers": [],
       "videos": [
         {
-          "key": "dMDsRDieBOE",
-          "name": "KING - Official Trailer No.2 | Shah Rukh Khan | Deepika Padukone | SidharthAnand | On 24.12.26 #srk",
+          "key": "TzrpHm9qsTM",
+          "name": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -901,6 +865,56 @@
         "https://image.tmdb.org/t/p/w780/JiyZHUJ3svc7hz8JZYvHXfp5Yy.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1145110"
+    },
+    {
+      "id": 1318314,
+      "type": "movie",
+      "title": "இரண்டு வானம்",
+      "release_date": "2026-12-24",
+      "poster": "https://image.tmdb.org/t/p/w500/3ltwyyeJIOW5TLSONFis2e7756F.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/e6IUTN7wH8CyrChYNpSzmHy8lZR.jpg",
+      "overview": "Sinopse não disponível.",
+      "tagline": "",
+      "runtime": 159,
+      "genres": [
+        "Romance",
+        "Drama",
+        "Fantasia"
+      ],
+      "vote_average": 9.5,
+      "providers": [],
+      "videos": [
+        {
+          "key": "-C-sYAzGt2I",
+          "name": "இரண்டு வானம்: Mundasupatti இயக்குநரோட புது படம்! | Irandu Vaanam Trailer Tamil",
+          "type": "Trailer",
+          "official": false,
+          "site": "YouTube",
+          "source": "youtube_search"
+        }
+      ],
+      "cast": [
+        "Vishnu Vishal",
+        "Mamitha Baiju",
+        "Munishkanth",
+        "Vetri",
+        "Yazar Arafath",
+        "Nanjiyamma",
+        "Kaali Venkat",
+        "Haritha Mutharasan"
+      ],
+      "director": "Ram Kumar",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/e6IUTN7wH8CyrChYNpSzmHy8lZR.jpg",
+        "https://image.tmdb.org/t/p/w780/qgkJzJSSAxCnta3Sc4fs5rZoGXK.jpg",
+        "https://image.tmdb.org/t/p/w780/6cXV9b5EMdu1tMBxmu1LuZTyaFK.jpg",
+        "https://image.tmdb.org/t/p/w780/nk8aBmkVxE4ALlmM7uvh7GjNMAb.jpg",
+        "https://image.tmdb.org/t/p/w780/9dhHV72WZUeYnYn59KNL0ocuXSA.jpg",
+        "https://image.tmdb.org/t/p/w780/Auyo7QrmLhxcSKdDgzUeVJFsTHb.jpg",
+        "https://image.tmdb.org/t/p/w780/lZ5cWWxnrMCHyFvioMbynoUb4u1.jpg",
+        "https://image.tmdb.org/t/p/w780/37rR0aKSh4Hh4dKmXFxlnUZ7dL4.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1318314"
     },
     {
       "id": 1579433,
@@ -957,56 +971,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1579433"
     },
     {
-      "id": 1318314,
-      "type": "movie",
-      "title": "இரண்டு வானம்",
-      "release_date": "2026-12-25",
-      "poster": "https://image.tmdb.org/t/p/w500/3ltwyyeJIOW5TLSONFis2e7756F.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/e6IUTN7wH8CyrChYNpSzmHy8lZR.jpg",
-      "overview": "Sinopse não disponível.",
-      "tagline": "",
-      "runtime": 159,
-      "genres": [
-        "Romance",
-        "Drama",
-        "Ficção científica"
-      ],
-      "vote_average": 9.7,
-      "providers": [],
-      "videos": [
-        {
-          "key": "-C-sYAzGt2I",
-          "name": "இரண்டு வானம்: Mundasupatti இயக்குநரோட புது படம்! | Irandu Vaanam Trailer Tamil",
-          "type": "Trailer",
-          "official": false,
-          "site": "YouTube",
-          "source": "youtube_search"
-        }
-      ],
-      "cast": [
-        "Mamitha Baiju",
-        "Vishnu Vishal",
-        "Munishkanth",
-        "Vetri",
-        "Yazar Arafath",
-        "Nanjiyamma",
-        "Kaali Venkat",
-        "Haritha Mutharasan"
-      ],
-      "director": "Ram Kumar",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/e6IUTN7wH8CyrChYNpSzmHy8lZR.jpg",
-        "https://image.tmdb.org/t/p/w780/qgkJzJSSAxCnta3Sc4fs5rZoGXK.jpg",
-        "https://image.tmdb.org/t/p/w780/6cXV9b5EMdu1tMBxmu1LuZTyaFK.jpg",
-        "https://image.tmdb.org/t/p/w780/nk8aBmkVxE4ALlmM7uvh7GjNMAb.jpg",
-        "https://image.tmdb.org/t/p/w780/9dhHV72WZUeYnYn59KNL0ocuXSA.jpg",
-        "https://image.tmdb.org/t/p/w780/Auyo7QrmLhxcSKdDgzUeVJFsTHb.jpg",
-        "https://image.tmdb.org/t/p/w780/lZ5cWWxnrMCHyFvioMbynoUb4u1.jpg",
-        "https://image.tmdb.org/t/p/w780/37rR0aKSh4Hh4dKmXFxlnUZ7dL4.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1318314"
-    },
-    {
       "id": 1300926,
       "type": "movie",
       "title": "Angry Birds 3: O Filme",
@@ -1017,13 +981,13 @@
       "tagline": "Uma grande família, uma raiva maior ainda.",
       "runtime": 98,
       "genres": [
-        "Aventura",
         "Animação",
+        "Aventura",
         "Comédia",
         "Família",
         "Ficção científica"
       ],
-      "vote_average": 6.9,
+      "vote_average": 6.639,
       "providers": [],
       "videos": [
         {
@@ -1082,7 +1046,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 6.927,
+      "vote_average": 6.938,
       "providers": [],
       "videos": [
         {
@@ -1138,7 +1102,7 @@
       "genres": [
         "Terror"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.567,
       "providers": [],
       "videos": [
         {
