@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:56:12.654895+00:00",
+  "updated_at": "2027-01-01T19:52:30.671336+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.588,
       "providers": [],
       "videos": [
         {
@@ -183,7 +183,7 @@
         "Comédia",
         "Crime"
       ],
-      "vote_average": 7.253,
+      "vote_average": 7.258,
       "providers": [
         {
           "id": 8,
@@ -233,6 +233,66 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1457866"
     },
     {
+      "id": 1538497,
+      "type": "movie",
+      "title": "Enfeitiçadas: Bem-vindos a Hexe",
+      "release_date": "2026-11-26",
+      "poster": "https://image.tmdb.org/t/p/w500/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "overview": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser poderes mágicos, transformando suas vidas e revelando um reino mágico oculto.",
+      "tagline": "Algo está acontecendo com Billie...",
+      "runtime": 103,
+      "genres": [
+        "Animação",
+        "Aventura",
+        "Fantasia",
+        "Família",
+        "Comédia"
+      ],
+      "vote_average": 6.507,
+      "providers": [],
+      "videos": [
+        {
+          "key": "sAF5_P0PmoU",
+          "name": "Enfeitiçadas: Bem-vindos a Hexe | Trailer 2 Oficial Dublado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        },
+        {
+          "key": "DuWWbVJ9hJk",
+          "name": "Enfeitiçadas: Bem-vindos a Hexe | Trailer Oficial Dublado",
+          "type": "Trailer",
+          "official": true,
+          "site": "YouTube",
+          "source": "tmdb"
+        }
+      ],
+      "cast": [
+        "Hailee Steinfeld",
+        "Rashida Jones",
+        "Jodie Foster",
+        "Walton Goggins",
+        "Henry Winkler",
+        "Dan Stevens",
+        "Brett Gelman",
+        "Tracey Ullman"
+      ],
+      "director": "Jason Hand",
+      "images": [
+        "https://image.tmdb.org/t/p/w780/gZfQ5bhbxUnsaURCiIsiCHrRtmX.jpg",
+        "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+        "https://image.tmdb.org/t/p/w780/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
+        "https://image.tmdb.org/t/p/w780/wZ9Me7OndzgBOEAa8nSBNPu3Sl4.jpg",
+        "https://image.tmdb.org/t/p/w780/puDfHwpfqqfl8GRvEzUeSLwGTYm.jpg",
+        "https://image.tmdb.org/t/p/w780/nRUAjtySZPGurYv5se3R9pqDwWr.jpg",
+        "https://image.tmdb.org/t/p/w780/knWBvmuPveXqeypjMdKFsYblg7I.jpg",
+        "https://image.tmdb.org/t/p/w780/99gpEPypf5rwpJ5dRa10fgBirQS.jpg"
+      ],
+      "tmdb_url": "https://www.themoviedb.org/movie/1538497"
+    },
+    {
       "id": 1400336,
       "type": "movie",
       "title": "Entrando Numa Grande Fria",
@@ -246,7 +306,7 @@
         "Comédia",
         "Romance"
       ],
-      "vote_average": 6.746,
+      "vote_average": 6.711,
       "providers": [],
       "videos": [
         {
@@ -302,7 +362,7 @@
       "genres": [
         "Comédia"
       ],
-      "vote_average": 6.786,
+      "vote_average": 6.8,
       "providers": [],
       "videos": [
         {
@@ -353,7 +413,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.81,
+      "vote_average": 7.815,
       "providers": [
         {
           "id": 8,
@@ -417,7 +477,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.758,
+      "vote_average": 7.767,
       "providers": [
         {
           "id": 8,
@@ -464,7 +524,7 @@
       "title": "Recep İvedik 8 - Bölüm 1: Veresiye",
       "release_date": "2026-12-11",
       "poster": "https://image.tmdb.org/t/p/w500/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/qiNE04RMU8p0afJt42hQuEFPo5L.jpg",
       "overview": "Sinopse não disponível.",
       "tagline": "",
       "runtime": 88,
@@ -495,12 +555,12 @@
       ],
       "director": "Togan Gökbakar",
       "images": [
-        "https://image.tmdb.org/t/p/w780/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
-        "https://image.tmdb.org/t/p/w780/jCgE4swjJW6PaZXE5XLgrmRHD69.jpg",
         "https://image.tmdb.org/t/p/w780/qiNE04RMU8p0afJt42hQuEFPo5L.jpg",
         "https://image.tmdb.org/t/p/w780/qCf7xTTzIkIX2XHDomDkKJ1emey.jpg",
         "https://image.tmdb.org/t/p/w780/sxQvnQCwcU6RIMkSGOPLWe3HH4g.jpg",
+        "https://image.tmdb.org/t/p/w780/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
         "https://image.tmdb.org/t/p/w780/g6XfnsR7imZU3eE8xAcdGKrrfIt.jpg",
+        "https://image.tmdb.org/t/p/w780/jCgE4swjJW6PaZXE5XLgrmRHD69.jpg",
         "https://image.tmdb.org/t/p/w780/pmJmyFilPESnOxnrsx7hoHGdlix.jpg",
         "https://image.tmdb.org/t/p/w780/tFOdoR6qAbgEs9r9aEC8fvAfAuD.jpg"
       ],
@@ -521,7 +581,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.4,
+      "vote_average": 7.401,
       "providers": [],
       "videos": [
         {
@@ -581,29 +641,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/1170608"
     },
     {
-      "id": 1883281,
-      "type": "movie",
-      "title": "Harry Potter e a Pedra Filosofal: Lareira de Natal",
-      "release_date": "2026-12-15",
-      "poster": "https://image.tmdb.org/t/p/w500/2TUD3azMHnSPj6c7rmUqEpIkwTB.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/yYzqOMrkCj3vqtPiPavmUldt5Sn.jpg",
-      "overview": "Aqueça-se junto à lareira da Grifinória, com um design sonoro que fará você se sentir como se estivesse lá.",
-      "tagline": "",
-      "runtime": 60,
-      "genres": [],
-      "vote_average": 0,
-      "providers": [],
-      "videos": [],
-      "cast": [],
-      "director": "",
-      "images": [
-        "https://image.tmdb.org/t/p/w780/yYzqOMrkCj3vqtPiPavmUldt5Sn.jpg",
-        "https://image.tmdb.org/t/p/w780/ms02JXzNaJyefETQWWoYX4LkFF2.jpg",
-        "https://image.tmdb.org/t/p/w780/wtU8p5Gw0KVvsDV9cxWMpHz2ATw.jpg"
-      ],
-      "tmdb_url": "https://www.themoviedb.org/movie/1883281"
-    },
-    {
       "id": 1559982,
       "type": "movie",
       "title": "Uma Pitada de Açúcar",
@@ -616,7 +653,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.6,
+      "vote_average": 7.653,
       "providers": [
         {
           "id": 8,
@@ -672,7 +709,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.49,
+      "vote_average": 6.474,
       "providers": [],
       "videos": [
         {
@@ -778,7 +815,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 5.6,
+      "vote_average": 5.952,
       "providers": [
         {
           "id": 8,
@@ -835,8 +872,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "yxOmYrfSTuU",
-          "name": "KING (2026) - Official Trailer | ShahRukh Khan, Abhishek Bachchan, Dipika Padukone &amp; Suhana Khan",
+          "key": "dIhf7NURIsE",
+          "name": "KING - Official Trailer",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -872,7 +909,7 @@
       "title": "இரண்டு வானம்",
       "release_date": "2026-12-24",
       "poster": "https://image.tmdb.org/t/p/w500/yebcpkAmZBU2m9JpFUkPwPatgWe.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/e6IUTN7wH8CyrChYNpSzmHy8lZR.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hr0N6ce18nYY4TGjirYehHq3ANB.jpg",
       "overview": "Sinopse não disponível.",
       "tagline": "",
       "runtime": 159,
@@ -881,7 +918,7 @@
         "Drama",
         "Fantasia"
       ],
-      "vote_average": 9.5,
+      "vote_average": 9.4,
       "providers": [],
       "videos": [
         {
@@ -894,8 +931,8 @@
         }
       ],
       "cast": [
-        "Mamitha Baiju",
         "Vishnu Vishal",
+        "Mamitha Baiju",
         "Munishkanth",
         "Vetri",
         "Yazar Arafath",
@@ -905,14 +942,14 @@
       ],
       "director": "Ram Kumar",
       "images": [
-        "https://image.tmdb.org/t/p/w780/dYOUO3U0FceoustBSSWGEwT8P4w.jpg",
-        "https://image.tmdb.org/t/p/w780/hyyt7rnIr0xN2bWilqEwUnOjfZ.jpg",
+        "https://image.tmdb.org/t/p/w780/hr0N6ce18nYY4TGjirYehHq3ANB.jpg",
+        "https://image.tmdb.org/t/p/w780/oVA1dyTcob1vnM9YCrrvgB8Fbea.jpg",
+        "https://image.tmdb.org/t/p/w780/6yMxk2UewMKfOoRYUco2fNgm7YH.jpg",
         "https://image.tmdb.org/t/p/w780/t7ZdvHPW51340alCaPL7Bxg9d0l.jpg",
+        "https://image.tmdb.org/t/p/w780/6cXV9b5EMdu1tMBxmu1LuZTyaFK.jpg",
         "https://image.tmdb.org/t/p/w780/e6IUTN7wH8CyrChYNpSzmHy8lZR.jpg",
         "https://image.tmdb.org/t/p/w780/qgkJzJSSAxCnta3Sc4fs5rZoGXK.jpg",
-        "https://image.tmdb.org/t/p/w780/6cXV9b5EMdu1tMBxmu1LuZTyaFK.jpg",
-        "https://image.tmdb.org/t/p/w780/nk8aBmkVxE4ALlmM7uvh7GjNMAb.jpg",
-        "https://image.tmdb.org/t/p/w780/9dhHV72WZUeYnYn59KNL0ocuXSA.jpg"
+        "https://image.tmdb.org/t/p/w780/dYOUO3U0FceoustBSSWGEwT8P4w.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1318314"
     },
@@ -987,7 +1024,7 @@
         "Família",
         "Ficção científica"
       ],
-      "vote_average": 6.775,
+      "vote_average": 7.146,
       "providers": [],
       "videos": [
         {
@@ -1046,7 +1083,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 6.903,
+      "vote_average": 6.9,
       "providers": [],
       "videos": [
         {
@@ -1102,7 +1139,7 @@
       "genres": [
         "Terror"
       ],
-      "vote_average": 7.5,
+      "vote_average": 7.431,
       "providers": [],
       "videos": [
         {
