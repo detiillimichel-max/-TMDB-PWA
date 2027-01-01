@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:51:15.657140+00:00",
+  "updated_at": "2027-01-01T06:56:12.654895+00:00",
   "region": "BR",
   "items": [
     {
@@ -17,7 +17,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 7.594,
+      "vote_average": 7.6,
       "providers": [],
       "videos": [
         {
@@ -128,7 +128,7 @@
         "Drama",
         "Romance"
       ],
-      "vote_average": 8.2,
+      "vote_average": 8.184,
       "providers": [
         {
           "id": 8,
@@ -183,7 +183,7 @@
         "Comédia",
         "Crime"
       ],
-      "vote_average": 7.244,
+      "vote_average": 7.253,
       "providers": [
         {
           "id": 8,
@@ -246,7 +246,7 @@
         "Comédia",
         "Romance"
       ],
-      "vote_average": 6.751,
+      "vote_average": 6.746,
       "providers": [],
       "videos": [
         {
@@ -353,7 +353,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.811,
+      "vote_average": 7.81,
       "providers": [
         {
           "id": 8,
@@ -417,7 +417,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.766,
+      "vote_average": 7.758,
       "providers": [
         {
           "id": 8,
@@ -475,7 +475,7 @@
       "providers": [],
       "videos": [
         {
-          "key": "NZkFn5JZjPU",
+          "key": "aVVkuahi28U",
           "name": "Recep İvedik 8 Bölüm 1: Veresiye | Teaser Fragman | Disney+",
           "type": "Trailer",
           "official": false,
@@ -512,7 +512,7 @@
       "title": "Duna: Parte Três",
       "release_date": "2026-12-15",
       "poster": "https://image.tmdb.org/t/p/w500/46qTJvJLtJSZ1rk3QTSOrsGrGz7.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
       "overview": "Na qualidade de Imperador, Paul Atreides debate-se com as consequências da sua ascensão ao poder, enquanto conspirações políticas e uma guerra santa que se estende por toda a galáxia ameaçam o futuro que só ele consegue prever.",
       "tagline": "A conclusão épica.",
       "runtime": 150,
@@ -521,7 +521,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.404,
+      "vote_average": 7.4,
       "providers": [],
       "videos": [
         {
@@ -612,11 +612,11 @@
       "backdrop": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
       "overview": "A vida de uma dona de uma padaria de Chicago dá uma reviravolta extraordinária quando uma revelação misteriosa a leva a uma jornada de redenção, forçando-a a confrontar seu passado e abraçar novas possibilidades.",
       "tagline": "",
-      "runtime": 99,
+      "runtime": 98,
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.64,
+      "vote_average": 7.6,
       "providers": [
         {
           "id": 8,
@@ -672,7 +672,7 @@
         "Ação",
         "Aventura"
       ],
-      "vote_average": 6.491,
+      "vote_average": 6.49,
       "providers": [],
       "videos": [
         {
@@ -778,7 +778,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 5.632,
+      "vote_average": 5.6,
       "providers": [
         {
           "id": 8,
@@ -835,8 +835,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "TzrpHm9qsTM",
-          "name": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
+          "key": "yxOmYrfSTuU",
+          "name": "KING (2026) - Official Trailer | ShahRukh Khan, Abhishek Bachchan, Dipika Padukone &amp; Suhana Khan",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -871,7 +871,7 @@
       "type": "movie",
       "title": "இரண்டு வானம்",
       "release_date": "2026-12-24",
-      "poster": "https://image.tmdb.org/t/p/w500/3ltwyyeJIOW5TLSONFis2e7756F.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/yebcpkAmZBU2m9JpFUkPwPatgWe.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/e6IUTN7wH8CyrChYNpSzmHy8lZR.jpg",
       "overview": "Sinopse não disponível.",
       "tagline": "",
@@ -894,8 +894,8 @@
         }
       ],
       "cast": [
-        "Vishnu Vishal",
         "Mamitha Baiju",
+        "Vishnu Vishal",
         "Munishkanth",
         "Vetri",
         "Yazar Arafath",
@@ -905,14 +905,14 @@
       ],
       "director": "Ram Kumar",
       "images": [
+        "https://image.tmdb.org/t/p/w780/dYOUO3U0FceoustBSSWGEwT8P4w.jpg",
+        "https://image.tmdb.org/t/p/w780/hyyt7rnIr0xN2bWilqEwUnOjfZ.jpg",
+        "https://image.tmdb.org/t/p/w780/t7ZdvHPW51340alCaPL7Bxg9d0l.jpg",
         "https://image.tmdb.org/t/p/w780/e6IUTN7wH8CyrChYNpSzmHy8lZR.jpg",
         "https://image.tmdb.org/t/p/w780/qgkJzJSSAxCnta3Sc4fs5rZoGXK.jpg",
         "https://image.tmdb.org/t/p/w780/6cXV9b5EMdu1tMBxmu1LuZTyaFK.jpg",
         "https://image.tmdb.org/t/p/w780/nk8aBmkVxE4ALlmM7uvh7GjNMAb.jpg",
-        "https://image.tmdb.org/t/p/w780/9dhHV72WZUeYnYn59KNL0ocuXSA.jpg",
-        "https://image.tmdb.org/t/p/w780/Auyo7QrmLhxcSKdDgzUeVJFsTHb.jpg",
-        "https://image.tmdb.org/t/p/w780/lZ5cWWxnrMCHyFvioMbynoUb4u1.jpg",
-        "https://image.tmdb.org/t/p/w780/37rR0aKSh4Hh4dKmXFxlnUZ7dL4.jpg"
+        "https://image.tmdb.org/t/p/w780/9dhHV72WZUeYnYn59KNL0ocuXSA.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1318314"
     },
@@ -987,7 +987,7 @@
         "Família",
         "Ficção científica"
       ],
-      "vote_average": 6.639,
+      "vote_average": 6.775,
       "providers": [],
       "videos": [
         {
@@ -1046,7 +1046,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 6.938,
+      "vote_average": 6.903,
       "providers": [],
       "videos": [
         {
@@ -1085,7 +1085,7 @@
         "https://image.tmdb.org/t/p/w780/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
         "https://image.tmdb.org/t/p/w780/y959Geigvoqahys9jBEs05aPLC0.jpg",
         "https://image.tmdb.org/t/p/w780/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg",
-        "https://image.tmdb.org/t/p/w780/sI65LrPqw0w9VYHfWfa0KoO5c1J.jpg"
+        "https://image.tmdb.org/t/p/w780/55jCsUTM6JWnJYYfavahZT7w849.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1260649"
     },
@@ -1102,7 +1102,7 @@
       "genres": [
         "Terror"
       ],
-      "vote_average": 7.567,
+      "vote_average": 7.5,
       "providers": [],
       "videos": [
         {
