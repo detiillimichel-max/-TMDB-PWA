@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T06:17:00.991598+00:00",
+  "updated_at": "2027-01-02T13:53:56.587142+00:00",
   "region": "BR",
   "items": [
     {
@@ -128,7 +128,7 @@
         "Drama",
         "Romance"
       ],
-      "vote_average": 8.184,
+      "vote_average": 8.2,
       "providers": [
         {
           "id": 8,
@@ -183,7 +183,7 @@
         "Comédia",
         "Crime"
       ],
-      "vote_average": 7.2,
+      "vote_average": 7.248,
       "providers": [
         {
           "id": 8,
@@ -306,7 +306,7 @@
         "Comédia",
         "Romance"
       ],
-      "vote_average": 6.729,
+      "vote_average": 6.72,
       "providers": [],
       "videos": [
         {
@@ -413,7 +413,7 @@
         "Crime",
         "Mistério"
       ],
-      "vote_average": 7.82,
+      "vote_average": 7.823,
       "providers": [
         {
           "id": 8,
@@ -477,7 +477,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 7.759,
+      "vote_average": 7.758,
       "providers": [
         {
           "id": 8,
@@ -581,7 +581,7 @@
         "Drama",
         "Ação"
       ],
-      "vote_average": 7.396,
+      "vote_average": 7.397,
       "providers": [],
       "videos": [
         {
@@ -653,7 +653,7 @@
       "genres": [
         "Drama"
       ],
-      "vote_average": 7.66,
+      "vote_average": 7.679,
       "providers": [
         {
           "id": 8,
@@ -789,13 +789,13 @@
       ],
       "director": "Joe Russo",
       "images": [
-        "https://image.tmdb.org/t/p/w780/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
         "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+        "https://image.tmdb.org/t/p/w780/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
+        "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
         "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
         "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
-        "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w780/g3gpP5YDbA85DsA0bt5mgGQIe5q.jpg",
         "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-        "https://image.tmdb.org/t/p/w780/hCzWbUoksNNCIjrLmyyYDRnI410.jpg",
         "https://image.tmdb.org/t/p/w780/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1003596"
@@ -815,7 +815,7 @@
         "Thriller",
         "Crime"
       ],
-      "vote_average": 5.864,
+      "vote_average": 5.652,
       "providers": [
         {
           "id": 8,
@@ -863,7 +863,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg",
       "overview": "Sinopse não disponível.",
       "tagline": "",
-      "runtime": 197,
+      "runtime": 188,
       "genres": [
         "Ação",
         "Thriller"
@@ -872,8 +872,8 @@
       "providers": [],
       "videos": [
         {
-          "key": "xX6JIsoOnlo",
-          "name": "KING Official Trailer 2026 | Shah Rukh Khan | Siddharth Anand | Red Chillies Entertainment",
+          "key": "x1gaSJV42VU",
+          "name": "🔥 KING (2026) | Shah Rukh Khan का खतरनाक अंदाज़ 👑 | Official Trailer Style | SRK New Movie",
           "type": "Trailer",
           "official": false,
           "site": "YouTube",
@@ -1024,7 +1024,7 @@
         "Família",
         "Ficção científica"
       ],
-      "vote_average": 6.979,
+      "vote_average": 6.6,
       "providers": [],
       "videos": [
         {
@@ -1083,7 +1083,7 @@
         "Fantasia",
         "Ação"
       ],
-      "vote_average": 6.9,
+      "vote_average": 6.901,
       "providers": [],
       "videos": [
         {
@@ -1117,12 +1117,12 @@
       "images": [
         "https://image.tmdb.org/t/p/w780/AjyHIOGBwekbtmkvIsdXI1KWoMf.jpg",
         "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+        "https://image.tmdb.org/t/p/w780/iqnDtLgnrldfaF1urFf0ePZQreP.jpg",
         "https://image.tmdb.org/t/p/w780/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
         "https://image.tmdb.org/t/p/w780/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
         "https://image.tmdb.org/t/p/w780/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
         "https://image.tmdb.org/t/p/w780/y959Geigvoqahys9jBEs05aPLC0.jpg",
-        "https://image.tmdb.org/t/p/w780/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg",
-        "https://image.tmdb.org/t/p/w780/55jCsUTM6JWnJYYfavahZT7w849.jpg"
+        "https://image.tmdb.org/t/p/w780/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg"
       ],
       "tmdb_url": "https://www.themoviedb.org/movie/1260649"
     },
@@ -1139,7 +1139,7 @@
       "genres": [
         "Terror"
       ],
-      "vote_average": 7.49,
+      "vote_average": 7.4,
       "providers": [],
       "videos": [
         {
